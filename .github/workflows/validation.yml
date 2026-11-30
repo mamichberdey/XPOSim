@@ -31,6 +31,8 @@ jobs:
         run: python -m ruff check --isolated tests/test_physics_validation.py tests/test_numerical_stability.py tests/test_focus_reliability.py tools/check_release.py tests/test_release_metadata.py
       - name: Run CPU regressions and physical references
         run: python -m pytest tests --cov=XPOSim --cov-report=term-missing --cov-report=xml
+      - name: Verify archived benchmark reports and source hashes
+        run: python benchmarks/analyze.py --check
       - uses: actions/upload-artifact@v4
         with:
           name: coverage-${{ matrix.os }}-${{ matrix.python }}

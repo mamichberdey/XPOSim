@@ -1,0 +1,5 @@
+# Preserve the exact bytes recorded in script_sha256 and provenance.json,
+# including on Windows checkouts with core.autocrlf enabled.
+single_lens/scripts/*.py -text
+crl_stack/scripts/*.py -text
+*/results/raw/* -text

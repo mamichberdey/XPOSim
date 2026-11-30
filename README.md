@@ -64,6 +64,7 @@ driver, in addition to NumPy.
 `auto` tries CuPy, PyTorch and JAX, then falls back to NumPy. An explicit GPU
 backend requires a working GPU.
 [CPU/GPU benchmarks](https://github.com/mamichberdey/XPOSim/blob/main/docs/GPU_VALIDATION.md#extended-grid-comparison).
+[Comparison with SRW and WOFRY: scripts and measured results](benchmarks/README.md).
 
 ## Quick start
 

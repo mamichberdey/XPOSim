@@ -1,0 +1,4 @@
+# Optional tools for verifying archived data and regenerating figures.
+# These are not XPOSim runtime dependencies.
+numpy
+matplotlib

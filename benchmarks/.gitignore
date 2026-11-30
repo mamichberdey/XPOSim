@@ -1,0 +1,6 @@
+# New measurements stay local; the published raw directories remain tracked.
+**/scripts/bench*.json
+**/scripts/bench*.log
+**/scripts/bench*.tmp
+**/scripts/.benchmark_cufft_probe.c
+**/scripts/libbenchmark_cufft_probe.so

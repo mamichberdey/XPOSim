@@ -1,0 +1,57 @@
+srw_cpu; output: /home/mamich/pip_test/benchmark_2/bench2_srw_cpu_20261130T140047350259Z.json
+
+N=10; 4096x4096; focus=93.214788 mm; preparing optics...
+  warmup 1 started
+  completed: 73.823 s
+  measurement 2 started
+  completed: 72.885 s
+  measurement 3 started
+  completed: 71.730 s
+  measurement 4 started
+  completed: 71.940 s
+  OK; median=71.940 s
+
+N=20; 4096x4096; focus=46.051262 mm; preparing optics...
+  warmup 1 started
+  completed: 127.798 s
+  measurement 2 started
+  completed: 126.653 s
+  measurement 3 started
+  completed: 123.747 s
+  measurement 4 started
+  completed: 121.279 s
+  OK; median=123.747 s
+
+N=30; 4096x4096; focus=30.111820 mm; preparing optics...
+  warmup 1 started
+  completed: 178.821 s
+  measurement 2 started
+  completed: 178.589 s
+  measurement 3 started
+  completed: 175.182 s
+  measurement 4 started
+  completed: 172.189 s
+  OK; median=175.182 s
+
+N=40; 4096x4096; focus=21.970681 mm; preparing optics...
+  warmup 1 started
+  completed: 231.763 s
+  measurement 2 started
+  completed: 229.709 s
+  measurement 3 started
+  completed: 227.666 s
+  measurement 4 started
+  completed: 225.454 s
+  OK; median=227.666 s
+
+N=50; 4096x4096; focus=16.942153 mm; preparing optics...
+  warmup 1 started
+  completed: 277.187 s
+  measurement 2 started
+  completed: 280.857 s
+  measurement 3 started
+  completed: 277.790 s
+  measurement 4 started
+  completed: 276.228 s
+  OK; median=277.790 s
+SUCCESS; send: /home/mamich/pip_test/benchmark_2/bench2_srw_cpu_20261130T140047350259Z.json

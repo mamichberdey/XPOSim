@@ -1,0 +1,573 @@
+{
+  "engine": "srw_cpu",
+  "configuration": {
+    "protocol": "native-multilens-three-fields-v3",
+    "physics": {
+      "wavelength": 1e-10,
+      "delta": 3.35e-06,
+      "beta": 3.7e-08,
+      "R": 6.25e-06,
+      "A": 5e-05,
+      "d": 2e-06,
+      "window": 6.5536e-05,
+      "w": 8e-06,
+      "z0": 15.0,
+      "x0": 3.1e-07,
+      "y0": -2.3e-07,
+      "tx": 1.2e-06,
+      "ty": -8e-07
+    },
+    "size": 4096,
+    "counts": [
+      10,
+      20,
+      30,
+      40,
+      50
+    ],
+    "warmups": 1,
+    "repeats": 3,
+    "threads": 8,
+    "planes": 3
+  },
+  "rows": [
+    {
+      "lenslets": 10,
+      "nx": 4096,
+      "ny": 4096,
+      "length_m": 0.0010199999999999999,
+      "focus_from_exit_m": 0.09321478841601524,
+      "z_values_m": [
+        0.09050321718854697,
+        0.09321478841601524,
+        0.09592635964348352
+      ],
+      "samples": [
+        {
+          "compute_s": 72.80223641099997,
+          "export_s": 0.08299100599992926,
+          "total_s": 72.8852274169999
+        },
+        {
+          "compute_s": 71.64397259499992,
+          "export_s": 0.08582096999998612,
+          "total_s": 71.72979356499991
+        },
+        {
+          "compute_s": 71.8535292649999,
+          "export_s": 0.08684740900002907,
+          "total_s": 71.94037667399994
+        }
+      ],
+      "implementation": {
+        "api": "srwl_opt_setup_CRL(_n=1) + SRWLOptD + PropagElecField",
+        "version": "4.2.1",
+        "device": "CPU",
+        "module_sha256": "628172f54f68f37668835b3725d9a68507c91f3849dbda8c43d647bb21ee66f2",
+        "lenslet_count": 10,
+        "lenslets_per_native_object": 1,
+        "internal_propagation": true,
+        "semi_analytical_phase": true,
+        "transmission_mesh": [
+          2048,
+          2048
+        ],
+        "allocated_polarizations": [
+          "Ex",
+          "Ey (zero)"
+        ]
+      },
+      "dtype": "complex64",
+      "accuracy": {
+        "passed": true,
+        "planes": [
+          {
+            "z_m": 0.09050321718854697,
+            "field_l2": 8.489767939235555e-05,
+            "intensity_l2": 0.00010706363705136412,
+            "power_error": 4.887580871582031e-06,
+            "window_error": 5.1958437552457326e-14,
+            "samples_per_fwhm": 43.761305403318104,
+            "x_range_m": [
+              -2.5589803245029683e-05,
+              2.5589803245029672e-05
+            ],
+            "y_range_m": [
+              -2.5524906230329952e-05,
+              2.5524906230329932e-05
+            ]
+          },
+          {
+            "z_m": 0.09321478841601524,
+            "field_l2": 8.489212229212064e-05,
+            "intensity_l2": 2.144894646907608e-05,
+            "power_error": 5.066394805908203e-06,
+            "window_error": 1.7763568394002505e-14,
+            "samples_per_fwhm": 39.46831493477481,
+            "x_range_m": [
+              -2.5377779743938597e-05,
+              2.5377779743938587e-05
+            ],
+            "y_range_m": [
+              -2.5310986930771465e-05,
+              2.5310986930771435e-05
+            ]
+          },
+          {
+            "z_m": 0.09592635964348352,
+            "field_l2": 8.488960056396217e-05,
+            "intensity_l2": 8.302131034205916e-05,
+            "power_error": 5.185604095458984e-06,
+            "window_error": 5.1736392947532295e-14,
+            "samples_per_fwhm": 43.76130540331823,
+            "x_range_m": [
+              -2.558980324502968e-05,
+              2.558980324502967e-05
+            ],
+            "y_range_m": [
+              -2.5524906230329952e-05,
+              2.5524906230329925e-05
+            ]
+          }
+        ]
+      },
+      "status": "ok",
+      "median_s": 71.94037667399994,
+      "q25_s": 71.83508511949992,
+      "q75_s": 72.41280204549992
+    },
+    {
+      "lenslets": 20,
+      "nx": 4096,
+      "ny": 4096,
+      "length_m": 0.0020399999999999997,
+      "focus_from_exit_m": 0.04605126196781674,
+      "z_values_m": [
+        0.045240691619114724,
+        0.04605126196781674,
+        0.046861832316518755
+      ],
+      "samples": [
+        {
+          "compute_s": 126.56301472199993,
+          "export_s": 0.08985812599985366,
+          "total_s": 126.65287284799979
+        },
+        {
+          "compute_s": 123.65569329600021,
+          "export_s": 0.09132887199984907,
+          "total_s": 123.74702216800006
+        },
+        {
+          "compute_s": 121.18359011300026,
+          "export_s": 0.09540748599965809,
+          "total_s": 121.27899759899992
+        }
+      ],
+      "implementation": {
+        "api": "srwl_opt_setup_CRL(_n=1) + SRWLOptD + PropagElecField",
+        "version": "4.2.1",
+        "device": "CPU",
+        "module_sha256": "628172f54f68f37668835b3725d9a68507c91f3849dbda8c43d647bb21ee66f2",
+        "lenslet_count": 20,
+        "lenslets_per_native_object": 1,
+        "internal_propagation": true,
+        "semi_analytical_phase": true,
+        "transmission_mesh": [
+          2048,
+          2048
+        ],
+        "allocated_polarizations": [
+          "Ex",
+          "Ey (zero)"
+        ]
+      },
+      "dtype": "complex64",
+      "accuracy": {
+        "passed": true,
+        "planes": [
+          {
+            "z_m": 0.045240691619114724,
+            "field_l2": 0.0001405922986116397,
+            "intensity_l2": 0.00017391279855989938,
+            "power_error": 9.5367431640625e-06,
+            "window_error": 2.204902926905561e-13,
+            "samples_per_fwhm": 29.286734246759707,
+            "x_range_m": [
+              -2.0906008221399946e-05,
+              2.0906008221399946e-05
+            ],
+            "y_range_m": [
+              -2.081766026712354e-05,
+              2.08176602671235e-05
+            ]
+          },
+          {
+            "z_m": 0.04605126196781674,
+            "field_l2": 0.00014059089819657393,
+            "intensity_l2": 2.7104240447082722e-05,
+            "power_error": 9.715557098388672e-06,
+            "window_error": 3.9190872769268026e-14,
+            "samples_per_fwhm": 26.454845130667827,
+            "x_range_m": [
+              -2.0700547554949913e-05,
+              2.0700547554949913e-05
+            ],
+            "y_range_m": [
+              -2.0610710777080575e-05,
+              2.0610710777080538e-05
+            ]
+          },
+          {
+            "z_m": 0.046861832316518755,
+            "field_l2": 0.0001405915718224759,
+            "intensity_l2": 0.00014345982040882063,
+            "power_error": 9.894371032714844e-06,
+            "window_error": 2.2026824808563106e-13,
+            "samples_per_fwhm": 29.28673424675971,
+            "x_range_m": [
+              -2.090600822139994e-05,
+              2.090600822139994e-05
+            ],
+            "y_range_m": [
+              -2.081766026712354e-05,
+              2.0817660267123495e-05
+            ]
+          }
+        ]
+      },
+      "status": "ok",
+      "median_s": 123.74702216800006,
+      "q25_s": 122.51300988349999,
+      "q75_s": 125.19994750799992
+    },
+    {
+      "lenslets": 30,
+      "nx": 4096,
+      "ny": 4096,
+      "length_m": 0.0030599999999999994,
+      "focus_from_exit_m": 0.030111819908199285,
+      "z_values_m": [
+        0.029690155425969193,
+        0.030111819908199285,
+        0.030533484390429376
+      ],
+      "samples": [
+        {
+          "compute_s": 178.50018802400018,
+          "export_s": 0.08836022700006652,
+          "total_s": 178.58854825100025
+        },
+        {
+          "compute_s": 175.0842953919996,
+          "export_s": 0.09733527400021558,
+          "total_s": 175.18163066599982
+        },
+        {
+          "compute_s": 172.09889471600036,
+          "export_s": 0.09026774099993418,
+          "total_s": 172.1891624570003
+        }
+      ],
+      "implementation": {
+        "api": "srwl_opt_setup_CRL(_n=1) + SRWLOptD + PropagElecField",
+        "version": "4.2.1",
+        "device": "CPU",
+        "module_sha256": "628172f54f68f37668835b3725d9a68507c91f3849dbda8c43d647bb21ee66f2",
+        "lenslet_count": 30,
+        "lenslets_per_native_object": 1,
+        "internal_propagation": true,
+        "semi_analytical_phase": true,
+        "transmission_mesh": [
+          2048,
+          2048
+        ],
+        "allocated_polarizations": [
+          "Ex",
+          "Ey (zero)"
+        ]
+      },
+      "dtype": "complex64",
+      "accuracy": {
+        "passed": true,
+        "planes": [
+          {
+            "z_m": 0.029690155425969193,
+            "field_l2": 0.0001798832345140208,
+            "intensity_l2": 0.0002218867165754503,
+            "power_error": 1.424551010131836e-05,
+            "window_error": 2.6201263381153694e-14,
+            "samples_per_fwhm": 24.985657679365364,
+            "x_range_m": [
+              -1.7674186430325666e-05,
+              1.767418643032567e-05
+            ],
+            "y_range_m": [
+              -1.7578618444056003e-05,
+              1.757861844405598e-05
+            ]
+          },
+          {
+            "z_m": 0.030111819908199285,
+            "field_l2": 0.00017988300283086145,
+            "intensity_l2": 3.238473681390802e-05,
+            "power_error": 1.436471939086914e-05,
+            "window_error": 1.2434497875801753e-14,
+            "samples_per_fwhm": 22.603208538797645,
+            "x_range_m": [
+              -1.747451451661005e-05,
+              1.747451451661005e-05
+            ],
+            "y_range_m": [
+              -1.737773780763939e-05,
+              1.7377737807639362e-05
+            ]
+          },
+          {
+            "z_m": 0.030533484390429376,
+            "field_l2": 0.00017988353727797044,
+            "intensity_l2": 0.00018472410148053674,
+            "power_error": 1.436471939086914e-05,
+            "window_error": 2.5646151868841116e-14,
+            "samples_per_fwhm": 24.985657679365374,
+            "x_range_m": [
+              -1.7674186430325666e-05,
+              1.767418643032567e-05
+            ],
+            "y_range_m": [
+              -1.7578618444056e-05,
+              1.7578618444055976e-05
+            ]
+          }
+        ]
+      },
+      "status": "ok",
+      "median_s": 175.18163066599982,
+      "q25_s": 173.68539656150006,
+      "q75_s": 176.88508945850003
+    },
+    {
+      "lenslets": 40,
+      "nx": 4096,
+      "ny": 4096,
+      "length_m": 0.004079999999999999,
+      "focus_from_exit_m": 0.021970681222322,
+      "z_values_m": [
+        0.021697692185896834,
+        0.021970681222322,
+        0.022243670258747166
+      ],
+      "samples": [
+        {
+          "compute_s": 229.6106381499999,
+          "export_s": 0.09807945600005041,
+          "total_s": 229.70871760599994
+        },
+        {
+          "compute_s": 227.5662074239999,
+          "export_s": 0.09986890599975595,
+          "total_s": 227.66607632999967
+        },
+        {
+          "compute_s": 225.35240182999996,
+          "export_s": 0.10192426399999022,
+          "total_s": 225.45432609399995
+        }
+      ],
+      "implementation": {
+        "api": "srwl_opt_setup_CRL(_n=1) + SRWLOptD + PropagElecField",
+        "version": "4.2.1",
+        "device": "CPU",
+        "module_sha256": "628172f54f68f37668835b3725d9a68507c91f3849dbda8c43d647bb21ee66f2",
+        "lenslet_count": 40,
+        "lenslets_per_native_object": 1,
+        "internal_propagation": true,
+        "semi_analytical_phase": true,
+        "transmission_mesh": [
+          2048,
+          2048
+        ],
+        "allocated_polarizations": [
+          "Ex",
+          "Ey (zero)"
+        ]
+      },
+      "dtype": "complex64",
+      "accuracy": {
+        "passed": true,
+        "planes": [
+          {
+            "z_m": 0.021697692185896834,
+            "field_l2": 0.00020843181513832603,
+            "intensity_l2": 0.0002578221621384735,
+            "power_error": 1.913309097290039e-05,
+            "window_error": 2.320366121466577e-13,
+            "samples_per_fwhm": 23.210377571238624,
+            "x_range_m": [
+              -1.530865741302843e-05,
+              1.5308657413028427e-05
+            ],
+            "y_range_m": [
+              -1.5212944294825072e-05,
+              1.5212944294825052e-05
+            ]
+          },
+          {
+            "z_m": 0.021970681222322,
+            "field_l2": 0.00020843234273837055,
+            "intensity_l2": 3.738588908636593e-05,
+            "power_error": 1.9550323486328125e-05,
+            "window_error": 1.5987211554602254e-14,
+            "samples_per_fwhm": 21.02632225419948,
+            "x_range_m": [
+              -1.5114750645901555e-05,
+              1.5114750645901555e-05
+            ],
+            "y_range_m": [
+              -1.5018030328304493e-05,
+              1.5018030328304473e-05
+            ]
+          },
+          {
+            "z_m": 0.022243670258747166,
+            "field_l2": 0.00020843392156728185,
+            "intensity_l2": 0.00021322821927826364,
+            "power_error": 1.9550323486328125e-05,
+            "window_error": 2.320366121466577e-13,
+            "samples_per_fwhm": 23.210377571238663,
+            "x_range_m": [
+              -1.5308657413028427e-05,
+              1.530865741302843e-05
+            ],
+            "y_range_m": [
+              -1.521294429482507e-05,
+              1.5212944294825047e-05
+            ]
+          }
+        ]
+      },
+      "status": "ok",
+      "median_s": 227.66607632999967,
+      "q25_s": 226.5602012119998,
+      "q75_s": 228.6873969679998
+    },
+    {
+      "lenslets": 50,
+      "nx": 4096,
+      "ny": 4096,
+      "length_m": 0.0050999999999999995,
+      "focus_from_exit_m": 0.016942153375653402,
+      "z_values_m": [
+        0.016743646206785853,
+        0.016942153375653402,
+        0.01714066054452095
+      ],
+      "samples": [
+        {
+          "compute_s": 280.74784646899934,
+          "export_s": 0.1088237960002516,
+          "total_s": 280.8566702649996
+        },
+        {
+          "compute_s": 277.6827405620006,
+          "export_s": 0.1074049399994692,
+          "total_s": 277.7901455020001
+        },
+        {
+          "compute_s": 276.1104844649999,
+          "export_s": 0.11702158600019175,
+          "total_s": 276.2275060510001
+        }
+      ],
+      "implementation": {
+        "api": "srwl_opt_setup_CRL(_n=1) + SRWLOptD + PropagElecField",
+        "version": "4.2.1",
+        "device": "CPU",
+        "module_sha256": "628172f54f68f37668835b3725d9a68507c91f3849dbda8c43d647bb21ee66f2",
+        "lenslet_count": 50,
+        "lenslets_per_native_object": 1,
+        "internal_propagation": true,
+        "semi_analytical_phase": true,
+        "transmission_mesh": [
+          2048,
+          2048
+        ],
+        "allocated_polarizations": [
+          "Ex",
+          "Ey (zero)"
+        ]
+      },
+      "dtype": "complex64",
+      "accuracy": {
+        "passed": true,
+        "planes": [
+          {
+            "z_m": 0.016743646206785853,
+            "field_l2": 0.00022947576469076523,
+            "intensity_l2": 0.00028519770992290106,
+            "power_error": 2.4139881134033203e-05,
+            "window_error": 1.1524114995609125e-13,
+            "samples_per_fwhm": 22.43497727184475,
+            "x_range_m": [
+              -1.3505453457894788e-05,
+              1.3505453457894777e-05
+            ],
+            "y_range_m": [
+              -1.3412710471298183e-05,
+              1.3412710471298161e-05
+            ]
+          },
+          {
+            "z_m": 0.016942153375653402,
+            "field_l2": 0.000229474949854765,
+            "intensity_l2": 4.2138614038214564e-05,
+            "power_error": 2.4259090423583984e-05,
+            "window_error": 6.705747068735946e-14,
+            "samples_per_fwhm": 20.34953287885441,
+            "x_range_m": [
+              -1.3317581201622946e-05,
+              1.331758120162294e-05
+            ],
+            "y_range_m": [
+              -1.3223980510009442e-05,
+              1.3223980510009421e-05
+            ]
+          },
+          {
+            "z_m": 0.01714066054452095,
+            "field_l2": 0.00022947706071941022,
+            "intensity_l2": 0.00023363526249751742,
+            "power_error": 2.4378299713134766e-05,
+            "window_error": 1.156852391659413e-13,
+            "samples_per_fwhm": 22.434977271844698,
+            "x_range_m": [
+              -1.3505453457894786e-05,
+              1.3505453457894779e-05
+            ],
+            "y_range_m": [
+              -1.3412710471298183e-05,
+              1.3412710471298161e-05
+            ]
+          }
+        ]
+      },
+      "status": "ok",
+      "median_s": 277.7901455020001,
+      "q25_s": 277.0088257765001,
+      "q75_s": 279.32340788349984
+    }
+  ],
+  "complete": true,
+  "case_id": "fa7f92107d174c53",
+  "script_sha256": "de8ddb8c3409d6d436ea1a4c3c95aad0e815cb99039e4aa2a50c2b9108260564",
+  "environment": {
+    "python": "3.12.16 (main, Oct 26 2026, 11:37:43) [GCC 15.3.0]",
+    "platform": "Linux-6.18.54.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+    "cpu": "12th Gen Intel(R) Core(TM) i5-12450H",
+    "packages": {
+      "numpy": "2.5.5",
+      "srwpy": "4.2.1"
+    },
+    "gpu": "name, driver_version, memory.total [MiB]\nNVIDIA GeForce RTX 4060 Laptop GPU, 621.14, 8188 MiB"
+  }
+}

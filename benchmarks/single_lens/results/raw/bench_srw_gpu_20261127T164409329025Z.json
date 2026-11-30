@@ -1,0 +1,4498 @@
+{
+  "engine": "srw_gpu",
+  "utc": "20261127T164409329025Z",
+  "physics": {
+    "wavelength": 1e-10,
+    "delta": 3.35e-06,
+    "beta": 3.7e-08,
+    "R": 6.25e-06,
+    "A": 5e-05,
+    "d": 2e-06,
+    "N": 1,
+    "window": 6.5536e-05,
+    "w": 8e-06,
+    "z0": 15.0,
+    "x0": 3.1e-07,
+    "y0": -2.3e-07,
+    "tx": 1.2e-06,
+    "ty": -8e-07
+  },
+  "protocol": {
+    "protocol": "single-lens-nine-fields-5",
+    "powers": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
+    ],
+    "warmups": 2,
+    "repeats": 5,
+    "tolerance": 0.001,
+    "min_samples_fwhm": 8,
+    "threads": 8,
+    "plane_count": 9,
+    "output_mesh": "native coordinates recorded; sample counts fixed",
+    "timer": "one lens calculation + nine-plane scan + GPU barrier + all complex fields on CPU"
+  },
+  "focus_m": 0.791571100050316,
+  "z_values_m": [
+    0.49085320805308486,
+    0.5660326810523926,
+    0.6412121540517004,
+    0.7163916270510082,
+    0.791571100050316,
+    0.8667505730496237,
+    0.9419300460489315,
+    1.0171095190482393,
+    1.0922889920475471
+  ],
+  "environment": {
+    "python": "3.12.16 (main, Oct 26 2026, 11:37:43) [GCC 15.3.0]",
+    "executable": "/home/mamich/miniconda3/envs/srw-gpu/bin/python",
+    "platform": "Linux-6.18.54.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+    "cpu": "12th Gen Intel(R) Core(TM) i5-12450H",
+    "logical_cpus": 8,
+    "packages": {
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "srwpy": "4.2.1"
+    },
+    "gpu": "name, driver_version, memory.total [MiB], power.limit [W]\nNVIDIA GeForce RTX 4060 Laptop GPU, 621.14, 8188 MiB, [N/A]"
+  },
+  "rows": [
+    {
+      "power": 8,
+      "nx": 16,
+      "ny": 16,
+      "points": 256,
+      "gpu_proof": {
+        "calls": 44,
+        "errors": 0,
+        "module_sha256": "74a16d8f4b8b698164f20e1b5c6775b1f4106b92c5ffd1e4ba01b7afde5ed328"
+      },
+      "setup_s": 0.009697125000457163,
+      "implementation": {
+        "device": "GPU",
+        "version": "4.2.1",
+        "api": "srwl_opt_setup_CRL + SRWLOptD + srwl.PropagElecField",
+        "lenslets_per_native_object": 1,
+        "lenslet_count": 1,
+        "semi_analytical_phase": true,
+        "scan": "native sequential drifts with field snapshots",
+        "transmission_mesh": {
+          "nx": 16,
+          "ny": 16,
+          "range_x_m": 5.500000000000001e-05,
+          "range_y_m": 5.500000000000001e-05
+        },
+        "module": "/home/mamich/miniconda3/envs/srw-gpu/lib/python3.12/site-packages/srwpy/srwlpy.so",
+        "module_sha256": "74a16d8f4b8b698164f20e1b5c6775b1f4106b92c5ffd1e4ba01b7afde5ed328",
+        "allocated_polarizations": [
+          "Ex",
+          "Ey (zero)"
+        ]
+      },
+      "first_call": {
+        "compute_s": 0.1895185430003039,
+        "export_s": 0.00016564699944865424,
+        "total_s": 0.18968418999975256
+      },
+      "cold_setup_and_solution_s": 0.19938131500020972,
+      "samples": [
+        {
+          "compute_s": 0.046269653999843285,
+          "export_s": 0.00014331900092656724,
+          "total_s": 0.04641297300076985
+        },
+        {
+          "compute_s": 0.04797326800144219,
+          "export_s": 0.00016514599883521441,
+          "total_s": 0.04813841400027741
+        },
+        {
+          "compute_s": 0.04818850300034683,
+          "export_s": 0.00014568599908670876,
+          "total_s": 0.048334188999433536
+        },
+        {
+          "compute_s": 0.047083569999813335,
+          "export_s": 0.0001574140005686786,
+          "total_s": 0.047240984000382014
+        },
+        {
+          "compute_s": 0.04909873299948231,
+          "export_s": 0.00015218899898172822,
+          "total_s": 0.04925092199846404
+        }
+      ],
+      "dtype": "complex64",
+      "accuracy_passed": false,
+      "planes": [
+        {
+          "z_m": 0.49085320805308486,
+          "accuracy_passed": false,
+          "intensity_l2": 0.0389173330173141,
+          "field_l2_phase_aligned": 0.11125761885494519,
+          "field_l2_raw": 0.1282451312502819,
+          "removed_phase": -0.06393894826461562,
+          "power_relative_error": 0.0015911219388149433,
+          "reference_window_error": 0.005025440531001291,
+          "reference_fwhm_m": 5.257893771014261e-06,
+          "samples_per_fwhm": [
+            1.302232074379004,
+            1.310567270277829
+          ],
+          "mesh_error_pixels": 0.1571776259314826,
+          "output_mesh": {
+            "nx": 16,
+            "ny": 16,
+            "x_min_m": -3.0282008912591076e-05,
+            "x_max_m": 3.0282008912591072e-05,
+            "y_min_m": -3.00894156117963e-05,
+            "y_max_m": 3.0089415611796293e-05
+          }
+        },
+        {
+          "z_m": 0.5660326810523926,
+          "accuracy_passed": false,
+          "intensity_l2": 0.011150184369611897,
+          "field_l2_phase_aligned": 0.12147909667200736,
+          "field_l2_raw": 0.13724317348534235,
+          "removed_phase": -0.06395939189165749,
+          "power_relative_error": 0.0015912842639335123,
+          "reference_window_error": 0.010918701436685274,
+          "reference_fwhm_m": 4.826104953207654e-06,
+          "samples_per_fwhm": [
+            1.1979378394707956,
+            1.2068016924772178
+          ],
+          "mesh_error_pixels": 0.18175337095803162,
+          "output_mesh": {
+            "nx": 16,
+            "ny": 16,
+            "x_min_m": -3.0215079577958207e-05,
+            "x_max_m": 3.0215079577958197e-05,
+            "y_min_m": -2.999315245801308e-05,
+            "y_max_m": 2.9993152458013064e-05
+          }
+        },
+        {
+          "z_m": 0.6412121540517004,
+          "accuracy_passed": false,
+          "intensity_l2": 0.036596303799896195,
+          "field_l2_phase_aligned": 0.12962826411441664,
+          "field_l2_raw": 0.1457083138458101,
+          "removed_phase": -0.06656093333164775,
+          "power_relative_error": 0.0015915647254508558,
+          "reference_window_error": 0.0175253086098367,
+          "reference_fwhm_m": 4.492346407202756e-06,
+          "samples_per_fwhm": [
+            1.1175621875349517,
+            1.126948380698411
+          ],
+          "mesh_error_pixels": 0.2064079919455535,
+          "output_mesh": {
+            "nx": 16,
+            "ny": 16,
+            "x_min_m": -3.0148298170625912e-05,
+            "x_max_m": 3.0148298170625905e-05,
+            "y_min_m": -2.9897197272815754e-05,
+            "y_max_m": 2.989719727281574e-05
+          }
+        },
+        {
+          "z_m": 0.7163916270510082,
+          "accuracy_passed": false,
+          "intensity_l2": 0.07039428847071356,
+          "field_l2_phase_aligned": 0.13530975016918115,
+          "field_l2_raw": 0.153121239797449,
+          "removed_phase": -0.07167583175985688,
+          "power_relative_error": 0.0015918063595579124,
+          "reference_window_error": 0.020351959297132405,
+          "reference_fwhm_m": 4.2796154705845655e-06,
+          "samples_per_fwhm": [
+            1.0669993402417899,
+            1.0770284441583842
+          ],
+          "mesh_error_pixels": 0.23114174204679336,
+          "output_mesh": {
+            "nx": 16,
+            "ny": 16,
+            "x_min_m": -3.0081664363645083e-05,
+            "x_max_m": 3.008166436364507e-05,
+            "y_min_m": -2.9801549070940005e-05,
+            "y_max_m": 2.9801549070939995e-05
+          }
+        },
+        {
+          "z_m": 0.791571100050316,
+          "accuracy_passed": false,
+          "intensity_l2": 0.0898485569587519,
+          "field_l2_phase_aligned": 0.13849723999070612,
+          "field_l2_raw": 0.15833897309444206,
+          "removed_phase": -0.0768425390496799,
+          "power_relative_error": 0.0015919022656707416,
+          "reference_window_error": 0.016416766696344287,
+          "reference_fwhm_m": 4.2063150168114086e-06,
+          "samples_per_fwhm": [
+            1.0510470004187225,
+            1.0619788236125953
+          ],
+          "mesh_error_pixels": 0.2559548752269864,
+          "output_mesh": {
+            "nx": 16,
+            "ny": 16,
+            "x_min_m": -3.0015177830789234e-05,
+            "x_max_m": 3.0015177830789214e-05,
+            "y_min_m": -2.970620687027362e-05,
+            "y_max_m": 2.9706206870273614e-05
+          }
+        },
+        {
+          "z_m": 0.8667505730496237,
+          "accuracy_passed": false,
+          "intensity_l2": 0.09021049163158584,
+          "field_l2_phase_aligned": 0.13996867620388678,
+          "field_l2_raw": 0.16071464407218863,
+          "removed_phase": -0.07925638107617251,
+          "power_relative_error": 0.0015921052558678372,
+          "reference_window_error": 0.008283196659074066,
+          "reference_fwhm_m": 4.2796154705845655e-06,
+          "samples_per_fwhm": [
+            1.0717315898915918,
+            1.0839529935294105
+          ],
+          "mesh_error_pixels": 0.28084764626647096,
+          "output_mesh": {
+            "nx": 16,
+            "ny": 16,
+            "x_min_m": -2.9948838246552908e-05,
+            "x_max_m": 2.9948838246552898e-05,
+            "y_min_m": -2.961116969184639e-05,
+            "y_max_m": 2.9611169691846388e-05
+          }
+        },
+        {
+          "z_m": 0.9419300460489315,
+          "accuracy_passed": false,
+          "intensity_l2": 0.07301018973273009,
+          "field_l2_phase_aligned": 0.1406938242587842,
+          "field_l2_raw": 0.1610015721987243,
+          "removed_phase": -0.07868484839622848,
+          "power_relative_error": 0.0015923432875427634,
+          "reference_window_error": 0.0015563506834803675,
+          "reference_fwhm_m": 4.492346407202756e-06,
+          "samples_per_fwhm": [
+            1.1274971720671738,
+            1.1414859644637962
+          ],
+          "mesh_error_pixels": 0.3058203107633053,
+          "output_mesh": {
+            "nx": 16,
+            "ny": 16,
+            "x_min_m": -2.9882645286150078e-05,
+            "x_max_m": 2.988264528615007e-05,
+            "y_min_m": -2.9516436559820066e-05,
+            "y_max_m": 2.9516436559820063e-05
+          }
+        },
+        {
+          "z_m": 1.0171095190482393,
+          "accuracy_passed": false,
+          "intensity_l2": 0.047402459088232596,
+          "field_l2_phase_aligned": 0.14123598395544137,
+          "field_l2_raw": 0.16068866105580584,
+          "removed_phase": -0.07709342010584566,
+          "power_relative_error": 0.0015924990068637568,
+          "reference_window_error": 0.0010906318840318008,
+          "reference_fwhm_m": 4.8261049532076534e-06,
+          "samples_per_fwhm": [
+            1.2139475600039265,
+            1.2302283716523115
+          ],
+          "mesh_error_pixels": 0.3308731251358878,
+          "output_mesh": {
+            "nx": 16,
+            "ny": 16,
+            "x_min_m": -2.9816598625512564e-05,
+            "x_max_m": 2.9816598625512554e-05,
+            "y_min_m": -2.942200650147833e-05,
+            "y_max_m": 2.9422006501478335e-05
+          }
+        },
+        {
+          "z_m": 1.0922889920475471,
+          "accuracy_passed": false,
+          "intensity_l2": 0.03850362852131924,
+          "field_l2_phase_aligned": 0.14350242077846426,
+          "field_l2_raw": 0.16222339881936734,
+          "removed_phase": -0.07611509409847296,
+          "power_relative_error": 0.0015925084260852707,
+          "reference_window_error": 0.001035371666564533,
+          "reference_fwhm_m": 5.257893771014262e-06,
+          "samples_per_fwhm": [
+            1.319635624791351,
+            1.3360082678912428
+          ],
+          "mesh_error_pixels": 0.3058203107633053,
+          "output_mesh": {
+            "nx": 16,
+            "ny": 16,
+            "x_min_m": -2.9882645286150075e-05,
+            "x_max_m": 2.9882645286150075e-05,
+            "y_min_m": -2.9516436559820066e-05,
+            "y_max_m": 2.9516436559820063e-05
+          }
+        }
+      ],
+      "intensity_l2": 0.09021049163158584,
+      "field_l2_phase_aligned": 0.14350242077846426,
+      "power_relative_error": 0.0015925084260852707,
+      "median_s": 0.04813841400027741,
+      "q25_s": 0.047240984000382014,
+      "q75_s": 0.048334188999433536,
+      "status": "ok"
+    },
+    {
+      "power": 9,
+      "nx": 32,
+      "ny": 16,
+      "points": 512,
+      "gpu_proof": {
+        "calls": 44,
+        "errors": 0,
+        "module_sha256": "74a16d8f4b8b698164f20e1b5c6775b1f4106b92c5ffd1e4ba01b7afde5ed328"
+      },
+      "setup_s": 0.006336521000775974,
+      "implementation": {
+        "device": "GPU",
+        "version": "4.2.1",
+        "api": "srwl_opt_setup_CRL + SRWLOptD + srwl.PropagElecField",
+        "lenslets_per_native_object": 1,
+        "lenslet_count": 1,
+        "semi_analytical_phase": true,
+        "scan": "native sequential drifts with field snapshots",
+        "transmission_mesh": {
+          "nx": 32,
+          "ny": 16,
+          "range_x_m": 5.500000000000001e-05,
+          "range_y_m": 5.500000000000001e-05
+        },
+        "module": "/home/mamich/miniconda3/envs/srw-gpu/lib/python3.12/site-packages/srwpy/srwlpy.so",
+        "module_sha256": "74a16d8f4b8b698164f20e1b5c6775b1f4106b92c5ffd1e4ba01b7afde5ed328",
+        "allocated_polarizations": [
+          "Ex",
+          "Ey (zero)"
+        ]
+      },
+      "first_call": {
+        "compute_s": 0.06367605299965362,
+        "export_s": 0.00015747200086480007,
+        "total_s": 0.06383352500051842
+      },
+      "cold_setup_and_solution_s": 0.0701700460012944,
+      "samples": [
+        {
+          "compute_s": 0.048747787999673164,
+          "export_s": 0.00014988800103310496,
+          "total_s": 0.04889767600070627
+        },
+        {
+          "compute_s": 0.04895061799834366,
+          "export_s": 0.00017013700016832445,
+          "total_s": 0.049120754998511984
+        },
+        {
+          "compute_s": 0.04889114499928837,
+          "export_s": 0.0001655670002946863,
+          "total_s": 0.04905671199958306
+        },
+        {
+          "compute_s": 0.05350811700009217,
+          "export_s": 0.00014725000073667616,
+          "total_s": 0.053655367000828846
+        },
+        {
+          "compute_s": 0.050961745999302366,
+          "export_s": 0.0001679840006545419,
+          "total_s": 0.05112972999995691
+        }
+      ],
+      "dtype": "complex64",
+      "accuracy_passed": false,
+      "planes": [
+        {
+          "z_m": 0.49085320805308486,
+          "accuracy_passed": false,
+          "intensity_l2": 0.025527944609333848,
+          "field_l2_phase_aligned": 0.07446254181242662,
+          "field_l2_raw": 0.0878822482941771,
+          "removed_phase": -0.04672171481394774,
+          "power_relative_error": 0.0011453921117172694,
+          "reference_window_error": 0.0031081361674776264,
+          "reference_fwhm_m": 5.257893771014261e-06,
+          "samples_per_fwhm": [
+            2.6084868942855524,
+            1.3103917561054312
+          ],
+          "mesh_error_pixels": 0.24847487955761446,
+          "output_mesh": {
+            "nx": 32,
+            "ny": 16,
+            "x_min_m": -3.1243152353672334e-05,
+            "x_max_m": 3.124315235367233e-05,
+            "y_min_m": -3.009344579502542e-05,
+            "y_max_m": 3.0093445795025408e-05
+          }
+        },
+        {
+          "z_m": 0.5660326810523926,
+          "accuracy_passed": false,
+          "intensity_l2": 0.01020536647175328,
+          "field_l2_phase_aligned": 0.08178717804991946,
+          "field_l2_raw": 0.09388483544808958,
+          "removed_phase": -0.04610989638923,
+          "power_relative_error": 0.0011455150356848298,
+          "reference_window_error": 0.007294552378261043,
+          "reference_fwhm_m": 4.826104953207654e-06,
+          "samples_per_fwhm": [
+            2.400150788433992,
+            1.2066148890479638
+          ],
+          "mesh_error_pixels": 0.28713835831707213,
+          "output_mesh": {
+            "nx": 32,
+            "ny": 16,
+            "x_min_m": -3.1166636336013666e-05,
+            "x_max_m": 3.1166636336013666e-05,
+            "y_min_m": -2.999779588134901e-05,
+            "y_max_m": 2.9997795881348995e-05
+          }
+        },
+        {
+          "z_m": 0.6412121540517004,
+          "accuracy_passed": false,
+          "intensity_l2": 0.023231993627908492,
+          "field_l2_phase_aligned": 0.08792299051339406,
+          "field_l2_raw": 0.09976149641816322,
+          "removed_phase": -0.047091624294990156,
+          "power_relative_error": 0.0011457093444683375,
+          "reference_window_error": 0.012954088332132296,
+          "reference_fwhm_m": 4.492346407202756e-06,
+          "samples_per_fwhm": [
+            2.239648766473521,
+            1.1267504191724163
+          ],
+          "mesh_error_pixels": 0.32589675830549275,
+          "output_mesh": {
+            "nx": 32,
+            "ny": 16,
+            "x_min_m": -3.109030770984777e-05,
+            "x_max_m": 3.1090307709847764e-05,
+            "y_min_m": -2.990244998423649e-05,
+            "y_max_m": 2.9902449984236477e-05
+          }
+        },
+        {
+          "z_m": 0.7163916270510082,
+          "accuracy_passed": false,
+          "intensity_l2": 0.0438432175159221,
+          "field_l2_phase_aligned": 0.09257331298025108,
+          "field_l2_raw": 0.10535691633589932,
+          "removed_phase": -0.05020868833312216,
+          "power_relative_error": 0.0011461070675883311,
+          "reference_window_error": 0.017271564414280904,
+          "reference_fwhm_m": 4.2796154705845655e-06,
+          "samples_per_fwhm": [
+            2.1388303576926204,
+            1.076816775153831
+          ],
+          "mesh_error_pixels": 0.36475031256034784,
+          "output_mesh": {
+            "nx": 32,
+            "ny": 16,
+            "x_min_m": -3.101416601624365e-05,
+            "x_max_m": 3.101416601624365e-05,
+            "y_min_m": -2.980740713739247e-05,
+            "y_max_m": 2.980740713739246e-05
+          }
+        },
+        {
+          "z_m": 0.791571100050316,
+          "accuracy_passed": false,
+          "intensity_l2": 0.05421807205802891,
+          "field_l2_phase_aligned": 0.09549984401745815,
+          "field_l2_raw": 0.10994245476231711,
+          "removed_phase": -0.05438093780092109,
+          "power_relative_error": 0.0011462717739751938,
+          "reference_window_error": 0.017134901209264086,
+          "reference_fwhm_m": 4.2063150168114086e-06,
+          "samples_per_fwhm": [
+            2.107357894337834,
+            1.0617479503581781
+          ],
+          "mesh_error_pixels": 0.40369925469124823,
+          "output_mesh": {
+            "nx": 32,
+            "ny": 16,
+            "x_min_m": -3.093821079739427e-05,
+            "x_max_m": 3.093821079739427e-05,
+            "y_min_m": -2.9712666377592852e-05,
+            "y_max_m": 2.971266637759284e-05
+          }
+        },
+        {
+          "z_m": 0.8667505730496237,
+          "accuracy_passed": false,
+          "intensity_l2": 0.05100217430310187,
+          "field_l2_phase_aligned": 0.0969345409865192,
+          "field_l2_raw": 0.11271309027161601,
+          "removed_phase": -0.057492197591960344,
+          "power_relative_error": 0.0011465093205996757,
+          "reference_window_error": 0.012512935558283478,
+          "reference_fwhm_m": 4.2796154705845655e-06,
+          "samples_per_fwhm": [
+            2.149345170452716,
+            1.0836947230527503
+          ],
+          "mesh_error_pixels": 0.44274381888131836,
+          "output_mesh": {
+            "nx": 32,
+            "ny": 16,
+            "x_min_m": -3.086244159661378e-05,
+            "x_max_m": 3.086244159661378e-05,
+            "y_min_m": -2.961822674467509e-05,
+            "y_max_m": 2.961822674467508e-05
+          }
+        },
+        {
+          "z_m": 0.9419300460489315,
+          "accuracy_passed": false,
+          "intensity_l2": 0.03766144006076761,
+          "field_l2_phase_aligned": 0.09749069778881937,
+          "field_l2_raw": 0.11362433637387216,
+          "removed_phase": -0.05842790773797126,
+          "power_relative_error": 0.001146773562652026,
+          "reference_window_error": 0.00663218324971282,
+          "reference_fwhm_m": 4.492346407202756e-06,
+          "samples_per_fwhm": [
+            2.2617237980529854,
+            1.1411901656008259
+          ],
+          "mesh_error_pixels": 0.4818842398886243,
+          "output_mesh": {
+            "nx": 32,
+            "ny": 16,
+            "x_min_m": -3.078685795833477e-05,
+            "x_max_m": 3.078685795833476e-05,
+            "y_min_m": -2.9524087281528434e-05,
+            "y_max_m": 2.9524087281528427e-05
+          }
+        },
+        {
+          "z_m": 1.0171095190482393,
+          "accuracy_passed": false,
+          "intensity_l2": 0.024279816113969715,
+          "field_l2_phase_aligned": 0.09766114886993642,
+          "field_l2_raw": 0.11343279761251764,
+          "removed_phase": -0.057826520815923016,
+          "power_relative_error": 0.0011471457123098938,
+          "reference_window_error": 0.002499982379093879,
+          "reference_fwhm_m": 4.8261049532076534e-06,
+          "samples_per_fwhm": [
+            2.435723608310888,
+            1.229883905056513
+          ],
+          "mesh_error_pixels": 0.5211207530475718,
+          "output_mesh": {
+            "nx": 32,
+            "ny": 16,
+            "x_min_m": -3.0711459428105536e-05,
+            "x_max_m": 3.071145942810553e-05,
+            "y_min_m": -2.9430247034084257e-05,
+            "y_max_m": 2.9430247034084257e-05
+          }
+        },
+        {
+          "z_m": 1.0922889920475471,
+          "accuracy_passed": false,
+          "intensity_l2": 0.026713621173880632,
+          "field_l2_phase_aligned": 0.09904408199061114,
+          "field_l2_raw": 0.11420463911434435,
+          "removed_phase": -0.057012843277349616,
+          "power_relative_error": 0.0011476020222586092,
+          "reference_window_error": 0.0007320098677100484,
+          "reference_fwhm_m": 5.257893771014262e-06,
+          "samples_per_fwhm": [
+            2.6471474796491106,
+            1.3356620615086292
+          ],
+          "mesh_error_pixels": 0.4818842398886277,
+          "output_mesh": {
+            "nx": 32,
+            "ny": 16,
+            "x_min_m": -3.078685795833476e-05,
+            "x_max_m": 3.0786857958334754e-05,
+            "y_min_m": -2.9524087281528427e-05,
+            "y_max_m": 2.9524087281528434e-05
+          }
+        }
+      ],
+      "intensity_l2": 0.05421807205802891,
+      "field_l2_phase_aligned": 0.09904408199061114,
+      "power_relative_error": 0.0011476020222586092,
+      "median_s": 0.049120754998511984,
+      "q25_s": 0.04905671199958306,
+      "q75_s": 0.05112972999995691,
+      "status": "ok"
+    },
+    {
+      "power": 10,
+      "nx": 32,
+      "ny": 32,
+      "points": 1024,
+      "gpu_proof": {
+        "calls": 44,
+        "errors": 0,
+        "module_sha256": "74a16d8f4b8b698164f20e1b5c6775b1f4106b92c5ffd1e4ba01b7afde5ed328"
+      },
+      "setup_s": 0.00660227499975008,
+      "implementation": {
+        "device": "GPU",
+        "version": "4.2.1",
+        "api": "srwl_opt_setup_CRL + SRWLOptD + srwl.PropagElecField",
+        "lenslets_per_native_object": 1,
+        "lenslet_count": 1,
+        "semi_analytical_phase": true,
+        "scan": "native sequential drifts with field snapshots",
+        "transmission_mesh": {
+          "nx": 32,
+          "ny": 32,
+          "range_x_m": 5.500000000000001e-05,
+          "range_y_m": 5.500000000000001e-05
+        },
+        "module": "/home/mamich/miniconda3/envs/srw-gpu/lib/python3.12/site-packages/srwpy/srwlpy.so",
+        "module_sha256": "74a16d8f4b8b698164f20e1b5c6775b1f4106b92c5ffd1e4ba01b7afde5ed328",
+        "allocated_polarizations": [
+          "Ex",
+          "Ey (zero)"
+        ]
+      },
+      "first_call": {
+        "compute_s": 0.049450762000560644,
+        "export_s": 0.00016688499999872874,
+        "total_s": 0.04961764700055937
+      },
+      "cold_setup_and_solution_s": 0.05621992200030945,
+      "samples": [
+        {
+          "compute_s": 0.056588768000437994,
+          "export_s": 0.00019352199888089672,
+          "total_s": 0.05678228999931889
+        },
+        {
+          "compute_s": 0.057015575001059915,
+          "export_s": 0.0001562449997436488,
+          "total_s": 0.057171820000803564
+        },
+        {
+          "compute_s": 0.05127948599874799,
+          "export_s": 0.0001772720006556483,
+          "total_s": 0.051456757999403635
+        },
+        {
+          "compute_s": 0.052849136000077124,
+          "export_s": 0.000173604999872623,
+          "total_s": 0.05302274099994975
+        },
+        {
+          "compute_s": 0.04991378900012933,
+          "export_s": 0.0001891470001282869,
+          "total_s": 0.050102936000257614
+        }
+      ],
+      "dtype": "complex64",
+      "accuracy_passed": false,
+      "planes": [
+        {
+          "z_m": 0.49085320805308486,
+          "accuracy_passed": false,
+          "intensity_l2": 0.012937783588596645,
+          "field_l2_phase_aligned": 0.010583924499180363,
+          "field_l2_raw": 0.03387715675584895,
+          "removed_phase": -0.03218932395361624,
+          "power_relative_error": 0.0007003247288398518,
+          "reference_window_error": 4.187783453346583e-11,
+          "reference_fwhm_m": 5.257893771014261e-06,
+          "samples_per_fwhm": [
+            2.608207903890872,
+            2.617686949038168
+          ],
+          "mesh_error_pixels": 0.3040192763799929,
+          "output_mesh": {
+            "nx": 32,
+            "ny": 32,
+            "x_min_m": -3.12464943186258e-05,
+            "x_max_m": 3.1246494318625805e-05,
+            "y_min_m": -3.113334597961228e-05,
+            "y_max_m": 3.113334597961229e-05
+          }
+        },
+        {
+          "z_m": 0.5660326810523926,
+          "accuracy_passed": false,
+          "intensity_l2": 0.010223955676474787,
+          "field_l2_phase_aligned": 0.010583241750762678,
+          "field_l2_raw": 0.033876965855976264,
+          "removed_phase": -0.032189351243397606,
+          "power_relative_error": 0.0007007968043920565,
+          "reference_window_error": 2.366346008031428e-09,
+          "reference_fwhm_m": 4.826104953207654e-06,
+          "samples_per_fwhm": [
+            2.399854237811034,
+            2.40993464516914
+          ],
+          "mesh_error_pixels": 0.35149227337113004,
+          "output_mesh": {
+            "nx": 32,
+            "ny": 32,
+            "x_min_m": -3.117048760550965e-05,
+            "x_max_m": 3.117048760550966e-05,
+            "y_min_m": -3.104010597327565e-05,
+            "y_max_m": 3.104010597327566e-05
+          }
+        },
+        {
+          "z_m": 0.6412121540517004,
+          "accuracy_passed": false,
+          "intensity_l2": 0.0072017939741211845,
+          "field_l2_phase_aligned": 0.010583023333526157,
+          "field_l2_raw": 0.033876919248095216,
+          "removed_phase": -0.03218937947904806,
+          "power_relative_error": 0.0007014410498533685,
+          "reference_window_error": 4.13197136506227e-08,
+          "reference_fwhm_m": 4.492346407202756e-06,
+          "samples_per_fwhm": [
+            2.2393348688565773,
+            2.250009454647518
+          ],
+          "mesh_error_pixels": 0.3991078724057041,
+          "output_mesh": {
+            "nx": 32,
+            "ny": 32,
+            "x_min_m": -3.109466577778831e-05,
+            "x_max_m": 3.1094665777788326e-05,
+            "y_min_m": -3.0947145207685815e-05,
+            "y_max_m": 3.094714520768583e-05
+          }
+        },
+        {
+          "z_m": 0.7163916270510082,
+          "accuracy_passed": false,
+          "intensity_l2": 0.004676613390262197,
+          "field_l2_phase_aligned": 0.010583621214662888,
+          "field_l2_raw": 0.03387711747662342,
+          "removed_phase": -0.03218939670483337,
+          "power_relative_error": 0.0007018839391103038,
+          "reference_window_error": 2.2811739230910177e-07,
+          "reference_fwhm_m": 4.2796154705845655e-06,
+          "samples_per_fwhm": [
+            2.1384950866022727,
+            2.149900976204007
+          ],
+          "mesh_error_pixels": 0.4468665018397065,
+          "output_mesh": {
+            "nx": 32,
+            "ny": 32,
+            "x_min_m": -3.1019028385730346e-05,
+            "x_max_m": 3.101902838573036e-05,
+            "y_min_m": -3.0854462846555895e-05,
+            "y_max_m": 3.08544628465559e-05
+          }
+        },
+        {
+          "z_m": 0.791571100050316,
+          "accuracy_passed": false,
+          "intensity_l2": 0.0028227074185336663,
+          "field_l2_phase_aligned": 0.010584659103595982,
+          "field_l2_raw": 0.03387732341762439,
+          "removed_phase": -0.0321892760339772,
+          "power_relative_error": 0.0007021798950112013,
+          "reference_window_error": 3.982752501130449e-07,
+          "reference_fwhm_m": 4.2063150168114086e-06,
+          "samples_per_fwhm": [
+            2.1069925760435075,
+            2.1194252556727347
+          ],
+          "mesh_error_pixels": 0.49476859131585216,
+          "output_mesh": {
+            "nx": 32,
+            "ny": 32,
+            "x_min_m": -3.0943574980698265e-05,
+            "x_max_m": 3.0943574980698265e-05,
+            "y_min_m": -3.076205805610356e-05,
+            "y_max_m": 3.0762058056103566e-05
+          }
+        },
+        {
+          "z_m": 0.8667505730496237,
+          "accuracy_passed": false,
+          "intensity_l2": 0.0012911292401707763,
+          "field_l2_phase_aligned": 0.010584996303582471,
+          "field_l2_raw": 0.033877338367381674,
+          "removed_phase": -0.03218918339519562,
+          "power_relative_error": 0.0007026716639156882,
+          "reference_window_error": 2.1777346104201456e-07,
+          "reference_fwhm_m": 4.2796154705845655e-06,
+          "samples_per_fwhm": [
+            2.148936896490412,
+            2.1628363606683303
+          ],
+          "mesh_error_pixels": 0.5428145717674436,
+          "output_mesh": {
+            "nx": 32,
+            "ny": 32,
+            "x_min_m": -3.086830511514589e-05,
+            "x_max_m": 3.08683051151459e-05,
+            "y_min_m": -3.0669930005043544e-05,
+            "y_max_m": 3.066993000504354e-05
+          }
+        },
+        {
+          "z_m": 0.9419300460489315,
+          "accuracy_passed": false,
+          "intensity_l2": 0.0006166549420512642,
+          "field_l2_phase_aligned": 0.01058453004719752,
+          "field_l2_raw": 0.03387722565844356,
+          "removed_phase": -0.03218922099315266,
+          "power_relative_error": 0.0007032199974912334,
+          "reference_window_error": 3.671288362205871e-08,
+          "reference_fwhm_m": 4.492346407202756e-06,
+          "samples_per_fwhm": [
+            2.2612566356949335,
+            2.277166328767172
+          ],
+          "mesh_error_pixels": 0.5910048754222299,
+          "output_mesh": {
+            "nx": 32,
+            "ny": 32,
+            "x_min_m": -3.079321834261569e-05,
+            "x_max_m": 3.0793218342615704e-05,
+            "y_min_m": -3.0578077864580165e-05,
+            "y_max_m": 3.057807786458017e-05
+          }
+        },
+        {
+          "z_m": 1.0171095190482393,
+          "accuracy_passed": false,
+          "intensity_l2": 0.0011677946293675503,
+          "field_l2_phase_aligned": 0.010583656292966322,
+          "field_l2_raw": 0.03387700922646387,
+          "removed_phase": -0.03218928457950344,
+          "power_relative_error": 0.0007037744601410267,
+          "reference_window_error": 1.8692596359670688e-09,
+          "reference_fwhm_m": 4.8261049532076534e-06,
+          "samples_per_fwhm": [
+            2.4351800767611107,
+            2.4536967113689823
+          ],
+          "mesh_error_pixels": 0.6393399358063283,
+          "output_mesh": {
+            "nx": 32,
+            "ny": 32,
+            "x_min_m": -3.071831421773615e-05,
+            "x_max_m": 3.071831421773616e-05,
+            "y_min_m": -3.0486500808399873e-05,
+            "y_max_m": 3.0486500808399893e-05
+          }
+        },
+        {
+          "z_m": 1.0922889920475471,
+          "accuracy_passed": false,
+          "intensity_l2": 0.0019181582868389381,
+          "field_l2_phase_aligned": 0.010583547995664078,
+          "field_l2_raw": 0.03387699216338529,
+          "removed_phase": -0.03218930634730148,
+          "power_relative_error": 0.0007042887986676849,
+          "reference_window_error": 3.7188474522054094e-11,
+          "reference_fwhm_m": 5.257893771014262e-06,
+          "samples_per_fwhm": [
+            2.6466007074659776,
+            2.665221594753109
+          ],
+          "mesh_error_pixels": 0.5910048754222299,
+          "output_mesh": {
+            "nx": 32,
+            "ny": 32,
+            "x_min_m": -3.0793218342615684e-05,
+            "x_max_m": 3.079321834261571e-05,
+            "y_min_m": -3.0578077864580165e-05,
+            "y_max_m": 3.0578077864580185e-05
+          }
+        }
+      ],
+      "intensity_l2": 0.012937783588596645,
+      "field_l2_phase_aligned": 0.010584996303582471,
+      "power_relative_error": 0.0007042887986676849,
+      "median_s": 0.05302274099994975,
+      "q25_s": 0.051456757999403635,
+      "q75_s": 0.05678228999931889,
+      "status": "ok"
+    },
+    {
+      "power": 11,
+      "nx": 64,
+      "ny": 32,
+      "points": 2048,
+      "gpu_proof": {
+        "calls": 44,
+        "errors": 0,
+        "module_sha256": "74a16d8f4b8b698164f20e1b5c6775b1f4106b92c5ffd1e4ba01b7afde5ed328"
+      },
+      "setup_s": 0.006986556998526794,
+      "implementation": {
+        "device": "GPU",
+        "version": "4.2.1",
+        "api": "srwl_opt_setup_CRL + SRWLOptD + srwl.PropagElecField",
+        "lenslets_per_native_object": 1,
+        "lenslet_count": 1,
+        "semi_analytical_phase": true,
+        "scan": "native sequential drifts with field snapshots",
+        "transmission_mesh": {
+          "nx": 64,
+          "ny": 32,
+          "range_x_m": 5.500000000000001e-05,
+          "range_y_m": 5.500000000000001e-05
+        },
+        "module": "/home/mamich/miniconda3/envs/srw-gpu/lib/python3.12/site-packages/srwpy/srwlpy.so",
+        "module_sha256": "74a16d8f4b8b698164f20e1b5c6775b1f4106b92c5ffd1e4ba01b7afde5ed328",
+        "allocated_polarizations": [
+          "Ex",
+          "Ey (zero)"
+        ]
+      },
+      "first_call": {
+        "compute_s": 0.05089569499978097,
+        "export_s": 0.00018142000044463202,
+        "total_s": 0.051077115000225604
+      },
+      "cold_setup_and_solution_s": 0.0580636719987524,
+      "samples": [
+        {
+          "compute_s": 0.054891810001208796,
+          "export_s": 0.0001625379991310183,
+          "total_s": 0.055054348000339814
+        },
+        {
+          "compute_s": 0.050718377000521286,
+          "export_s": 0.0001674249997449806,
+          "total_s": 0.05088580200026627
+        },
+        {
+          "compute_s": 0.05605035999906249,
+          "export_s": 0.00017621300139580853,
+          "total_s": 0.0562265730004583
+        },
+        {
+          "compute_s": 0.06195855399892025,
+          "export_s": 0.00018605700097396038,
+          "total_s": 0.06214461099989421
+        },
+        {
+          "compute_s": 0.060188023999216966,
+          "export_s": 0.00018521099991630763,
+          "total_s": 0.060373234999133274
+        }
+      ],
+      "dtype": "complex64",
+      "accuracy_passed": false,
+      "planes": [
+        {
+          "z_m": 0.49085320805308486,
+          "accuracy_passed": false,
+          "intensity_l2": 0.008392817490701218,
+          "field_l2_phase_aligned": 0.007700835726336992,
+          "field_l2_raw": 0.0218074072213236,
+          "removed_phase": -0.020405380308349985,
+          "power_relative_error": 0.0004448663602085734,
+          "reference_window_error": 6.956657472301231e-13,
+          "reference_fwhm_m": 5.257893771014261e-06,
+          "samples_per_fwhm": [
+            5.2218014832804585,
+            2.617599941588674
+          ],
+          "mesh_error_pixels": 0.5345819029742156,
+          "output_mesh": {
+            "nx": 64,
+            "ny": 32,
+            "x_min_m": -3.171772314923407e-05,
+            "x_max_m": 3.1717723149234086e-05,
+            "y_min_m": -3.1134380833328784e-05,
+            "y_max_m": 3.1134380833328804e-05
+          }
+        },
+        {
+          "z_m": 0.5660326810523926,
+          "accuracy_passed": false,
+          "intensity_l2": 0.00641761321491812,
+          "field_l2_phase_aligned": 0.007700183530917662,
+          "field_l2_raw": 0.021807185884442044,
+          "removed_phase": -0.02040539226425471,
+          "power_relative_error": 0.00044534113922967133,
+          "reference_window_error": 3.2235170088767973e-10,
+          "reference_fwhm_m": 4.826104953207654e-06,
+          "samples_per_fwhm": [
+            4.805433826150638,
+            2.4098420728531176
+          ],
+          "mesh_error_pixels": 0.6178414060996162,
+          "output_mesh": {
+            "nx": 64,
+            "ny": 32,
+            "x_min_m": -3.163550087793371e-05,
+            "x_max_m": 3.1635500877933725e-05,
+            "y_min_m": -3.104129835618404e-05,
+            "y_max_m": 3.1041298356184054e-05
+          }
+        },
+        {
+          "z_m": 0.6412121540517004,
+          "accuracy_passed": false,
+          "intensity_l2": 0.004363634897865345,
+          "field_l2_phase_aligned": 0.0076996185286224384,
+          "field_l2_raw": 0.02180699194181289,
+          "removed_phase": -0.020405400002071535,
+          "power_relative_error": 0.00044569410927108866,
+          "reference_window_error": 8.677851548455351e-09,
+          "reference_fwhm_m": 4.492346407202756e-06,
+          "samples_per_fwhm": [
+            4.48473065791937,
+            2.2499113828982638
+          ],
+          "mesh_error_pixels": 0.7013173048964683,
+          "output_mesh": {
+            "nx": 64,
+            "ny": 32,
+            "x_min_m": -3.1553491752509746e-05,
+            "x_max_m": 3.155349175250975e-05,
+            "y_min_m": -3.0948494167777325e-05,
+            "y_max_m": 3.094849416777733e-05
+          }
+        },
+        {
+          "z_m": 0.7163916270510082,
+          "accuracy_passed": false,
+          "intensity_l2": 0.0027760512443205728,
+          "field_l2_phase_aligned": 0.007699455759620851,
+          "field_l2_raw": 0.021806936089756066,
+          "removed_phase": -0.02040540393675139,
+          "power_relative_error": 0.00044607685603370584,
+          "reference_window_error": 6.058721457868899e-08,
+          "reference_fwhm_m": 4.2796154705845655e-06,
+          "samples_per_fwhm": [
+            4.283464439371536,
+            2.149796143368838
+          ],
+          "mesh_error_pixels": 0.7850101617881062,
+          "output_mesh": {
+            "nx": 64,
+            "ny": 32,
+            "x_min_m": -3.147169522042131e-05,
+            "x_max_m": 3.1471695220421316e-05,
+            "y_min_m": -3.085596743610863e-05,
+            "y_max_m": 3.085596743610862e-05
+          }
+        },
+        {
+          "z_m": 0.791571100050316,
+          "accuracy_passed": false,
+          "intensity_l2": 0.0016963708081167046,
+          "field_l2_phase_aligned": 0.007699677723666126,
+          "field_l2_raw": 0.021806974840265215,
+          "removed_phase": -0.020405363877540626,
+          "power_relative_error": 0.000446459358145912,
+          "reference_window_error": 1.246482594918774e-07,
+          "reference_fwhm_m": 4.2063150168114086e-06,
+          "samples_per_fwhm": [
+            4.22104031957316,
+            2.119310942096977
+          ],
+          "mesh_error_pixels": 0.8689205406596187,
+          "output_mesh": {
+            "nx": 64,
+            "ny": 32,
+            "x_min_m": -3.1390110730559897e-05,
+            "x_max_m": 3.1390110730559897e-05,
+            "y_min_m": -3.076371733166538e-05,
+            "y_max_m": 3.076371733166537e-05
+          }
+        },
+        {
+          "z_m": 0.8667505730496237,
+          "accuracy_passed": false,
+          "intensity_l2": 0.0008174983961852783,
+          "field_l2_phase_aligned": 0.0076997871233276845,
+          "field_l2_raw": 0.02180696896500056,
+          "removed_phase": -0.02040531831559162,
+          "power_relative_error": 0.0004468990573044396,
+          "reference_window_error": 7.773040922032237e-08,
+          "reference_fwhm_m": 4.2796154705845655e-06,
+          "samples_per_fwhm": [
+            4.30575925711199,
+            2.1627085143081115
+          ],
+          "mesh_error_pixels": 0.9530490068616574,
+          "output_mesh": {
+            "nx": 64,
+            "ny": 32,
+            "x_min_m": -3.130873773324566e-05,
+            "x_max_m": 3.130873773324566e-05,
+            "y_min_m": -3.0671743027414984e-05,
+            "y_max_m": 3.067174302741497e-05
+          }
+        },
+        {
+          "z_m": 0.9419300460489315,
+          "accuracy_passed": false,
+          "intensity_l2": 0.0004301137335320019,
+          "field_l2_phase_aligned": 0.0076995883074394145,
+          "field_l2_raw": 0.021806905048904757,
+          "removed_phase": -0.020405326570512396,
+          "power_relative_error": 0.00044726661430583015,
+          "reference_window_error": 1.471326815938312e-08,
+          "reference_fwhm_m": 4.492346407202756e-06,
+          "samples_per_fwhm": [
+            4.531536910708831,
+            2.277019941419538
+          ],
+          "mesh_error_pixels": 1.0373961272142638,
+          "output_mesh": {
+            "nx": 64,
+            "ny": 32,
+            "x_min_m": -3.1227575680223677e-05,
+            "x_max_m": 3.1227575680223677e-05,
+            "y_min_m": -3.058004369879745e-05,
+            "y_max_m": 3.058004369879743e-05
+          }
+        },
+        {
+          "z_m": 1.0171095190482393,
+          "accuracy_passed": false,
+          "intensity_l2": 0.0006987351199336173,
+          "field_l2_phase_aligned": 0.007699192328884475,
+          "field_l2_raw": 0.021806779312376588,
+          "removed_phase": -0.020405342684046056,
+          "power_relative_error": 0.0004474961973968128,
+          "reference_window_error": 8.376817017818894e-10,
+          "reference_fwhm_m": 4.8261049532076534e-06,
+          "samples_per_fwhm": [
+            4.880859829485142,
+            2.453526279536937
+          ],
+          "mesh_error_pixels": 1.1219624700106607,
+          "output_mesh": {
+            "nx": 64,
+            "ny": 32,
+            "x_min_m": -3.114662402466028e-05,
+            "x_max_m": 3.114662402466028e-05,
+            "y_min_m": -3.048861852371796e-05,
+            "y_max_m": 3.048861852371793e-05
+          }
+        },
+        {
+          "z_m": 1.0922889920475471,
+          "accuracy_passed": false,
+          "intensity_l2": 0.001108343932249823,
+          "field_l2_phase_aligned": 0.00769922603493521,
+          "field_l2_raw": 0.021806800665418454,
+          "removed_phase": -0.020405354909173022,
+          "power_relative_error": 0.0004479119609426263,
+          "reference_window_error": 1.9037660337062334e-11,
+          "reference_fwhm_m": 5.257893771014262e-06,
+          "samples_per_fwhm": [
+            5.303762785909712,
+            2.6650502613220883
+          ],
+          "mesh_error_pixels": 1.0373961272142638,
+          "output_mesh": {
+            "nx": 64,
+            "ny": 32,
+            "x_min_m": -3.1227575680223677e-05,
+            "x_max_m": 3.122757568022369e-05,
+            "y_min_m": -3.0580043698797444e-05,
+            "y_max_m": 3.0580043698797424e-05
+          }
+        }
+      ],
+      "intensity_l2": 0.008392817490701218,
+      "field_l2_phase_aligned": 0.007700835726336992,
+      "power_relative_error": 0.0004479119609426263,
+      "median_s": 0.0562265730004583,
+      "q25_s": 0.055054348000339814,
+      "q75_s": 0.060373234999133274,
+      "status": "ok"
+    },
+    {
+      "power": 12,
+      "nx": 64,
+      "ny": 64,
+      "points": 4096,
+      "gpu_proof": {
+        "calls": 44,
+        "errors": 0,
+        "module_sha256": "74a16d8f4b8b698164f20e1b5c6775b1f4106b92c5ffd1e4ba01b7afde5ed328"
+      },
+      "setup_s": 0.007856350999645656,
+      "implementation": {
+        "device": "GPU",
+        "version": "4.2.1",
+        "api": "srwl_opt_setup_CRL + SRWLOptD + srwl.PropagElecField",
+        "lenslets_per_native_object": 1,
+        "lenslet_count": 1,
+        "semi_analytical_phase": true,
+        "scan": "native sequential drifts with field snapshots",
+        "transmission_mesh": {
+          "nx": 64,
+          "ny": 64,
+          "range_x_m": 5.500000000000001e-05,
+          "range_y_m": 5.500000000000001e-05
+        },
+        "module": "/home/mamich/miniconda3/envs/srw-gpu/lib/python3.12/site-packages/srwpy/srwlpy.so",
+        "module_sha256": "74a16d8f4b8b698164f20e1b5c6775b1f4106b92c5ffd1e4ba01b7afde5ed328",
+        "allocated_polarizations": [
+          "Ex",
+          "Ey (zero)"
+        ]
+      },
+      "first_call": {
+        "compute_s": 0.04830835099892283,
+        "export_s": 0.000174079001226346,
+        "total_s": 0.04848243000014918
+      },
+      "cold_setup_and_solution_s": 0.056338780999794835,
+      "samples": [
+        {
+          "compute_s": 0.05080053900019266,
+          "export_s": 0.00019098399934591725,
+          "total_s": 0.050991522999538574
+        },
+        {
+          "compute_s": 0.05028860299898952,
+          "export_s": 0.00019227100165153388,
+          "total_s": 0.05048087400064105
+        },
+        {
+          "compute_s": 0.05111971199949039,
+          "export_s": 0.0001922979990922613,
+          "total_s": 0.05131200999858265
+        },
+        {
+          "compute_s": 0.05010679499901016,
+          "export_s": 0.00017462899995734915,
+          "total_s": 0.05028142399896751
+        },
+        {
+          "compute_s": 0.05079924700112315,
+          "export_s": 0.0001736309986881679,
+          "total_s": 0.05097287799981132
+        }
+      ],
+      "dtype": "complex64",
+      "accuracy_passed": false,
+      "planes": [
+        {
+          "z_m": 0.49085320805308486,
+          "accuracy_passed": false,
+          "intensity_l2": 0.000695069556032308,
+          "field_l2_phase_aligned": 0.0025669280175481925,
+          "field_l2_raw": 0.00900282427575145,
+          "removed_phase": -0.008629569978686103,
+          "power_relative_error": 0.00018920730359539562,
+          "reference_window_error": 1.2212453270876722e-15,
+          "reference_fwhm_m": 5.257893771014261e-06,
+          "samples_per_fwhm": [
+            5.221645695003737,
+            5.231458911722557
+          ],
+          "mesh_error_pixels": 0.5938280622530732,
+          "output_mesh": {
+            "nx": 64,
+            "ny": 64,
+            "x_min_m": -3.171866945040423e-05,
+            "x_max_m": 3.171866945040422e-05,
+            "y_min_m": -3.165917129078898e-05,
+            "y_max_m": 3.1659171290788976e-05
+          }
+        },
+        {
+          "z_m": 0.5660326810523926,
+          "accuracy_passed": false,
+          "intensity_l2": 0.0003438071846171933,
+          "field_l2_phase_aligned": 0.0025669302864672265,
+          "field_l2_raw": 0.009002830836699366,
+          "removed_phase": -0.008629576712499702,
+          "power_relative_error": 0.0001894683721009871,
+          "reference_window_error": 2.7755575615628914e-15,
+          "reference_fwhm_m": 4.826104953207654e-06,
+          "samples_per_fwhm": [
+            4.805268189376233,
+            4.815704326351589
+          ],
+          "mesh_error_pixels": 0.6864858424915747,
+          "output_mesh": {
+            "nx": 64,
+            "ny": 64,
+            "x_min_m": -3.163659134825006e-05,
+            "x_max_m": 3.163659134825005e-05,
+            "y_min_m": -3.156803153261997e-05,
+            "y_max_m": 3.156803153261997e-05
+          }
+        },
+        {
+          "z_m": 0.6412121540517004,
+          "accuracy_passed": false,
+          "intensity_l2": 0.0002506565670657804,
+          "field_l2_phase_aligned": 0.0025669410650649115,
+          "field_l2_raw": 0.009002842001303005,
+          "removed_phase": -0.008629585879575668,
+          "power_relative_error": 0.0001898042488560625,
+          "reference_window_error": 3.552713678800501e-15,
+          "reference_fwhm_m": 4.492346407202756e-06,
+          "samples_per_fwhm": [
+            4.484555291229074,
+            4.495606914525686
+          ],
+          "mesh_error_pixels": 0.7794111341102148,
+          "output_mesh": {
+            "nx": 64,
+            "ny": 64,
+            "x_min_m": -3.155472563882768e-05,
+            "x_max_m": 3.155472563882766e-05,
+            "y_min_m": -3.1477154145674845e-05,
+            "y_max_m": 3.147715414567486e-05
+          }
+        },
+        {
+          "z_m": 0.7163916270510082,
+          "accuracy_passed": false,
+          "intensity_l2": 0.00024094609485037142,
+          "field_l2_phase_aligned": 0.002566953678018684,
+          "field_l2_raw": 0.009002856801195183,
+          "removed_phase": -0.008629598240756335,
+          "power_relative_error": 0.00019011549200664835,
+          "reference_window_error": 1.5543122344752192e-15,
+          "reference_fwhm_m": 4.2796154705845655e-06,
+          "samples_per_fwhm": [
+            4.283277091531743,
+            4.29508618358234
+          ],
+          "mesh_error_pixels": 0.8726047094385063,
+          "output_mesh": {
+            "nx": 64,
+            "ny": 64,
+            "x_min_m": -3.147307177253042e-05,
+            "x_max_m": 3.1473071772530405e-05,
+            "y_min_m": -3.138653837464485e-05,
+            "y_max_m": 3.1386538374644854e-05
+          }
+        },
+        {
+          "z_m": 0.791571100050316,
+          "accuracy_passed": false,
+          "intensity_l2": 0.00022893312002787318,
+          "field_l2_phase_aligned": 0.0025669602296831285,
+          "field_l2_raw": 0.00900286311446347,
+          "removed_phase": -0.00862960322122742,
+          "power_relative_error": 0.0001902741855490664,
+          "reference_window_error": 3.1086244689504383e-15,
+          "reference_fwhm_m": 4.2063150168114086e-06,
+          "samples_per_fwhm": [
+            4.220836140119952,
+            4.2337086620108355
+          ],
+          "mesh_error_pixels": 0.9660673430357456,
+          "output_mesh": {
+            "nx": 64,
+            "ny": 64,
+            "x_min_m": -3.1391629201173813e-05,
+            "x_max_m": 3.139162920117379e-05,
+            "y_min_m": -3.129618346639556e-05,
+            "y_max_m": 3.1296183466395565e-05
+          }
+        },
+        {
+          "z_m": 0.8667505730496237,
+          "accuracy_passed": false,
+          "intensity_l2": 0.00021886460657403634,
+          "field_l2_phase_aligned": 0.0025669708759064078,
+          "field_l2_raw": 0.009002881213665777,
+          "removed_phase": -0.008629619618055409,
+          "power_relative_error": 0.00019058922494763486,
+          "reference_window_error": 1.3322676295501878e-15,
+          "reference_fwhm_m": 4.2796154705845655e-06,
+          "samples_per_fwhm": [
+            4.305531025236054,
+            4.319922587837206
+          ],
+          "mesh_error_pixels": 1.0597998116974559,
+          "output_mesh": {
+            "nx": 64,
+            "ny": 64,
+            "x_min_m": -3.131039737799194e-05,
+            "x_max_m": 3.131039737799191e-05,
+            "y_min_m": -3.120608866996069e-05,
+            "y_max_m": 3.12060886699607e-05
+          }
+        },
+        {
+          "z_m": 0.9419300460489315,
+          "accuracy_passed": false,
+          "intensity_l2": 0.00021059563463186672,
+          "field_l2_phase_aligned": 0.0025669820215127493,
+          "field_l2_raw": 0.009002893763893072,
+          "removed_phase": -0.008629629850839858,
+          "power_relative_error": 0.00019079958858214674,
+          "reference_window_error": 2.220446049250313e-16,
+          "reference_fwhm_m": 4.492346407202756e-06,
+          "samples_per_fwhm": [
+            4.5312757105718395,
+            4.547749073488428
+          ],
+          "mesh_error_pixels": 1.1538028944618455,
+          "output_mesh": {
+            "nx": 64,
+            "ny": 64,
+            "x_min_m": -3.122937575763372e-05,
+            "x_max_m": 3.1229375757633696e-05,
+            "y_min_m": -3.111625323653579e-05,
+            "y_max_m": 3.111625323653581e-05
+          }
+        },
+        {
+          "z_m": 1.0171095190482393,
+          "accuracy_passed": false,
+          "intensity_l2": 0.00019656429749313338,
+          "field_l2_phase_aligned": 0.0025669970475709295,
+          "field_l2_raw": 0.009002901978502283,
+          "removed_phase": -0.008629634466295113,
+          "power_relative_error": 0.00019103808774922904,
+          "reference_window_error": 1.3322676295501878e-15,
+          "reference_fwhm_m": 4.8261049532076534e-06,
+          "samples_per_fwhm": [
+            4.880555874771525,
+            4.899728993551921
+          ],
+          "mesh_error_pixels": 1.2480773726162597,
+          "output_mesh": {
+            "nx": 64,
+            "ny": 64,
+            "x_min_m": -3.11485637961593e-05,
+            "x_max_m": 3.114856379615928e-05,
+            "y_min_m": -3.102667641947208e-05,
+            "y_max_m": 3.10266764194721e-05
+          }
+        },
+        {
+          "z_m": 1.0922889920475471,
+          "accuracy_passed": false,
+          "intensity_l2": 0.00018748534961164607,
+          "field_l2_phase_aligned": 0.0025669941453501793,
+          "field_l2_raw": 0.009002903014829162,
+          "removed_phase": -0.00862963718315499,
+          "power_relative_error": 0.0001913959890371686,
+          "reference_window_error": 5.551115123125783e-16,
+          "reference_fwhm_m": 5.257893771014262e-06,
+          "samples_per_fwhm": [
+            5.3034570742729,
+            5.322737687212257
+          ],
+          "mesh_error_pixels": 1.1538028944618455,
+          "output_mesh": {
+            "nx": 64,
+            "ny": 64,
+            "x_min_m": -3.122937575763372e-05,
+            "x_max_m": 3.1229375757633696e-05,
+            "y_min_m": -3.111625323653579e-05,
+            "y_max_m": 3.111625323653581e-05
+          }
+        }
+      ],
+      "intensity_l2": 0.000695069556032308,
+      "field_l2_phase_aligned": 0.0025669970475709295,
+      "power_relative_error": 0.0001913959890371686,
+      "median_s": 0.05097287799981132,
+      "q25_s": 0.05048087400064105,
+      "q75_s": 0.050991522999538574,
+      "status": "ok"
+    },
+    {
+      "power": 13,
+      "nx": 128,
+      "ny": 64,
+      "points": 8192,
+      "gpu_proof": {
+        "calls": 44,
+        "errors": 0,
+        "module_sha256": "74a16d8f4b8b698164f20e1b5c6775b1f4106b92c5ffd1e4ba01b7afde5ed328"
+      },
+      "setup_s": 0.009470113000134006,
+      "implementation": {
+        "device": "GPU",
+        "version": "4.2.1",
+        "api": "srwl_opt_setup_CRL + SRWLOptD + srwl.PropagElecField",
+        "lenslets_per_native_object": 1,
+        "lenslet_count": 1,
+        "semi_analytical_phase": true,
+        "scan": "native sequential drifts with field snapshots",
+        "transmission_mesh": {
+          "nx": 128,
+          "ny": 64,
+          "range_x_m": 5.500000000000001e-05,
+          "range_y_m": 5.500000000000001e-05
+        },
+        "module": "/home/mamich/miniconda3/envs/srw-gpu/lib/python3.12/site-packages/srwpy/srwlpy.so",
+        "module_sha256": "74a16d8f4b8b698164f20e1b5c6775b1f4106b92c5ffd1e4ba01b7afde5ed328",
+        "allocated_polarizations": [
+          "Ex",
+          "Ey (zero)"
+        ]
+      },
+      "first_call": {
+        "compute_s": 0.05198986200048239,
+        "export_s": 0.0002106060001096921,
+        "total_s": 0.05220046800059208
+      },
+      "cold_setup_and_solution_s": 0.06167058100072609,
+      "samples": [
+        {
+          "compute_s": 0.05008411099879595,
+          "export_s": 0.00022514800002682023,
+          "total_s": 0.05030925899882277
+        },
+        {
+          "compute_s": 0.05298944999958621,
+          "export_s": 0.0002946360000350978,
+          "total_s": 0.05328408599962131
+        },
+        {
+          "compute_s": 0.0516710449992388,
+          "export_s": 0.0002206090011895867,
+          "total_s": 0.05189165400042839
+        },
+        {
+          "compute_s": 0.051513499000066076,
+          "export_s": 0.00022127199918031693,
+          "total_s": 0.05173477099924639
+        },
+        {
+          "compute_s": 0.05152808699858724,
+          "export_s": 0.00021653300063917413,
+          "total_s": 0.051744619999226416
+        }
+      ],
+      "dtype": "complex64",
+      "accuracy_passed": false,
+      "planes": [
+        {
+          "z_m": 0.49085320805308486,
+          "accuracy_passed": false,
+          "intensity_l2": 0.0004844279203509774,
+          "field_l2_phase_aligned": 0.0018791362826789454,
+          "field_l2_raw": 0.005673350079065021,
+          "removed_phase": -0.005353275493612289,
+          "power_relative_error": 0.00011805115230312246,
+          "reference_window_error": 3.774758283725532e-15,
+          "reference_fwhm_m": 5.257893771014261e-06,
+          "samples_per_fwhm": [
+            10.441828322911059,
+            5.230788440670519
+          ],
+          "mesh_error_pixels": 1.066675786794888,
+          "output_mesh": {
+            "nx": 128,
+            "ny": 64,
+            "x_min_m": -3.197488448711856e-05,
+            "x_max_m": 3.197488448711854e-05,
+            "y_min_m": -3.166322929430476e-05,
+            "y_max_m": 3.166322929430477e-05
+          }
+        },
+        {
+          "z_m": 0.5660326810523926,
+          "accuracy_passed": false,
+          "intensity_l2": 0.00022895485927074024,
+          "field_l2_phase_aligned": 0.0018791410418297022,
+          "field_l2_raw": 0.005673345250716713,
+          "removed_phase": -0.00535326921248176,
+          "power_relative_error": 0.00011842989927224323,
+          "reference_window_error": 1.4432899320127035e-15,
+          "reference_fwhm_m": 4.826104953207654e-06,
+          "samples_per_fwhm": [
+            9.608980844758563,
+            4.814991125648684
+          ],
+          "mesh_error_pixels": 1.2327789705755534,
+          "output_mesh": {
+            "nx": 128,
+            "ny": 64,
+            "x_min_m": -3.1892837490237085e-05,
+            "x_max_m": 3.1892837490237044e-05,
+            "y_min_m": -3.157270741710054e-05,
+            "y_max_m": 3.157270741710055e-05
+          }
+        },
+        {
+          "z_m": 0.6412121540517004,
+          "accuracy_passed": false,
+          "intensity_l2": 0.00015834716660986128,
+          "field_l2_phase_aligned": 0.0018791509569785925,
+          "field_l2_raw": 0.005673356738073641,
+          "removed_phase": -0.005353278319166225,
+          "power_relative_error": 0.00011873799371775462,
+          "reference_window_error": 5.329070518200751e-15,
+          "reference_fwhm_m": 4.492346407202756e-06,
+          "samples_per_fwhm": [
+            8.967463697149352,
+            4.4948514903178705
+          ],
+          "mesh_error_pixels": 1.399309468714953,
+          "output_mesh": {
+            "nx": 128,
+            "ny": 64,
+            "x_min_m": -3.1811001024521096e-05,
+            "x_max_m": 3.181100102452105e-05,
+            "y_min_m": -3.1482444332522186e-05,
+            "y_max_m": 3.148244433252219e-05
+          }
+        },
+        {
+          "z_m": 0.7163916270510082,
+          "accuracy_passed": false,
+          "intensity_l2": 0.0001881681734347911,
+          "field_l2_phase_aligned": 0.0018791591372638169,
+          "field_l2_raw": 0.005673357768791724,
+          "removed_phase": -0.005353276866256594,
+          "power_relative_error": 0.00011898181897596061,
+          "reference_window_error": 7.549516567451064e-15,
+          "reference_fwhm_m": 4.2796154705845655e-06,
+          "samples_per_fwhm": [
+            8.564794807285356,
+            4.294278824021533
+          ],
+          "mesh_error_pixels": 1.5662683805151387,
+          "output_mesh": {
+            "nx": 128,
+            "ny": 64,
+            "x_min_m": -3.172937454975128e-05,
+            "x_max_m": 3.1729374549751234e-05,
+            "y_min_m": -3.139243930070852e-05,
+            "y_max_m": 3.1392439300708515e-05
+          }
+        },
+        {
+          "z_m": 0.791571100050316,
+          "accuracy_passed": false,
+          "intensity_l2": 0.0001458691565418848,
+          "field_l2_phase_aligned": 0.0018791678447533599,
+          "field_l2_raw": 0.005673357521095016,
+          "removed_phase": -0.005353274185578801,
+          "power_relative_error": 0.00011945895452825095,
+          "reference_window_error": 3.774758283725532e-15,
+          "reference_fwhm_m": 4.2063150168114086e-06,
+          "samples_per_fwhm": [
+            8.439754866924742,
+            4.232828435036258
+          ],
+          "mesh_error_pixels": 1.733656808106094,
+          "output_mesh": {
+            "nx": 128,
+            "ny": 64,
+            "x_min_m": -3.164795752709454e-05,
+            "x_max_m": 3.164795752709449e-05,
+            "y_min_m": -3.130269158391354e-05,
+            "y_max_m": 3.130269158391354e-05
+          }
+        },
+        {
+          "z_m": 0.8667505730496237,
+          "accuracy_passed": false,
+          "intensity_l2": 0.00016316863031843953,
+          "field_l2_phase_aligned": 0.0018791795574847473,
+          "field_l2_raw": 0.005673367474891176,
+          "removed_phase": -0.005353281154392957,
+          "power_relative_error": 0.00011985563503613683,
+          "reference_window_error": 3.1086244689504383e-15,
+          "reference_fwhm_m": 4.2796154705845655e-06,
+          "samples_per_fwhm": [
+            8.608918795347549,
+            4.318938314399229
+          ],
+          "mesh_error_pixels": 1.901475856453262,
+          "output_mesh": {
+            "nx": 128,
+            "ny": 64,
+            "x_min_m": -3.156674941910038e-05,
+            "x_max_m": 3.1566749419100326e-05,
+            "y_min_m": -3.1213200446500395e-05,
+            "y_max_m": 3.121320044650039e-05
+          }
+        },
+        {
+          "z_m": 0.9419300460489315,
+          "accuracy_passed": false,
+          "intensity_l2": 0.0001644319419998564,
+          "field_l2_phase_aligned": 0.001879198519668962,
+          "field_l2_raw": 0.005673376885146744,
+          "removed_phase": -0.005353284894612715,
+          "power_relative_error": 0.0001201719575355531,
+          "reference_window_error": 4.773959005888173e-15,
+          "reference_fwhm_m": 4.492346407202756e-06,
+          "samples_per_fwhm": [
+            9.060098605519908,
+            4.546622228962615
+          ],
+          "mesh_error_pixels": 2.069726633364567,
+          "output_mesh": {
+            "nx": 128,
+            "ny": 64,
+            "x_min_m": -3.148574968969743e-05,
+            "x_max_m": 3.148574968969738e-05,
+            "y_min_m": -3.112396515493533e-05,
+            "y_max_m": 3.1123965154935316e-05
+          }
+        },
+        {
+          "z_m": 1.0171095190482393,
+          "accuracy_passed": false,
+          "intensity_l2": 0.0001268436186667415,
+          "field_l2_phase_aligned": 0.0018792106520509125,
+          "field_l2_raw": 0.005673388359131263,
+          "removed_phase": -0.005353293131802562,
+          "power_relative_error": 0.00012042260118916293,
+          "reference_window_error": 5.10702591327572e-15,
+          "reference_fwhm_m": 4.8261049532076534e-06,
+          "samples_per_fwhm": [
+            9.758257484039623,
+            4.89841725829337
+          ],
+          "mesh_error_pixels": 2.2384102494978793,
+          "output_mesh": {
+            "nx": 128,
+            "ny": 64,
+            "x_min_m": -3.140495780418984e-05,
+            "x_max_m": 3.140495780418981e-05,
+            "y_min_m": -3.103498497778169e-05,
+            "y_max_m": 3.103498497778167e-05
+          }
+        },
+        {
+          "z_m": 1.0922889920475471,
+          "accuracy_passed": false,
+          "intensity_l2": 0.00012293071489893252,
+          "field_l2_phase_aligned": 0.0018792141207331844,
+          "field_l2_raw": 0.00567339114590944,
+          "removed_phase": -0.0053532952212648685,
+          "power_relative_error": 0.00012068676445342597,
+          "reference_window_error": 5.218048215738236e-15,
+          "reference_fwhm_m": 5.257893771014262e-06,
+          "samples_per_fwhm": [
+            10.604043345001132,
+            5.3214188154521285
+          ],
+          "mesh_error_pixels": 2.0697266333645263,
+          "output_mesh": {
+            "nx": 128,
+            "ny": 64,
+            "x_min_m": -3.148574968969742e-05,
+            "x_max_m": 3.14857496896974e-05,
+            "y_min_m": -3.112396515493533e-05,
+            "y_max_m": 3.1123965154935316e-05
+          }
+        }
+      ],
+      "intensity_l2": 0.0004844279203509774,
+      "field_l2_phase_aligned": 0.0018792141207331844,
+      "power_relative_error": 0.00012068676445342597,
+      "median_s": 0.051744619999226416,
+      "q25_s": 0.05173477099924639,
+      "q75_s": 0.05189165400042839,
+      "status": "ok"
+    },
+    {
+      "power": 14,
+      "nx": 128,
+      "ny": 128,
+      "points": 16384,
+      "gpu_proof": {
+        "calls": 44,
+        "errors": 0,
+        "module_sha256": "74a16d8f4b8b698164f20e1b5c6775b1f4106b92c5ffd1e4ba01b7afde5ed328"
+      },
+      "setup_s": 0.012516079999841168,
+      "implementation": {
+        "device": "GPU",
+        "version": "4.2.1",
+        "api": "srwl_opt_setup_CRL + SRWLOptD + srwl.PropagElecField",
+        "lenslets_per_native_object": 1,
+        "lenslet_count": 1,
+        "semi_analytical_phase": true,
+        "scan": "native sequential drifts with field snapshots",
+        "transmission_mesh": {
+          "nx": 128,
+          "ny": 128,
+          "range_x_m": 5.500000000000001e-05,
+          "range_y_m": 5.500000000000001e-05
+        },
+        "module": "/home/mamich/miniconda3/envs/srw-gpu/lib/python3.12/site-packages/srwpy/srwlpy.so",
+        "module_sha256": "74a16d8f4b8b698164f20e1b5c6775b1f4106b92c5ffd1e4ba01b7afde5ed328",
+        "allocated_polarizations": [
+          "Ex",
+          "Ey (zero)"
+        ]
+      },
+      "first_call": {
+        "compute_s": 0.04993748100059747,
+        "export_s": 0.00027066599977843,
+        "total_s": 0.0502081470003759
+      },
+      "cold_setup_and_solution_s": 0.06272422700021707,
+      "samples": [
+        {
+          "compute_s": 0.05047375000140164,
+          "export_s": 0.00026360999981989153,
+          "total_s": 0.05073736000122153
+        },
+        {
+          "compute_s": 0.05262747499909892,
+          "export_s": 0.0002687680007511517,
+          "total_s": 0.052896242999850074
+        },
+        {
+          "compute_s": 0.052675165999971796,
+          "export_s": 0.0002622320007503731,
+          "total_s": 0.05293739800072217
+        },
+        {
+          "compute_s": 0.051425640000161366,
+          "export_s": 0.0002651089998835232,
+          "total_s": 0.05169074900004489
+        },
+        {
+          "compute_s": 0.05431534499984991,
+          "export_s": 0.0002650089991220739,
+          "total_s": 0.05458035399897199
+        }
+      ],
+      "dtype": "complex64",
+      "accuracy_passed": true,
+      "planes": [
+        {
+          "z_m": 0.49085320805308486,
+          "accuracy_passed": true,
+          "intensity_l2": 5.603903363727895e-05,
+          "field_l2_phase_aligned": 0.000689848719044222,
+          "field_l2_raw": 0.0021885047130645436,
+          "removed_phase": -0.0020769604462706256,
+          "power_relative_error": 4.6592395567368605e-05,
+          "reference_window_error": 1.5543122344752192e-15,
+          "reference_fwhm_m": 5.257893771014261e-06,
+          "samples_per_fwhm": [
+            10.440542148074954,
+            10.45023314490461
+          ],
+          "mesh_error_pixels": 1.1186467060549172,
+          "output_mesh": {
+            "nx": 128,
+            "ny": 128,
+            "x_min_m": -3.1978823486763505e-05,
+            "x_max_m": 3.197882348676351e-05,
+            "y_min_m": -3.194916800705068e-05,
+            "y_max_m": 3.1949168007050683e-05
+          }
+        },
+        {
+          "z_m": 0.5660326810523926,
+          "accuracy_passed": true,
+          "intensity_l2": 5.914963569146778e-05,
+          "field_l2_phase_aligned": 0.000689861919969552,
+          "field_l2_raw": 0.0021885031901231968,
+          "removed_phase": -0.0020769545717783913,
+          "power_relative_error": 4.681391768701637e-05,
+          "reference_window_error": 1.1102230246251565e-15,
+          "reference_fwhm_m": 4.826104953207654e-06,
+          "samples_per_fwhm": [
+            9.607613441261945,
+            9.617917559838737
+          ],
+          "mesh_error_pixels": 1.2929828997278952,
+          "output_mesh": {
+            "nx": 128,
+            "ny": 128,
+            "x_min_m": -3.1897376638045855e-05,
+            "x_max_m": 3.189737663804585e-05,
+            "y_min_m": -3.1863203507623516e-05,
+            "y_max_m": 3.186320350762354e-05
+          }
+        },
+        {
+          "z_m": 0.6412121540517004,
+          "accuracy_passed": true,
+          "intensity_l2": 6.154574773803616e-05,
+          "field_l2_phase_aligned": 0.000689860604550064,
+          "field_l2_raw": 0.0021885038311192442,
+          "removed_phase": -0.0020769559000945246,
+          "power_relative_error": 4.72298058996623e-05,
+          "reference_window_error": 2.886579864025407e-15,
+          "reference_fwhm_m": 4.492346407202756e-06,
+          "samples_per_fwhm": [
+            8.966016044898414,
+            8.976925918770096
+          ],
+          "mesh_error_pixels": 1.4677894391907158,
+          "output_mesh": {
+            "nx": 128,
+            "ny": 128,
+            "x_min_m": -3.1816137226264364e-05,
+            "x_max_m": 3.181613722626434e-05,
+            "y_min_m": -3.177747030984278e-05,
+            "y_max_m": 3.177747030984281e-05
+          }
+        },
+        {
+          "z_m": 0.7163916270510082,
+          "accuracy_passed": true,
+          "intensity_l2": 0.00016513673283998742,
+          "field_l2_phase_aligned": 0.0006898611919004129,
+          "field_l2_raw": 0.0021885059325335472,
+          "removed_phase": -0.002076958047088366,
+          "power_relative_error": 4.747584497721835e-05,
+          "reference_window_error": 3.4416913763379853e-15,
+          "reference_fwhm_m": 4.2796154705845655e-06,
+          "samples_per_fwhm": [
+            8.563248325578273,
+            8.574904031559234
+          ],
+          "mesh_error_pixels": 1.6430675934005765,
+          "output_mesh": {
+            "nx": 128,
+            "ny": 128,
+            "x_min_m": -3.1735104723098005e-05,
+            "x_max_m": 3.1735104723097985e-05,
+            "y_min_m": -3.1691967791353274e-05,
+            "y_max_m": 3.1691967791353295e-05
+          }
+        },
+        {
+          "z_m": 0.791571100050316,
+          "accuracy_passed": true,
+          "intensity_l2": 6.839617276066854e-05,
+          "field_l2_phase_aligned": 0.0006898673090915506,
+          "field_l2_raw": 0.0021885116756450097,
+          "removed_phase": -0.0020769621607626605,
+          "power_relative_error": 4.7656567385034876e-05,
+          "reference_window_error": 1.5543122344752192e-15,
+          "reference_fwhm_m": 4.2063150168114086e-06,
+          "samples_per_fwhm": [
+            8.43806952385473,
+            8.450772874744057
+          ],
+          "mesh_error_pixels": 1.8188186347381476,
+          "output_mesh": {
+            "nx": 128,
+            "ny": 128,
+            "x_min_m": -3.1654278601571337e-05,
+            "x_max_m": 3.165427860157133e-05,
+            "y_min_m": -3.160669533147438e-05,
+            "y_max_m": 3.16066953314744e-05
+          }
+        },
+        {
+          "z_m": 0.8667505730496237,
+          "accuracy_passed": true,
+          "intensity_l2": 0.00012993471774529243,
+          "field_l2_phase_aligned": 0.0006898704275960505,
+          "field_l2_raw": 0.0021885094291606982,
+          "removed_phase": -0.0020769589527282594,
+          "power_relative_error": 4.803212255288791e-05,
+          "reference_window_error": 4.884981308350689e-15,
+          "reference_fwhm_m": 4.2796154705845655e-06,
+          "samples_per_fwhm": [
+            8.607035000180103,
+            8.621235324190227
+          ],
+          "mesh_error_pixels": 1.995043839016985,
+          "output_mesh": {
+            "nx": 128,
+            "ny": 128,
+            "x_min_m": -3.157365833605107e-05,
+            "x_max_m": 3.157365833605106e-05,
+            "y_min_m": -3.15216523111955e-05,
+            "y_max_m": 3.152165231119551e-05
+          }
+        },
+        {
+          "z_m": 0.9419300460489315,
+          "accuracy_passed": true,
+          "intensity_l2": 0.00014249216775015795,
+          "field_l2_phase_aligned": 0.0006898768172757014,
+          "field_l2_raw": 0.002188507960031916,
+          "removed_phase": -0.002076955469715459,
+          "power_relative_error": 4.8393178116445945e-05,
+          "reference_window_error": 1.021405182655144e-14,
+          "reference_fwhm_m": 4.492346407202756e-06,
+          "samples_per_fwhm": [
+            9.057942785183549,
+            9.07419492477051
+          ],
+          "mesh_error_pixels": 2.1717444854925807,
+          "output_mesh": {
+            "nx": 128,
+            "ny": 128,
+            "x_min_m": -3.1493243402242655e-05,
+            "x_max_m": 3.149324340224264e-05,
+            "y_min_m": -3.14368381131716e-05,
+            "y_max_m": 3.1436838113171626e-05
+          }
+        },
+        {
+          "z_m": 1.0171095190482393,
+          "accuracy_passed": true,
+          "intensity_l2": 6.0814153959577906e-05,
+          "field_l2_phase_aligned": 0.0006898790780701436,
+          "field_l2_raw": 0.002188509552134322,
+          "removed_phase": -0.0020769566027392544,
+          "power_relative_error": 4.879053125228516e-05,
+          "reference_window_error": 4.440892098500626e-16,
+          "reference_fwhm_m": 4.8261049532076534e-06,
+          "samples_per_fwhm": [
+            9.755748890103096,
+            9.774661907505896
+          ],
+          "mesh_error_pixels": 2.348921856871856,
+          "output_mesh": {
+            "nx": 128,
+            "ny": 128,
+            "x_min_m": -3.141303327718685e-05,
+            "x_max_m": 3.141303327718685e-05,
+            "y_min_m": -3.1352252121718706e-05,
+            "y_max_m": 3.1352252121718726e-05
+          }
+        },
+        {
+          "z_m": 1.0922889920475471,
+          "accuracy_passed": true,
+          "intensity_l2": 6.758773310243388e-05,
+          "field_l2_phase_aligned": 0.0006898773960522746,
+          "field_l2_raw": 0.00218850177488036,
+          "removed_phase": -0.0020769490877469996,
+          "power_relative_error": 4.9024473804504254e-05,
+          "reference_window_error": 9.769962616701378e-15,
+          "reference_fwhm_m": 5.257893771014262e-06,
+          "samples_per_fwhm": [
+            10.60152014814797,
+            10.620541838764463
+          ],
+          "mesh_error_pixels": 2.1717444854925807,
+          "output_mesh": {
+            "nx": 128,
+            "ny": 128,
+            "x_min_m": -3.1493243402242655e-05,
+            "x_max_m": 3.1493243402242655e-05,
+            "y_min_m": -3.14368381131716e-05,
+            "y_max_m": 3.143683811317161e-05
+          }
+        }
+      ],
+      "intensity_l2": 0.00016513673283998742,
+      "field_l2_phase_aligned": 0.0006898790780701436,
+      "power_relative_error": 4.9024473804504254e-05,
+      "median_s": 0.052896242999850074,
+      "q25_s": 0.05169074900004489,
+      "q75_s": 0.05293739800072217,
+      "status": "ok"
+    },
+    {
+      "power": 15,
+      "nx": 256,
+      "ny": 128,
+      "points": 32768,
+      "gpu_proof": {
+        "calls": 44,
+        "errors": 0,
+        "module_sha256": "74a16d8f4b8b698164f20e1b5c6775b1f4106b92c5ffd1e4ba01b7afde5ed328"
+      },
+      "setup_s": 0.01861468000060995,
+      "implementation": {
+        "device": "GPU",
+        "version": "4.2.1",
+        "api": "srwl_opt_setup_CRL + SRWLOptD + srwl.PropagElecField",
+        "lenslets_per_native_object": 1,
+        "lenslet_count": 1,
+        "semi_analytical_phase": true,
+        "scan": "native sequential drifts with field snapshots",
+        "transmission_mesh": {
+          "nx": 256,
+          "ny": 128,
+          "range_x_m": 5.500000000000001e-05,
+          "range_y_m": 5.500000000000001e-05
+        },
+        "module": "/home/mamich/miniconda3/envs/srw-gpu/lib/python3.12/site-packages/srwpy/srwlpy.so",
+        "module_sha256": "74a16d8f4b8b698164f20e1b5c6775b1f4106b92c5ffd1e4ba01b7afde5ed328",
+        "allocated_polarizations": [
+          "Ex",
+          "Ey (zero)"
+        ]
+      },
+      "first_call": {
+        "compute_s": 0.05197133900037443,
+        "export_s": 0.0003749409988813568,
+        "total_s": 0.052346279999255785
+      },
+      "cold_setup_and_solution_s": 0.07096095999986574,
+      "samples": [
+        {
+          "compute_s": 0.05027506000078574,
+          "export_s": 0.00036532400008582044,
+          "total_s": 0.05064038400087156
+        },
+        {
+          "compute_s": 0.05324291299984907,
+          "export_s": 0.00038546200084965676,
+          "total_s": 0.053628375000698725
+        },
+        {
+          "compute_s": 0.053057303999594296,
+          "export_s": 0.00038029899951652624,
+          "total_s": 0.05343760299911082
+        },
+        {
+          "compute_s": 0.053645699999833596,
+          "export_s": 0.0003713629994308576,
+          "total_s": 0.054017062999264454
+        },
+        {
+          "compute_s": 0.05287243599923386,
+          "export_s": 0.00037828499989700504,
+          "total_s": 0.05325072099913086
+        }
+      ],
+      "dtype": "complex64",
+      "accuracy_passed": true,
+      "planes": [
+        {
+          "z_m": 0.49085320805308486,
+          "accuracy_passed": true,
+          "intensity_l2": 4.107276562535022e-05,
+          "field_l2_phase_aligned": 0.0005025920602798259,
+          "field_l2_raw": 0.001387059670471685,
+          "removed_phase": -0.0012928112213309861,
+          "power_relative_error": 2.95085658833516e-05,
+          "reference_window_error": 1.7763568394002505e-15,
+          "reference_fwhm_m": 5.257893771014261e-06,
+          "samples_per_fwhm": [
+            20.886675803285794,
+            10.450211172822616
+          ],
+          "mesh_error_pixels": 2.1604929482519353,
+          "output_mesh": {
+            "nx": 256,
+            "ny": 128,
+            "x_min_m": -3.209612971054269e-05,
+            "x_max_m": 3.20961297105427e-05,
+            "y_min_m": -3.1949235181744815e-05,
+            "y_max_m": 3.19492351817448e-05
+          }
+        },
+        {
+          "z_m": 0.5660326810523926,
+          "accuracy_passed": true,
+          "intensity_l2": 4.3046570307980604e-05,
+          "field_l2_phase_aligned": 0.0005025995162641866,
+          "field_l2_raw": 0.0013870603723063692,
+          "removed_phase": -0.0012928091248688102,
+          "power_relative_error": 2.966070570109558e-05,
+          "reference_window_error": 5.88418203051333e-15,
+          "reference_fwhm_m": 4.826104953207654e-06,
+          "samples_per_fwhm": [
+            19.221171612004998,
+            9.617894194688663
+          ],
+          "mesh_error_pixels": 2.4969742677998004,
+          "output_mesh": {
+            "nx": 256,
+            "ny": 128,
+            "x_min_m": -3.201305279172815e-05,
+            "x_max_m": 3.2013052791728156e-05,
+            "y_min_m": -3.1863280914227694e-05,
+            "y_max_m": 3.186328091422768e-05
+          }
+        },
+        {
+          "z_m": 0.6412121540517004,
+          "accuracy_passed": true,
+          "intensity_l2": 4.622705473681979e-05,
+          "field_l2_phase_aligned": 0.0005025958892282596,
+          "field_l2_raw": 0.0013870511008597893,
+          "removed_phase": -0.0012928006349242072,
+          "power_relative_error": 2.980765437532451e-05,
+          "reference_window_error": 7.105427357601002e-15,
+          "reference_fwhm_m": 4.492346407202756e-06,
+          "samples_per_fwhm": [
+            17.938325786388816,
+            8.976901177226503
+          ],
+          "mesh_error_pixels": 2.8343287883961836,
+          "output_mesh": {
+            "nx": 256,
+            "ny": 128,
+            "x_min_m": -3.193019090738979e-05,
+            "x_max_m": 3.193019090738979e-05,
+            "y_min_m": -3.177755789281279e-05,
+            "y_max_m": 3.1777557892812775e-05
+          }
+        },
+        {
+          "z_m": 0.7163916270510082,
+          "accuracy_passed": true,
+          "intensity_l2": 0.00011451704173006557,
+          "field_l2_phase_aligned": 0.000502600384634992,
+          "field_l2_raw": 0.0013870451246465378,
+          "removed_phase": -0.0012927925086634916,
+          "power_relative_error": 2.9911130788096152e-05,
+          "reference_window_error": 1.2878587085651816e-14,
+          "reference_fwhm_m": 4.2796154705845655e-06,
+          "samples_per_fwhm": [
+            17.13322010168479,
+            8.574877595839428
+          ],
+          "mesh_error_pixels": 3.172558776081107,
+          "output_mesh": {
+            "nx": 256,
+            "ny": 128,
+            "x_min_m": -3.184754350093709e-05,
+            "x_max_m": 3.184754350093708e-05,
+            "y_min_m": -3.169206549536973e-05,
+            "y_max_m": 3.1692065495369715e-05
+          }
+        },
+        {
+          "z_m": 0.791571100050316,
+          "accuracy_passed": true,
+          "intensity_l2": 6.16468110828247e-05,
+          "field_l2_phase_aligned": 0.0005025991958930828,
+          "field_l2_raw": 0.0013870422988479989,
+          "removed_phase": -0.0012927899866167227,
+          "power_relative_error": 3.0058596890314426e-05,
+          "reference_window_error": 1.3766765505351941e-14,
+          "reference_fwhm_m": 4.2063150168114086e-06,
+          "samples_per_fwhm": [
+            16.883466304782612,
+            8.450744060076687
+          ],
+          "mesh_error_pixels": 3.5116665027747813,
+          "output_mesh": {
+            "nx": 256,
+            "ny": 128,
+            "x_min_m": -3.176511001722018e-05,
+            "x_max_m": 3.1765110017220165e-05,
+            "y_min_m": -3.160680310144189e-05,
+            "y_max_m": 3.160680310144187e-05
+          }
+        },
+        {
+          "z_m": 0.8667505730496237,
+          "accuracy_passed": true,
+          "intensity_l2": 0.00011656683959108457,
+          "field_l2_phase_aligned": 0.0005026002125104986,
+          "field_l2_raw": 0.0013870376833110692,
+          "removed_phase": -0.0012927847255683894,
+          "power_relative_error": 3.032563275129352e-05,
+          "reference_window_error": 2.220446049250313e-16,
+          "reference_fwhm_m": 4.2796154705845655e-06,
+          "samples_per_fwhm": [
+            17.222260159292638,
+            8.621203110957431
+          ],
+          "mesh_error_pixels": 3.851654246293638,
+          "output_mesh": {
+            "nx": 256,
+            "ny": 128,
+            "x_min_m": -3.168288990252614e-05,
+            "x_max_m": 3.1682889902526126e-05,
+            "y_min_m": -3.152177009224189e-05,
+            "y_max_m": 3.152177009224187e-05
+          }
+        },
+        {
+          "z_m": 0.9419300460489315,
+          "accuracy_passed": true,
+          "intensity_l2": 0.00011291336281939795,
+          "field_l2_phase_aligned": 0.0005025984035192235,
+          "field_l2_raw": 0.0013870390640301873,
+          "removed_phase": -0.0012927869607210157,
+          "power_relative_error": 3.048173005193444e-05,
+          "reference_window_error": 3.219646771412954e-15,
+          "reference_fwhm_m": 4.492346407202756e-06,
+          "samples_per_fwhm": [
+            18.12525852791916,
+            9.07415805369476
+          ],
+          "mesh_error_pixels": 4.192524290364994,
+          "output_mesh": {
+            "nx": 256,
+            "ny": 128,
+            "x_min_m": -3.160088260457527e-05,
+            "x_max_m": 3.160088260457526e-05,
+            "y_min_m": -3.1436965850647096e-05,
+            "y_max_m": 3.143696585064709e-05
+          }
+        },
+        {
+          "z_m": 1.0171095190482393,
+          "accuracy_passed": true,
+          "intensity_l2": 4.388338589243481e-05,
+          "field_l2_phase_aligned": 0.000502593791018133,
+          "field_l2_raw": 0.0013870314439457304,
+          "removed_phase": -0.001292780647972807,
+          "power_relative_error": 3.069764030727562e-05,
+          "reference_window_error": 4.884981308350689e-15,
+          "reference_fwhm_m": 4.8261049532076534e-06,
+          "samples_per_fwhm": [
+            19.522404641894028,
+            9.774618995965325
+          ],
+          "mesh_error_pixels": 4.534278924642789,
+          "output_mesh": {
+            "nx": 256,
+            "ny": 128,
+            "x_min_m": -3.151908757251738e-05,
+            "x_max_m": 3.151908757251737e-05,
+            "y_min_m": -3.1352389761195135e-05,
+            "y_max_m": 3.135238976119513e-05
+          }
+        },
+        {
+          "z_m": 1.0922889920475471,
+          "accuracy_passed": true,
+          "intensity_l2": 5.2218941783479524e-05,
+          "field_l2_phase_aligned": 0.0005025915535607512,
+          "field_l2_raw": 0.001387029487941293,
+          "removed_phase": -0.001292779522112145,
+          "power_relative_error": 3.101605915567518e-05,
+          "reference_window_error": 3.774758283725532e-15,
+          "reference_fwhm_m": 5.257893771014262e-06,
+          "samples_per_fwhm": [
+            21.214010513341083,
+            10.620498684434423
+          ],
+          "mesh_error_pixels": 4.192524290364966,
+          "output_mesh": {
+            "nx": 256,
+            "ny": 128,
+            "x_min_m": -3.160088260457528e-05,
+            "x_max_m": 3.1600882604575263e-05,
+            "y_min_m": -3.14369658506471e-05,
+            "y_max_m": 3.1436965850647096e-05
+          }
+        }
+      ],
+      "intensity_l2": 0.00011656683959108457,
+      "field_l2_phase_aligned": 0.000502600384634992,
+      "power_relative_error": 3.101605915567518e-05,
+      "median_s": 0.05343760299911082,
+      "q25_s": 0.05325072099913086,
+      "q75_s": 0.053628375000698725,
+      "status": "ok"
+    },
+    {
+      "power": 16,
+      "nx": 256,
+      "ny": 256,
+      "points": 65536,
+      "gpu_proof": {
+        "calls": 44,
+        "errors": 0,
+        "module_sha256": "74a16d8f4b8b698164f20e1b5c6775b1f4106b92c5ffd1e4ba01b7afde5ed328"
+      },
+      "setup_s": 0.031221495000863797,
+      "implementation": {
+        "device": "GPU",
+        "version": "4.2.1",
+        "api": "srwl_opt_setup_CRL + SRWLOptD + srwl.PropagElecField",
+        "lenslets_per_native_object": 1,
+        "lenslet_count": 1,
+        "semi_analytical_phase": true,
+        "scan": "native sequential drifts with field snapshots",
+        "transmission_mesh": {
+          "nx": 256,
+          "ny": 256,
+          "range_x_m": 5.500000000000001e-05,
+          "range_y_m": 5.500000000000001e-05
+        },
+        "module": "/home/mamich/miniconda3/envs/srw-gpu/lib/python3.12/site-packages/srwpy/srwlpy.so",
+        "module_sha256": "74a16d8f4b8b698164f20e1b5c6775b1f4106b92c5ffd1e4ba01b7afde5ed328",
+        "allocated_polarizations": [
+          "Ex",
+          "Ey (zero)"
+        ]
+      },
+      "first_call": {
+        "compute_s": 0.0548740150006779,
+        "export_s": 0.001158938999651582,
+        "total_s": 0.05603295400032948
+      },
+      "cold_setup_and_solution_s": 0.08725444900119328,
+      "samples": [
+        {
+          "compute_s": 0.05851052000070922,
+          "export_s": 0.0006168539985083044,
+          "total_s": 0.059127373999217525
+        },
+        {
+          "compute_s": 0.0521355519995268,
+          "export_s": 0.0005761249994975515,
+          "total_s": 0.05271167699902435
+        },
+        {
+          "compute_s": 0.05257149800127081,
+          "export_s": 0.0006779470004403265,
+          "total_s": 0.05324944500171114
+        },
+        {
+          "compute_s": 0.05708664399935515,
+          "export_s": 0.0006051069995010039,
+          "total_s": 0.05769175099885615
+        },
+        {
+          "compute_s": 0.057708299998921575,
+          "export_s": 0.0006397240013029659,
+          "total_s": 0.05834802400022454
+        }
+      ],
+      "dtype": "complex64",
+      "accuracy_passed": true,
+      "planes": [
+        {
+          "z_m": 0.49085320805308486,
+          "accuracy_passed": true,
+          "intensity_l2": 2.8053817767100202e-05,
+          "field_l2_phase_aligned": 0.0001716994309314954,
+          "field_l2_raw": 0.0005368463324264455,
+          "removed_phase": -0.0005086500556869335,
+          "power_relative_error": 1.221143475171882e-05,
+          "reference_window_error": 3.1086244689504383e-15,
+          "reference_fwhm_m": 5.257893771014261e-06,
+          "samples_per_fwhm": [
+            20.886632070680196,
+            20.896695642030597
+          ],
+          "mesh_error_pixels": 2.2226941928695965,
+          "output_mesh": {
+            "nx": 256,
+            "ny": 256,
+            "x_min_m": -3.2096196913688574e-05,
+            "x_max_m": 3.209619691368858e-05,
+            "y_min_m": -3.2080739811128196e-05,
+            "y_max_m": 3.208073981112821e-05
+          }
+        },
+        {
+          "z_m": 0.5660326810523926,
+          "accuracy_passed": true,
+          "intensity_l2": 2.822731025482392e-05,
+          "field_l2_phase_aligned": 0.00017170096116412103,
+          "field_l2_raw": 0.0005368324417232094,
+          "removed_phase": -0.000508634916254686,
+          "power_relative_error": 1.2509944780969562e-05,
+          "reference_window_error": 1.0658141036401503e-14,
+          "reference_fwhm_m": 4.826104953207654e-06,
+          "samples_per_fwhm": [
+            19.22112511489545,
+            19.231825518848826
+          ],
+          "mesh_error_pixels": 2.569028962581895,
+          "output_mesh": {
+            "nx": 256,
+            "ny": 256,
+            "x_min_m": -3.201313023331396e-05,
+            "x_max_m": 3.2013130233313954e-05,
+            "y_min_m": -3.1995318433546575e-05,
+            "y_max_m": 3.1995318433546595e-05
+          }
+        },
+        {
+          "z_m": 0.6412121540517004,
+          "accuracy_passed": true,
+          "intensity_l2": 3.25758635709113e-05,
+          "field_l2_phase_aligned": 0.00017170984531573923,
+          "field_l2_raw": 0.0005368216879249636,
+          "removed_phase": -0.0005086206004769689,
+          "power_relative_error": 1.2773275395283612e-05,
+          "reference_window_error": 3.4416913763379853e-15,
+          "reference_fwhm_m": 4.492346407202756e-06,
+          "samples_per_fwhm": [
+            17.938276558065468,
+            17.949606144116256
+          ],
+          "mesh_error_pixels": 2.916288379854559,
+          "output_mesh": {
+            "nx": 256,
+            "ny": 256,
+            "x_min_m": -3.193027853396676e-05,
+            "x_max_m": 3.193027853396674e-05,
+            "y_min_m": -3.1910124507444906e-05,
+            "y_max_m": 3.191012450744492e-05
+          }
+        },
+        {
+          "z_m": 0.7163916270510082,
+          "accuracy_passed": true,
+          "intensity_l2": 3.205812058148955e-05,
+          "field_l2_phase_aligned": 0.00017171731915845267,
+          "field_l2_raw": 0.0005368189906264086,
+          "removed_phase": -0.0005086152552853601,
+          "power_relative_error": 1.2969372885307529e-05,
+          "reference_window_error": 5.10702591327572e-15,
+          "reference_fwhm_m": 4.2796154705845655e-06,
+          "samples_per_fwhm": [
+            17.133167510193655,
+            17.145271747607403
+          ],
+          "mesh_error_pixels": 3.2644749133196664,
+          "output_mesh": {
+            "nx": 256,
+            "ny": 256,
+            "x_min_m": -3.184764125926453e-05,
+            "x_max_m": 3.1847641259264515e-05,
+            "y_min_m": -3.182515742718819e-05,
+            "y_max_m": 3.182515742718821e-05
+          }
+        },
+        {
+          "z_m": 0.791571100050316,
+          "accuracy_passed": true,
+          "intensity_l2": 6.104242974741738e-05,
+          "field_l2_phase_aligned": 0.00017171737886722595,
+          "field_l2_raw": 0.0005368099875022992,
+          "removed_phase": -0.0005086057786988331,
+          "power_relative_error": 1.3331217577849941e-05,
+          "reference_window_error": 4.3298697960381105e-15,
+          "reference_fwhm_m": 4.2063150168114086e-06,
+          "samples_per_fwhm": [
+            16.883408988534523,
+            16.896601314094866
+          ],
+          "mesh_error_pixels": 3.61359103820008,
+          "output_mesh": {
+            "nx": 256,
+            "ny": 256,
+            "x_min_m": -3.176521785426478e-05,
+            "x_max_m": 3.176521785426476e-05,
+            "y_min_m": -3.174041658875406e-05,
+            "y_max_m": 3.174041658875407e-05
+          }
+        },
+        {
+          "z_m": 0.8667505730496237,
+          "accuracy_passed": true,
+          "intensity_l2": 9.851353506126471e-05,
+          "field_l2_phase_aligned": 0.00017170518388587213,
+          "field_l2_raw": 0.0005367954098853852,
+          "removed_phase": -0.0005085945599422996,
+          "power_relative_error": 1.3725009597842508e-05,
+          "reference_window_error": 1.5432100042289676e-14,
+          "reference_fwhm_m": 4.2796154705845655e-06,
+          "samples_per_fwhm": [
+            17.22219609131846,
+            17.236943146296994
+          ],
+          "mesh_error_pixels": 3.9636392363268405,
+          "output_mesh": {
+            "nx": 256,
+            "ny": 256,
+            "x_min_m": -3.168300776546124e-05,
+            "x_max_m": 3.168300776546122e-05,
+            "y_min_m": -3.1655901389728464e-05,
+            "y_max_m": 3.165590138972847e-05
+          }
+        },
+        {
+          "z_m": 0.9419300460489315,
+          "accuracy_passed": true,
+          "intensity_l2": 8.585487919611947e-05,
+          "field_l2_phase_aligned": 0.0001717115387067277,
+          "field_l2_raw": 0.0005367877800557174,
+          "removed_phase": -0.0005085844050827674,
+          "power_relative_error": 1.4068090121499566e-05,
+          "reference_window_error": 8.881784197001252e-16,
+          "reference_fwhm_m": 4.492346407202756e-06,
+          "samples_per_fwhm": [
+            18.125185205445526,
+            18.14206322123837
+          ],
+          "mesh_error_pixels": 4.31462199615723,
+          "output_mesh": {
+            "nx": 256,
+            "ny": 256,
+            "x_min_m": -3.160101044078015e-05,
+            "x_max_m": 3.160101044078015e-05,
+            "y_min_m": -3.157161122930141e-05,
+            "y_max_m": 3.157161122930141e-05
+          }
+        },
+        {
+          "z_m": 1.0171095190482393,
+          "accuracy_passed": true,
+          "intensity_l2": 3.1219170595664996e-05,
+          "field_l2_phase_aligned": 0.0001717091083355393,
+          "field_l2_raw": 0.0005367755505371127,
+          "removed_phase": -0.0005085723606384511,
+          "power_relative_error": 1.440462802670961e-05,
+          "reference_window_error": 1.2212453270876722e-15,
+          "reference_fwhm_m": 4.8261049532076534e-06,
+          "samples_per_fwhm": [
+            19.52231931780908,
+            19.541960848377787
+          ],
+          "mesh_error_pixels": 4.666541812792335,
+          "output_mesh": {
+            "nx": 256,
+            "ny": 256,
+            "x_min_m": -3.151922532957653e-05,
+            "x_max_m": 3.151922532957653e-05,
+            "y_min_m": -3.1487545508262685e-05,
+            "y_max_m": 3.1487545508262685e-05
+          }
+        },
+        {
+          "z_m": 1.0922889920475471,
+          "accuracy_passed": true,
+          "intensity_l2": 4.1259200709805e-05,
+          "field_l2_phase_aligned": 0.00017170520181746148,
+          "field_l2_raw": 0.0005367638802525756,
+          "removed_phase": -0.0005085614026003133,
+          "power_relative_error": 1.4723587155596185e-05,
+          "reference_window_error": 1.4432899320127035e-15,
+          "reference_fwhm_m": 5.257893771014262e-06,
+          "samples_per_fwhm": [
+            21.213924695876788,
+            21.233678919184673
+          ],
+          "mesh_error_pixels": 4.31462199615723,
+          "output_mesh": {
+            "nx": 256,
+            "ny": 256,
+            "x_min_m": -3.160101044078014e-05,
+            "x_max_m": 3.1601010440780156e-05,
+            "y_min_m": -3.157161122930141e-05,
+            "y_max_m": 3.157161122930141e-05
+          }
+        }
+      ],
+      "intensity_l2": 9.851353506126471e-05,
+      "field_l2_phase_aligned": 0.00017171737886722595,
+      "power_relative_error": 1.4723587155596185e-05,
+      "median_s": 0.05769175099885615,
+      "q25_s": 0.05324944500171114,
+      "q75_s": 0.05834802400022454,
+      "status": "ok"
+    },
+    {
+      "power": 17,
+      "nx": 512,
+      "ny": 256,
+      "points": 131072,
+      "gpu_proof": {
+        "calls": 44,
+        "errors": 0,
+        "module_sha256": "74a16d8f4b8b698164f20e1b5c6775b1f4106b92c5ffd1e4ba01b7afde5ed328"
+      },
+      "setup_s": 0.0568133590004436,
+      "implementation": {
+        "device": "GPU",
+        "version": "4.2.1",
+        "api": "srwl_opt_setup_CRL + SRWLOptD + srwl.PropagElecField",
+        "lenslets_per_native_object": 1,
+        "lenslet_count": 1,
+        "semi_analytical_phase": true,
+        "scan": "native sequential drifts with field snapshots",
+        "transmission_mesh": {
+          "nx": 512,
+          "ny": 256,
+          "range_x_m": 5.500000000000001e-05,
+          "range_y_m": 5.500000000000001e-05
+        },
+        "module": "/home/mamich/miniconda3/envs/srw-gpu/lib/python3.12/site-packages/srwpy/srwlpy.so",
+        "module_sha256": "74a16d8f4b8b698164f20e1b5c6775b1f4106b92c5ffd1e4ba01b7afde5ed328",
+        "allocated_polarizations": [
+          "Ex",
+          "Ey (zero)"
+        ]
+      },
+      "first_call": {
+        "compute_s": 0.07004074599899468,
+        "export_s": 0.003365776001373888,
+        "total_s": 0.07340652200036857
+      },
+      "cold_setup_and_solution_s": 0.13021988100081217,
+      "samples": [
+        {
+          "compute_s": 0.07082156499927805,
+          "export_s": 0.002435471000353573,
+          "total_s": 0.07325703599963163
+        },
+        {
+          "compute_s": 0.0720921720003389,
+          "export_s": 0.002124755999830086,
+          "total_s": 0.07421692800016899
+        },
+        {
+          "compute_s": 0.06976420499995584,
+          "export_s": 0.0021802179999212967,
+          "total_s": 0.07194442299987713
+        },
+        {
+          "compute_s": 0.06902918400010094,
+          "export_s": 0.002133969999704277,
+          "total_s": 0.07116315399980522
+        },
+        {
+          "compute_s": 0.06983969700013404,
+          "export_s": 0.002156046000891365,
+          "total_s": 0.0719957430010254
+        }
+      ],
+      "dtype": "complex64",
+      "accuracy_passed": true,
+      "planes": [
+        {
+          "z_m": 0.49085320805308486,
+          "accuracy_passed": true,
+          "intensity_l2": 2.3745954276416446e-05,
+          "field_l2_phase_aligned": 0.00012982463436566222,
+          "field_l2_raw": 0.00033811677307309026,
+          "removed_phase": -0.0003122001011978186,
+          "power_relative_error": 7.900568847918343e-06,
+          "reference_window_error": 3.774758283725532e-15,
+          "reference_fwhm_m": 5.257893771014261e-06,
+          "samples_per_fwhm": [
+            41.77078333112792,
+            20.89599572718473
+          ],
+          "mesh_error_pixels": 4.313483793092586,
+          "output_mesh": {
+            "nx": 512,
+            "ny": 256,
+            "x_min_m": -3.2161040597316964e-05,
+            "x_max_m": 3.216104059731695e-05,
+            "y_min_m": -3.2081814360833935e-05,
+            "y_max_m": 3.208181436083394e-05
+          }
+        },
+        {
+          "z_m": 0.5660326810523926,
+          "accuracy_passed": true,
+          "intensity_l2": 2.527572902541531e-05,
+          "field_l2_phase_aligned": 0.00012982561510313788,
+          "field_l2_raw": 0.0003381182581619171,
+          "removed_phase": -0.00031220132172471335,
+          "power_relative_error": 8.156548435667155e-06,
+          "reference_window_error": 2.3314683517128287e-14,
+          "reference_fwhm_m": 4.826104953207654e-06,
+          "samples_per_fwhm": [
+            38.43961260723721,
+            19.23108126742241
+          ],
+          "mesh_error_pixels": 4.98523662370235,
+          "output_mesh": {
+            "nx": 512,
+            "ny": 256,
+            "x_min_m": -3.207810203873824e-05,
+            "x_max_m": 3.207810203873823e-05,
+            "y_min_m": -3.1996556666647114e-05,
+            "y_max_m": 3.1996556666647135e-05
+          }
+        },
+        {
+          "z_m": 0.6412121540517004,
+          "accuracy_passed": true,
+          "intensity_l2": 2.8468607394979073e-05,
+          "field_l2_phase_aligned": 0.00012983140558170614,
+          "field_l2_raw": 0.0003381151595575627,
+          "removed_phase": -0.00031219557331198917,
+          "power_relative_error": 8.354400430454767e-06,
+          "reference_window_error": 1.9317880628477724e-14,
+          "reference_fwhm_m": 4.492346407202756e-06,
+          "samples_per_fwhm": [
+            35.87376057158703,
+            17.948818087732956
+          ],
+          "mesh_error_pixels": 5.658726284360039,
+          "output_mesh": {
+            "nx": 512,
+            "ny": 256,
+            "x_min_m": -3.199537736641354e-05,
+            "x_max_m": 3.199537736641353e-05,
+            "y_min_m": -3.1911525545506826e-05,
+            "y_max_m": 3.191152554550686e-05
+          }
+        },
+        {
+          "z_m": 0.7163916270510082,
+          "accuracy_passed": true,
+          "intensity_l2": 2.7940154788597965e-05,
+          "field_l2_phase_aligned": 0.00012983624765990916,
+          "field_l2_raw": 0.00033811400727652696,
+          "removed_phase": -0.0003121923289953222,
+          "power_relative_error": 8.576704931817503e-06,
+          "reference_window_error": 3.219646771412954e-15,
+          "reference_fwhm_m": 4.2796154705845655e-06,
+          "samples_per_fwhm": [
+            34.26335170739181,
+            17.144429766009868
+          ],
+          "mesh_error_pixels": 6.333957265673121,
+          "output_mesh": {
+            "nx": 512,
+            "ny": 256,
+            "x_min_m": -3.191286602876192e-05,
+            "x_max_m": 3.1912866028761916e-05,
+            "y_min_m": -3.1826720395293274e-05,
+            "y_max_m": 3.1826720395293295e-05
+          }
+        },
+        {
+          "z_m": 0.791571100050316,
+          "accuracy_passed": true,
+          "intensity_l2": 4.4707166893590904e-05,
+          "field_l2_phase_aligned": 0.00012983795083847948,
+          "field_l2_raw": 0.00033811099497792316,
+          "removed_phase": -0.0003121883911135338,
+          "power_relative_error": 8.998129229498275e-06,
+          "reference_window_error": 9.325873406851315e-15,
+          "reference_fwhm_m": 4.2063150168114086e-06,
+          "samples_per_fwhm": [
+            33.763566660201995,
+            16.895683600550505
+          ],
+          "mesh_error_pixels": 7.010934069860605,
+          "output_mesh": {
+            "nx": 512,
+            "ny": 256,
+            "x_min_m": -3.1830567475624866e-05,
+            "x_max_m": 3.183056747562484e-05,
+            "y_min_m": -3.17421406154868e-05,
+            "y_max_m": 3.174214061548681e-05
+          }
+        },
+        {
+          "z_m": 0.8667505730496237,
+          "accuracy_passed": true,
+          "intensity_l2": 7.855365034068775e-05,
+          "field_l2_phase_aligned": 0.00012983160473377324,
+          "field_l2_raw": 0.0003380997990587309,
+          "removed_phase": -0.00031217892791230134,
+          "power_relative_error": 9.294149954430786e-06,
+          "reference_window_error": 2.708944180085382e-14,
+          "reference_fwhm_m": 4.2796154705845655e-06,
+          "samples_per_fwhm": [
+            34.440757883302986,
+            17.23591723282309
+          ],
+          "mesh_error_pixels": 7.689661210780902,
+          "output_mesh": {
+            "nx": 512,
+            "ny": 256,
+            "x_min_m": -3.174848115826263e-05,
+            "x_max_m": 3.17484811582626e-05,
+            "y_min_m": -3.165778560716364e-05,
+            "y_max_m": 3.165778560716365e-05
+          }
+        },
+        {
+          "z_m": 0.9419300460489315,
+          "accuracy_passed": true,
+          "intensity_l2": 6.469287994070451e-05,
+          "field_l2_phase_aligned": 0.00012983707671977617,
+          "field_l2_raw": 0.0003380953641514098,
+          "removed_phase": -0.00031217187357578954,
+          "power_relative_error": 9.610330546028223e-06,
+          "reference_window_error": 2.2648549702353193e-14,
+          "reference_fwhm_m": 4.492346407202756e-06,
+          "samples_per_fwhm": [
+            36.24621116179406,
+            18.140889011312744
+          ],
+          "mesh_error_pixels": 8.370143213964495,
+          "output_mesh": {
+            "nx": 512,
+            "ny": 256,
+            "x_min_m": -3.16666065293506e-05,
+            "x_max_m": 3.1666606529350566e-05,
+            "y_min_m": -3.1573654772991656e-05,
+            "y_max_m": 3.157365477299167e-05
+          }
+        },
+        {
+          "z_m": 1.0171095190482393,
+          "accuracy_passed": true,
+          "intensity_l2": 2.8996098551158145e-05,
+          "field_l2_phase_aligned": 0.000129832062681568,
+          "field_l2_raw": 0.00033809341802829224,
+          "removed_phase": -0.0003121718665335346,
+          "power_relative_error": 9.806507584420032e-06,
+          "reference_window_error": 2.55351295663786e-15,
+          "reference_fwhm_m": 4.8261049532076534e-06,
+          "samples_per_fwhm": [
+            39.03979861121846,
+            19.540594321925234
+          ],
+          "mesh_error_pixels": 9.052384616641897,
+          "output_mesh": {
+            "nx": 512,
+            "ny": 256,
+            "x_min_m": -3.158494304297563e-05,
+            "x_max_m": 3.1584943042975586e-05,
+            "y_min_m": -3.148974751722615e-05,
+            "y_max_m": 3.1489747517226154e-05
+          }
+        },
+        {
+          "z_m": 1.0922889920475471,
+          "accuracy_passed": true,
+          "intensity_l2": 3.811156844572203e-05,
+          "field_l2_phase_aligned": 0.00012983158643702745,
+          "field_l2_raw": 0.0003380865811306917,
+          "removed_phase": -0.0003121646832337485,
+          "power_relative_error": 1.0104836064228628e-05,
+          "reference_window_error": 2.2648549702353193e-14,
+          "reference_fwhm_m": 5.257893771014262e-06,
+          "samples_per_fwhm": [
+            42.4229813588957,
+            21.232304610417234
+          ],
+          "mesh_error_pixels": 8.37014321396455,
+          "output_mesh": {
+            "nx": 512,
+            "ny": 256,
+            "x_min_m": -3.166660652935059e-05,
+            "x_max_m": 3.166660652935056e-05,
+            "y_min_m": -3.1573654772991656e-05,
+            "y_max_m": 3.1573654772991656e-05
+          }
+        }
+      ],
+      "intensity_l2": 7.855365034068775e-05,
+      "field_l2_phase_aligned": 0.00012983795083847948,
+      "power_relative_error": 1.0104836064228628e-05,
+      "median_s": 0.0719957430010254,
+      "q25_s": 0.07194442299987713,
+      "q75_s": 0.07325703599963163,
+      "status": "ok"
+    },
+    {
+      "power": 18,
+      "nx": 512,
+      "ny": 512,
+      "points": 262144,
+      "gpu_proof": {
+        "calls": 44,
+        "errors": 0,
+        "module_sha256": "74a16d8f4b8b698164f20e1b5c6775b1f4106b92c5ffd1e4ba01b7afde5ed328"
+      },
+      "setup_s": 0.10844209499919089,
+      "implementation": {
+        "device": "GPU",
+        "version": "4.2.1",
+        "api": "srwl_opt_setup_CRL + SRWLOptD + srwl.PropagElecField",
+        "lenslets_per_native_object": 1,
+        "lenslet_count": 1,
+        "semi_analytical_phase": true,
+        "scan": "native sequential drifts with field snapshots",
+        "transmission_mesh": {
+          "nx": 512,
+          "ny": 512,
+          "range_x_m": 5.500000000000001e-05,
+          "range_y_m": 5.500000000000001e-05
+        },
+        "module": "/home/mamich/miniconda3/envs/srw-gpu/lib/python3.12/site-packages/srwpy/srwlpy.so",
+        "module_sha256": "74a16d8f4b8b698164f20e1b5c6775b1f4106b92c5ffd1e4ba01b7afde5ed328",
+        "allocated_polarizations": [
+          "Ex",
+          "Ey (zero)"
+        ]
+      },
+      "first_call": {
+        "compute_s": 0.08311582799979078,
+        "export_s": 0.005713312999432674,
+        "total_s": 0.08882914099922345
+      },
+      "cold_setup_and_solution_s": 0.19727123599841434,
+      "samples": [
+        {
+          "compute_s": 0.07685187199967913,
+          "export_s": 0.0032937609994405648,
+          "total_s": 0.0801456329991197
+        },
+        {
+          "compute_s": 0.07694908799931,
+          "export_s": 0.003317053999126074,
+          "total_s": 0.08026614199843607
+        },
+        {
+          "compute_s": 0.07619164199968509,
+          "export_s": 0.003215406999515835,
+          "total_s": 0.07940704899920092
+        },
+        {
+          "compute_s": 0.0761863159987115,
+          "export_s": 0.00331063500016171,
+          "total_s": 0.07949695099887322
+        },
+        {
+          "compute_s": 0.07585457200002566,
+          "export_s": 0.003227893999792286,
+          "total_s": 0.07908246599981794
+        }
+      ],
+      "dtype": "complex64",
+      "accuracy_passed": true,
+      "planes": [
+        {
+          "z_m": 0.49085320805308486,
+          "accuracy_passed": true,
+          "intensity_l2": 1.95318180480707e-05,
+          "field_l2_phase_aligned": 6.507539017439549e-05,
+          "field_l2_raw": 0.00013281949282643632,
+          "removed_phase": -0.00011578529793214161,
+          "power_relative_error": 3.5663579092126696e-06,
+          "reference_window_error": 4.141131881851834e-14,
+          "reference_fwhm_m": 5.257893771014261e-06,
+          "samples_per_fwhm": [
+            41.7707615513552,
+            41.788257061335415
+          ],
+          "mesh_error_pixels": 4.422170065117972,
+          "output_mesh": {
+            "nx": 512,
+            "ny": 512,
+            "x_min_m": -3.2161057366467736e-05,
+            "x_max_m": 3.2161057366467736e-05,
+            "y_min_m": -3.2147592480882324e-05,
+            "y_max_m": 3.214759248088233e-05
+          }
+        },
+        {
+          "z_m": 0.5660326810523926,
+          "accuracy_passed": true,
+          "intensity_l2": 2.2925122515448976e-05,
+          "field_l2_phase_aligned": 6.508295184754422e-05,
+          "field_l2_raw": 0.00013282595154716768,
+          "removed_phase": -0.00011578846517071549,
+          "power_relative_error": 3.854697104510585e-06,
+          "reference_window_error": 1.0658141036401503e-14,
+          "reference_fwhm_m": 4.826104953207654e-06,
+          "samples_per_fwhm": [
+            38.439589451059724,
+            38.45819166564711
+          ],
+          "mesh_error_pixels": 5.111137227210052,
+          "output_mesh": {
+            "nx": 512,
+            "ny": 512,
+            "x_min_m": -3.207812136272812e-05,
+            "x_max_m": 3.207812136272812e-05,
+            "y_min_m": -3.206260518603645e-05,
+            "y_max_m": 3.206260518603645e-05
+          }
+        },
+        {
+          "z_m": 0.6412121540517004,
+          "accuracy_passed": true,
+          "intensity_l2": 2.384807573062565e-05,
+          "field_l2_phase_aligned": 6.508861527271441e-05,
+          "field_l2_raw": 0.00013283387880758685,
+          "removed_phase": -0.00011579438445593446,
+          "power_relative_error": 4.162673392205107e-06,
+          "reference_window_error": 3.9745984281580604e-14,
+          "reference_fwhm_m": 4.492346407202756e-06,
+          "samples_per_fwhm": [
+            35.87373605558936,
+            35.89343166523064
+          ],
+          "mesh_error_pixels": 5.801930611937803,
+          "output_mesh": {
+            "nx": 512,
+            "ny": 512,
+            "x_min_m": -3.1995399231954124e-05,
+            "x_max_m": 3.199539923195414e-05,
+            "y_min_m": -3.1977842568677374e-05,
+            "y_max_m": 3.197784256867737e-05
+          }
+        },
+        {
+          "z_m": 0.7163916270510082,
+          "accuracy_passed": true,
+          "intensity_l2": 2.4009006414070494e-05,
+          "field_l2_phase_aligned": 6.509115519020043e-05,
+          "field_l2_raw": 0.0001328407312258272,
+          "removed_phase": -0.00011580082508704282,
+          "power_relative_error": 4.423442133583144e-06,
+          "reference_window_error": 2.1760371282653068e-14,
+          "reference_fwhm_m": 4.2796154705845655e-06,
+          "samples_per_fwhm": [
+            34.26332551687207,
+            34.28436738758999
+          ],
+          "mesh_error_pixels": 6.49455506000931,
+          "output_mesh": {
+            "nx": 512,
+            "ny": 512,
+            "x_min_m": -3.191289042261633e-05,
+            "x_max_m": 3.191289042261634e-05,
+            "y_min_m": -3.189330403483428e-05,
+            "y_max_m": 3.189330403483426e-05
+          }
+        },
+        {
+          "z_m": 0.791571100050316,
+          "accuracy_passed": true,
+          "intensity_l2": 1.6201387575577985e-05,
+          "field_l2_phase_aligned": 6.509664356084162e-05,
+          "field_l2_raw": 0.00013284624230457492,
+          "removed_phase": -0.00011580407069988726,
+          "power_relative_error": 4.721006487629076e-06,
+          "reference_window_error": 4.3298697960381105e-15,
+          "reference_fwhm_m": 4.2063150168114086e-06,
+          "samples_per_fwhm": [
+            33.7635381171202,
+            33.786471084071074
+          ],
+          "mesh_error_pixels": 7.1890154249643885,
+          "output_mesh": {
+            "nx": 512,
+            "ny": 512,
+            "x_min_m": -3.18305943846076e-05,
+            "x_max_m": 3.1830594384607605e-05,
+            "y_min_m": -3.18089889921066e-05,
+            "y_max_m": 3.180898899210658e-05
+          }
+        },
+        {
+          "z_m": 0.8667505730496237,
+          "accuracy_passed": true,
+          "intensity_l2": 7.052167095587584e-05,
+          "field_l2_phase_aligned": 6.510505945244345e-05,
+          "field_l2_raw": 0.00013285283644301788,
+          "removed_phase": -0.00011580691189811958,
+          "power_relative_error": 4.983184118456663e-06,
+          "reference_window_error": 7.771561172376096e-16,
+          "reference_fwhm_m": 4.2796154705845655e-06,
+          "samples_per_fwhm": [
+            34.4407259783006,
+            34.46636116473561
+          ],
+          "mesh_error_pixels": 7.885316573207162,
+          "output_mesh": {
+            "nx": 512,
+            "ny": 512,
+            "x_min_m": -3.174851056923938e-05,
+            "x_max_m": 3.174851056923937e-05,
+            "y_min_m": -3.172489684965988e-05,
+            "y_max_m": 3.172489684965985e-05
+          }
+        },
+        {
+          "z_m": 0.9419300460489315,
+          "accuracy_passed": true,
+          "intensity_l2": 3.4106813912354724e-05,
+          "field_l2_phase_aligned": 6.510441216713655e-05,
+          "field_l2_raw": 0.00013285584607459613,
+          "removed_phase": -0.00011581073346944289,
+          "power_relative_error": 5.158132134419624e-06,
+          "reference_window_error": 1.0436096431476471e-14,
+          "reference_fwhm_m": 4.492346407202756e-06,
+          "samples_per_fwhm": [
+            36.246174648602775,
+            36.27551363548592
+          ],
+          "mesh_error_pixels": 8.583463384041467,
+          "output_mesh": {
+            "nx": 512,
+            "ny": 512,
+            "x_min_m": -3.1666638429238076e-05,
+            "x_max_m": 3.166663842923806e-05,
+            "y_min_m": -3.1641027018221635e-05,
+            "y_max_m": 3.1641027018221615e-05
+          }
+        },
+        {
+          "z_m": 1.0171095190482393,
+          "accuracy_passed": true,
+          "intensity_l2": 2.7515243405240953e-05,
+          "field_l2_phase_aligned": 6.511060144318283e-05,
+          "field_l2_raw": 0.00013286440133808829,
+          "removed_phase": -0.0001158170759488868,
+          "power_relative_error": 5.414689134841666e-06,
+          "reference_window_error": 3.3306690738754696e-15,
+          "reference_fwhm_m": 4.8261049532076534e-06,
+          "samples_per_fwhm": [
+            39.03975612193816,
+            39.07389834428781
+          ],
+          "mesh_error_pixels": 9.283460749705277,
+          "output_mesh": {
+            "nx": 512,
+            "ny": 512,
+            "x_min_m": -3.158497741874137e-05,
+            "x_max_m": 3.158497741874136e-05,
+            "y_min_m": -3.1557378910077207e-05,
+            "y_max_m": 3.1557378910077166e-05
+          }
+        },
+        {
+          "z_m": 1.0922889920475471,
+          "accuracy_passed": true,
+          "intensity_l2": 3.123900453272028e-05,
+          "field_l2_phase_aligned": 6.512141873376335e-05,
+          "field_l2_raw": 0.00013287290070576114,
+          "removed_phase": -0.000115820756000495,
+          "power_relative_error": 5.801662708249111e-06,
+          "reference_window_error": 1.0436096431476471e-14,
+          "reference_fwhm_m": 5.257893771014262e-06,
+          "samples_per_fwhm": [
+            42.42293862343775,
+            42.4572773102615
+          ],
+          "mesh_error_pixels": 8.583463384041577,
+          "output_mesh": {
+            "nx": 512,
+            "ny": 512,
+            "x_min_m": -3.1666638429238076e-05,
+            "x_max_m": 3.1666638429238076e-05,
+            "y_min_m": -3.1641027018221635e-05,
+            "y_max_m": 3.16410270182216e-05
+          }
+        }
+      ],
+      "intensity_l2": 7.052167095587584e-05,
+      "field_l2_phase_aligned": 6.512141873376335e-05,
+      "power_relative_error": 5.801662708249111e-06,
+      "median_s": 0.07949695099887322,
+      "q25_s": 0.07940704899920092,
+      "q75_s": 0.0801456329991197,
+      "status": "ok"
+    },
+    {
+      "power": 19,
+      "nx": 1024,
+      "ny": 512,
+      "points": 524288,
+      "gpu_proof": {
+        "calls": 44,
+        "errors": 0,
+        "module_sha256": "74a16d8f4b8b698164f20e1b5c6775b1f4106b92c5ffd1e4ba01b7afde5ed328"
+      },
+      "setup_s": 0.21515381999961392,
+      "implementation": {
+        "device": "GPU",
+        "version": "4.2.1",
+        "api": "srwl_opt_setup_CRL + SRWLOptD + srwl.PropagElecField",
+        "lenslets_per_native_object": 1,
+        "lenslet_count": 1,
+        "semi_analytical_phase": true,
+        "scan": "native sequential drifts with field snapshots",
+        "transmission_mesh": {
+          "nx": 1024,
+          "ny": 512,
+          "range_x_m": 5.500000000000001e-05,
+          "range_y_m": 5.500000000000001e-05
+        },
+        "module": "/home/mamich/miniconda3/envs/srw-gpu/lib/python3.12/site-packages/srwpy/srwlpy.so",
+        "module_sha256": "74a16d8f4b8b698164f20e1b5c6775b1f4106b92c5ffd1e4ba01b7afde5ed328",
+        "allocated_polarizations": [
+          "Ex",
+          "Ey (zero)"
+        ]
+      },
+      "first_call": {
+        "compute_s": 0.10140513400074269,
+        "export_s": 0.013473622000674368,
+        "total_s": 0.11487875600141706
+      },
+      "cold_setup_and_solution_s": 0.330032576001031,
+      "samples": [
+        {
+          "compute_s": 0.10034240599998157,
+          "export_s": 0.006019034999553696,
+          "total_s": 0.10636144099953526
+        },
+        {
+          "compute_s": 0.09739499999886903,
+          "export_s": 0.006886986000608886,
+          "total_s": 0.10428198599947791
+        },
+        {
+          "compute_s": 0.09555112599991844,
+          "export_s": 0.006200050000188639,
+          "total_s": 0.10175117600010708
+        },
+        {
+          "compute_s": 0.09556424800030072,
+          "export_s": 0.006079680999391712,
+          "total_s": 0.10164392899969243
+        },
+        {
+          "compute_s": 0.09609251799884078,
+          "export_s": 0.005927258000156144,
+          "total_s": 0.10201977599899692
+        }
+      ],
+      "dtype": "complex64",
+      "accuracy_passed": true,
+      "planes": [
+        {
+          "z_m": 0.49085320805308486,
+          "accuracy_passed": true,
+          "intensity_l2": 1.7513217166080244e-05,
+          "field_l2_phase_aligned": 5.868720199273027e-05,
+          "field_l2_raw": 8.900097308269944e-05,
+          "removed_phase": -6.69103254278918e-05,
+          "power_relative_error": 2.728459916778725e-06,
+          "reference_window_error": 3.3084646133829665e-14,
+          "reference_fwhm_m": 5.257893771014261e-06,
+          "samples_per_fwhm": [
+            83.53303313991307,
+            41.786821134281546
+          ],
+          "mesh_error_pixels": 8.582278562417903,
+          "output_mesh": {
+            "nx": 1024,
+            "ny": 512,
+            "x_min_m": -3.2195798030811774e-05,
+            "x_max_m": 3.2195798030811795e-05,
+            "y_min_m": -3.214869717361714e-05,
+            "y_max_m": 3.214869717361714e-05
+          }
+        },
+        {
+          "z_m": 0.5660326810523926,
+          "accuracy_passed": true,
+          "intensity_l2": 2.1986134940691558e-05,
+          "field_l2_phase_aligned": 5.869811116586618e-05,
+          "field_l2_raw": 8.900275115781928e-05,
+          "removed_phase": -6.690312518410327e-05,
+          "power_relative_error": 2.9895215183373125e-06,
+          "reference_window_error": 4.374278717023117e-14,
+          "reference_fwhm_m": 4.826104953207654e-06,
+          "samples_per_fwhm": [
+            76.870152515693,
+            38.45666482942045
+          ],
+          "mesh_error_pixels": 9.91868797965968,
+          "output_mesh": {
+            "nx": 1024,
+            "ny": 512,
+            "x_min_m": -3.2113279377998054e-05,
+            "x_max_m": 3.211327937799808e-05,
+            "y_min_m": -3.206387816036634e-05,
+            "y_max_m": 3.206387816036634e-05
+          }
+        },
+        {
+          "z_m": 0.6412121540517004,
+          "accuracy_passed": true,
+          "intensity_l2": 2.342365083127234e-05,
+          "field_l2_phase_aligned": 5.870859816248871e-05,
+          "field_l2_raw": 8.90024303589674e-05,
+          "removed_phase": -6.689350141390042e-05,
+          "power_relative_error": 3.3121778475475594e-06,
+          "reference_window_error": 4.218847493575595e-14,
+          "reference_fwhm_m": 4.492346407202756e-06,
+          "samples_per_fwhm": [
+            71.7379157683777,
+            35.89181501108937
+          ],
+          "mesh_error_pixels": 11.25853144994172,
+          "output_mesh": {
+            "nx": 1024,
+            "ny": 512,
+            "x_min_m": -3.203097222259948e-05,
+            "x_max_m": 3.2030972222599515e-05,
+            "y_min_m": -3.197928292803487e-05,
+            "y_max_m": 3.197928292803487e-05
+          }
+        },
+        {
+          "z_m": 0.7163916270510082,
+          "accuracy_passed": true,
+          "intensity_l2": 2.3527546830610693e-05,
+          "field_l2_phase_aligned": 5.871734006231315e-05,
+          "field_l2_raw": 8.90006723336117e-05,
+          "removed_phase": -6.688349518643735e-05,
+          "power_relative_error": 3.6960997732427003e-06,
+          "reference_window_error": 3.1308289294429414e-14,
+          "reference_fwhm_m": 4.2796154705845655e-06,
+          "samples_per_fwhm": [
+            68.5164420701206,
+            34.28264015645864
+          ],
+          "mesh_error_pixels": 12.601817797448936,
+          "output_mesh": {
+            "nx": 1024,
+            "ny": 512,
+            "x_min_m": -3.194887602254278e-05,
+            "x_max_m": 3.1948876022542816e-05,
+            "y_min_m": -3.189491088621383e-05,
+            "y_max_m": 3.189491088621384e-05
+          }
+        },
+        {
+          "z_m": 0.791571100050316,
+          "accuracy_passed": true,
+          "intensity_l2": 1.5704746280417062e-05,
+          "field_l2_phase_aligned": 5.8731571568979216e-05,
+          "field_l2_raw": 8.900487100704651e-05,
+          "removed_phase": -6.687659258247127e-05,
+          "power_relative_error": 4.052358380080001e-06,
+          "reference_window_error": 1.4432899320127035e-14,
+          "reference_fwhm_m": 4.2063150168114086e-06,
+          "samples_per_fwhm": [
+            67.51595036393525,
+            33.78458854617312
+          ],
+          "mesh_error_pixels": 13.948555869035962,
+          "output_mesh": {
+            "nx": 1024,
+            "ny": 512,
+            "x_min_m": -3.186699023714403e-05,
+            "x_max_m": 3.1866990237144056e-05,
+            "y_min_m": -3.181076144605203e-05,
+            "y_max_m": 3.1810761446052046e-05
+          }
+        },
+        {
+          "z_m": 0.8667505730496237,
+          "accuracy_passed": true,
+          "intensity_l2": 5.0049668682944304e-05,
+          "field_l2_phase_aligned": 5.8751272920642995e-05,
+          "field_l2_raw": 8.90102407859766e-05,
+          "removed_phase": -6.686643937324762e-05,
+          "power_relative_error": 4.388215438688725e-06,
+          "reference_window_error": 3.3639757646142243e-14,
+          "reference_fwhm_m": 4.2796154705845655e-06,
+          "samples_per_fwhm": [
+            68.86901575603882,
+            34.46425672465166
+          ],
+          "mesh_error_pixels": 15.298754534294217,
+          "output_mesh": {
+            "nx": 1024,
+            "ny": 512,
+            "x_min_m": -3.178531432710507e-05,
+            "x_max_m": 3.1785314327105104e-05,
+            "y_min_m": -3.172683402025186e-05,
+            "y_max_m": 3.1726834020251876e-05
+          }
+        },
+        {
+          "z_m": 0.9419300460489315,
+          "accuracy_passed": true,
+          "intensity_l2": 3.339719107250986e-05,
+          "field_l2_phase_aligned": 5.87599403024789e-05,
+          "field_l2_raw": 8.901200559617175e-05,
+          "removed_phase": -6.686117574191564e-05,
+          "power_relative_error": 4.5885210423479705e-06,
+          "reference_window_error": 2.7755575615628914e-14,
+          "reference_fwhm_m": 4.492346407202756e-06,
+          "samples_per_fwhm": [
+            72.47811701207279,
+            36.27310505471
+          ],
+          "mesh_error_pixels": 16.652422685604655,
+          "output_mesh": {
+            "nx": 1024,
+            "ny": 512,
+            "x_min_m": -3.170384775451e-05,
+            "x_max_m": 3.1703847754510036e-05,
+            "y_min_m": -3.1643128023065194e-05,
+            "y_max_m": 3.164312802306521e-05
+          }
+        },
+        {
+          "z_m": 1.0171095190482393,
+          "accuracy_passed": true,
+          "intensity_l2": 2.7391142442218176e-05,
+          "field_l2_phase_aligned": 5.877638783040438e-05,
+          "field_l2_raw": 8.901901257368754e-05,
+          "removed_phase": -6.685605290441972e-05,
+          "power_relative_error": 4.907377316842876e-06,
+          "reference_window_error": 5.4067861299245124e-14,
+          "reference_fwhm_m": 4.8261049532076534e-06,
+          "samples_per_fwhm": [
+            78.06295072309938,
+            39.07109534200143
+          ],
+          "mesh_error_pixels": 18.009569238197706,
+          "output_mesh": {
+            "nx": 1024,
+            "ny": 512,
+            "x_min_m": -3.1622589982821606e-05,
+            "x_max_m": 3.162258998282164e-05,
+            "y_min_m": -3.1559642870289304e-05,
+            "y_max_m": 3.1559642870289324e-05
+          }
+        },
+        {
+          "z_m": 1.0922889920475471,
+          "accuracy_passed": true,
+          "intensity_l2": 3.11409188886523e-05,
+          "field_l2_phase_aligned": 5.879651661773067e-05,
+          "field_l2_raw": 8.902168019040372e-05,
+          "removed_phase": -6.684191136563676e-05,
+          "power_relative_error": 5.339544969618082e-06,
+          "reference_window_error": 2.808864252301646e-14,
+          "reference_fwhm_m": 5.257893771014262e-06,
+          "samples_per_fwhm": [
+            84.82921961708388,
+            42.45445827969022
+          ],
+          "mesh_error_pixels": 16.652422685604655,
+          "output_mesh": {
+            "nx": 1024,
+            "ny": 512,
+            "x_min_m": -3.170384775451e-05,
+            "x_max_m": 3.1703847754510036e-05,
+            "y_min_m": -3.1643128023065194e-05,
+            "y_max_m": 3.164312802306521e-05
+          }
+        }
+      ],
+      "intensity_l2": 5.0049668682944304e-05,
+      "field_l2_phase_aligned": 5.879651661773067e-05,
+      "power_relative_error": 5.339544969618082e-06,
+      "median_s": 0.10201977599899692,
+      "q25_s": 0.10175117600010708,
+      "q75_s": 0.10428198599947791,
+      "status": "ok"
+    },
+    {
+      "power": 20,
+      "nx": 1024,
+      "ny": 1024,
+      "points": 1048576,
+      "gpu_proof": {
+        "calls": 44,
+        "errors": 0,
+        "module_sha256": "74a16d8f4b8b698164f20e1b5c6775b1f4106b92c5ffd1e4ba01b7afde5ed328"
+      },
+      "setup_s": 0.41734993799946096,
+      "implementation": {
+        "device": "GPU",
+        "version": "4.2.1",
+        "api": "srwl_opt_setup_CRL + SRWLOptD + srwl.PropagElecField",
+        "lenslets_per_native_object": 1,
+        "lenslet_count": 1,
+        "semi_analytical_phase": true,
+        "scan": "native sequential drifts with field snapshots",
+        "transmission_mesh": {
+          "nx": 1024,
+          "ny": 1024,
+          "range_x_m": 5.500000000000001e-05,
+          "range_y_m": 5.500000000000001e-05
+        },
+        "module": "/home/mamich/miniconda3/envs/srw-gpu/lib/python3.12/site-packages/srwpy/srwlpy.so",
+        "module_sha256": "74a16d8f4b8b698164f20e1b5c6775b1f4106b92c5ffd1e4ba01b7afde5ed328",
+        "allocated_polarizations": [
+          "Ex",
+          "Ey (zero)"
+        ]
+      },
+      "first_call": {
+        "compute_s": 0.14133222100099374,
+        "export_s": 0.014519700000164448,
+        "total_s": 0.1558519210011582
+      },
+      "cold_setup_and_solution_s": 0.5732018590006192,
+      "samples": [
+        {
+          "compute_s": 0.1283496029991511,
+          "export_s": 0.0099355980000837,
+          "total_s": 0.1382852009992348
+        },
+        {
+          "compute_s": 0.1293647130005411,
+          "export_s": 0.010352291999879526,
+          "total_s": 0.1397170050004206
+        },
+        {
+          "compute_s": 0.14684510400002182,
+          "export_s": 0.024220166998929926,
+          "total_s": 0.17106527099895175
+        },
+        {
+          "compute_s": 0.13456783999936306,
+          "export_s": 0.010515929001485347,
+          "total_s": 0.1450837690008484
+        },
+        {
+          "compute_s": 0.13255832100003317,
+          "export_s": 0.013618132999908994,
+          "total_s": 0.14617645399994217
+        }
+      ],
+      "dtype": "complex64",
+      "accuracy_passed": true,
+      "planes": [
+        {
+          "z_m": 0.49085320805308486,
+          "accuracy_passed": true,
+          "intensity_l2": 1.548419997335772e-05,
+          "field_l2_phase_aligned": 5.1525651598513385e-05,
+          "field_l2_raw": 5.458438089314716e-05,
+          "removed_phase": -1.801561045153671e-05,
+          "power_relative_error": 2.1860502875670207e-06,
+          "reference_window_error": 2.731148640577885e-14,
+          "reference_fwhm_m": 5.257893771014261e-06,
+          "samples_per_fwhm": [
+            83.52448187805354,
+            83.55465367198636
+          ],
+          "mesh_error_pixels": 8.716889448216916,
+          "output_mesh": {
+            "nx": 1024,
+            "ny": 1024,
+            "x_min_m": -3.219909424640715e-05,
+            "x_max_m": 3.219909424640714e-05,
+            "y_min_m": -3.218746707312885e-05,
+            "y_max_m": 3.218746707312885e-05
+          }
+        },
+        {
+          "z_m": 0.5660326810523926,
+          "accuracy_passed": true,
+          "intensity_l2": 2.1209136328380432e-05,
+          "field_l2_phase_aligned": 5.153387743613863e-05,
+          "field_l2_raw": 5.458331812940292e-05,
+          "removed_phase": -1.7988844852462296e-05,
+          "power_relative_error": 2.745289983341337e-06,
+          "reference_window_error": 2.020605904817785e-14,
+          "reference_fwhm_m": 4.826104953207654e-06,
+          "samples_per_fwhm": [
+            76.86106121918817,
+            76.893139617805
+          ],
+          "mesh_error_pixels": 10.07461201819191,
+          "output_mesh": {
+            "nx": 1024,
+            "ny": 1024,
+            "x_min_m": -3.2117077807785853e-05,
+            "x_max_m": 3.211707780778582e-05,
+            "y_min_m": -3.2103679155717776e-05,
+            "y_max_m": 3.210367915571778e-05
+          }
+        },
+        {
+          "z_m": 0.6412121540517004,
+          "accuracy_passed": true,
+          "intensity_l2": 2.4635225184357056e-05,
+          "field_l2_phase_aligned": 5.154070883889134e-05,
+          "field_l2_raw": 5.4582114107134264e-05,
+          "removed_phase": -1.796560682964118e-05,
+          "power_relative_error": 3.1948172416473852e-06,
+          "reference_window_error": 2.886579864025407e-15,
+          "reference_fwhm_m": 4.492346407202756e-06,
+          "samples_per_fwhm": [
+            71.72829095235483,
+            71.76225297277946
+          ],
+          "mesh_error_pixels": 11.435878130511576,
+          "output_mesh": {
+            "nx": 1024,
+            "ny": 1024,
+            "x_min_m": -3.203527027864979e-05,
+            "x_max_m": 3.203527027864976e-05,
+            "y_min_m": -3.202010934851364e-05,
+            "y_max_m": 3.2020109348513644e-05
+          }
+        },
+        {
+          "z_m": 0.7163916270510082,
+          "accuracy_passed": true,
+          "intensity_l2": 2.3446336451711464e-05,
+          "field_l2_phase_aligned": 5.1546108663396536e-05,
+          "field_l2_raw": 5.4578434300696444e-05,
+          "removed_phase": -1.7938917005231464e-05,
+          "power_relative_error": 3.5454634952358788e-06,
+          "reference_window_error": 1.63202784619898e-14,
+          "reference_fwhm_m": 4.2796154705845655e-06,
+          "samples_per_fwhm": [
+            68.5061602002612,
+            68.54244178467319
+          ],
+          "mesh_error_pixels": 12.80069703352884,
+          "output_mesh": {
+            "nx": 1024,
+            "ny": 1024,
+            "x_min_m": -3.1953671126871826e-05,
+            "x_max_m": 3.195367112687179e-05,
+            "y_min_m": -3.193675708374886e-05,
+            "y_max_m": 3.193675708374887e-05
+          }
+        },
+        {
+          "z_m": 0.791571100050316,
+          "accuracy_passed": true,
+          "intensity_l2": 1.5606531946723763e-05,
+          "field_l2_phase_aligned": 5.155715554275742e-05,
+          "field_l2_raw": 5.458166490721784e-05,
+          "removed_phase": -1.7916989051435315e-05,
+          "power_relative_error": 3.986432570823872e-06,
+          "reference_window_error": 8.526512829121202e-14,
+          "reference_fwhm_m": 4.2063150168114086e-06,
+          "samples_per_fwhm": [
+            67.504745287641,
+            67.54428569964456
+          ],
+          "mesh_error_pixels": 14.169077999725786,
+          "output_mesh": {
+            "nx": 1024,
+            "ny": 1024,
+            "x_min_m": -3.1872279821680234e-05,
+            "x_max_m": 3.187227982168018e-05,
+            "y_min_m": -3.185362179513385e-05,
+            "y_max_m": 3.185362179513387e-05
+          }
+        },
+        {
+          "z_m": 0.8667505730496237,
+          "accuracy_passed": true,
+          "intensity_l2": 3.2719824948982426e-05,
+          "field_l2_phase_aligned": 5.156135773905232e-05,
+          "field_l2_raw": 5.4577747635512035e-05,
+          "removed_phase": -1.7892948643648594e-05,
+          "power_relative_error": 4.283302479923812e-06,
+          "reference_window_error": 4.884981308350689e-15,
+          "reference_fwhm_m": 4.2796154705845655e-06,
+          "samples_per_fwhm": [
+            68.85649128479022,
+            68.90068875290501
+          ],
+          "mesh_error_pixels": 15.541030325793383,
+          "output_mesh": {
+            "nx": 1024,
+            "ny": 1024,
+            "x_min_m": -3.179109583365525e-05,
+            "x_max_m": 3.17910958336552e-05,
+            "y_min_m": -3.1770702917853124e-05,
+            "y_max_m": 3.177070291785314e-05
+          }
+        },
+        {
+          "z_m": 0.9419300460489315,
+          "accuracy_passed": true,
+          "intensity_l2": 3.31292666924034e-05,
+          "field_l2_phase_aligned": 5.157119965688958e-05,
+          "field_l2_raw": 5.457905230990729e-05,
+          "removed_phase": -1.786855016242247e-05,
+          "power_relative_error": 4.807423595876159e-06,
+          "reference_window_error": 2.7533531010703882e-14,
+          "reference_fwhm_m": 4.492346407202756e-06,
+          "samples_per_fwhm": [
+            72.4637839975746,
+            72.51436491305942
+          ],
+          "mesh_error_pixels": 16.91656333267934,
+          "output_mesh": {
+            "nx": 1024,
+            "ny": 1024,
+            "x_min_m": -3.171011863472563e-05,
+            "x_max_m": 3.1710118634725605e-05,
+            "y_min_m": -3.168799988856148e-05,
+            "y_max_m": 3.168799988856149e-05
+          }
+        },
+        {
+          "z_m": 1.0171095190482393,
+          "accuracy_passed": true,
+          "intensity_l2": 2.7412879775912648e-05,
+          "field_l2_phase_aligned": 5.158630621278323e-05,
+          "field_l2_raw": 5.458523100487407e-05,
+          "removed_phase": -1.784380310430821e-05,
+          "power_relative_error": 5.361861429076242e-06,
+          "reference_window_error": 4.218847493575595e-14,
+          "reference_fwhm_m": 4.8261049532076534e-06,
+          "samples_per_fwhm": [
+            78.04627231401469,
+            78.10513154195165
+          ],
+          "mesh_error_pixels": 18.295686365663038,
+          "output_mesh": {
+            "nx": 1024,
+            "ny": 1024,
+            "x_min_m": -3.162934769816523e-05,
+            "x_max_m": 3.16293476981652e-05,
+            "y_min_m": -3.1605512145380175e-05,
+            "y_max_m": 3.160551214538018e-05
+          }
+        },
+        {
+          "z_m": 1.0922889920475471,
+          "accuracy_passed": true,
+          "intensity_l2": 3.108744718485173e-05,
+          "field_l2_phase_aligned": 5.161213920715034e-05,
+          "field_l2_raw": 5.4601805364142076e-05,
+          "removed_phase": -1.781979744510812e-05,
+          "power_relative_error": 5.952483343674153e-06,
+          "reference_window_error": 2.7533531010703882e-14,
+          "reference_fwhm_m": 5.257893771014262e-06,
+          "samples_per_fwhm": [
+            84.81244409248741,
+            84.87164457623317
+          ],
+          "mesh_error_pixels": 16.91656333267945,
+          "output_mesh": {
+            "nx": 1024,
+            "ny": 1024,
+            "x_min_m": -3.171011863472563e-05,
+            "x_max_m": 3.1710118634725605e-05,
+            "y_min_m": -3.1687999888561485e-05,
+            "y_max_m": 3.168799988856147e-05
+          }
+        }
+      ],
+      "intensity_l2": 3.31292666924034e-05,
+      "field_l2_phase_aligned": 5.161213920715034e-05,
+      "power_relative_error": 5.952483343674153e-06,
+      "median_s": 0.1450837690008484,
+      "q25_s": 0.1397170050004206,
+      "q75_s": 0.14617645399994217,
+      "status": "ok"
+    },
+    {
+      "power": 21,
+      "nx": 2048,
+      "ny": 1024,
+      "points": 2097152,
+      "gpu_proof": {
+        "calls": 44,
+        "errors": 0,
+        "module_sha256": "74a16d8f4b8b698164f20e1b5c6775b1f4106b92c5ffd1e4ba01b7afde5ed328"
+      },
+      "setup_s": 0.8569956190003722,
+      "implementation": {
+        "device": "GPU",
+        "version": "4.2.1",
+        "api": "srwl_opt_setup_CRL + SRWLOptD + srwl.PropagElecField",
+        "lenslets_per_native_object": 1,
+        "lenslet_count": 1,
+        "semi_analytical_phase": true,
+        "scan": "native sequential drifts with field snapshots",
+        "transmission_mesh": {
+          "nx": 2048,
+          "ny": 1024,
+          "range_x_m": 5.500000000000001e-05,
+          "range_y_m": 5.500000000000001e-05
+        },
+        "module": "/home/mamich/miniconda3/envs/srw-gpu/lib/python3.12/site-packages/srwpy/srwlpy.so",
+        "module_sha256": "74a16d8f4b8b698164f20e1b5c6775b1f4106b92c5ffd1e4ba01b7afde5ed328",
+        "allocated_polarizations": [
+          "Ex",
+          "Ey (zero)"
+        ]
+      },
+      "first_call": {
+        "compute_s": 0.22890679299962358,
+        "export_s": 0.01749949500117509,
+        "total_s": 0.24640628800079867
+      },
+      "cold_setup_and_solution_s": 1.103401907001171,
+      "samples": [
+        {
+          "compute_s": 0.2433555930001603,
+          "export_s": 0.017464540998844313,
+          "total_s": 0.2608201339990046
+        },
+        {
+          "compute_s": 0.23898030700001982,
+          "export_s": 0.01774727199881454,
+          "total_s": 0.25672757899883436
+        },
+        {
+          "compute_s": 0.22758642799999507,
+          "export_s": 0.017940984000233584,
+          "total_s": 0.24552741200022865
+        },
+        {
+          "compute_s": 0.2332694540000375,
+          "export_s": 0.018097688000125345,
+          "total_s": 0.25136714200016286
+        },
+        {
+          "compute_s": 0.23249219799981802,
+          "export_s": 0.017515628000182915,
+          "total_s": 0.25000782600000093
+        }
+      ],
+      "dtype": "complex64",
+      "accuracy_passed": true,
+      "planes": [
+        {
+          "z_m": 0.49085320805308486,
+          "accuracy_passed": true,
+          "intensity_l2": 1.537357608161273e-05,
+          "field_l2_phase_aligned": 5.103657847066156e-05,
+          "field_l2_raw": 5.1374010028645794e-05,
+          "removed_phase": -5.878486147980686e-06,
+          "power_relative_error": 2.023916520488278e-06,
+          "reference_window_error": 3.6637359812630166e-14,
+          "reference_fwhm_m": 5.257893771014261e-06,
+          "samples_per_fwhm": [
+            167.0459923133661,
+            83.55392390861256
+          ],
+          "mesh_error_pixels": 17.0479034986721,
+          "output_mesh": {
+            "nx": 2048,
+            "ny": 1024,
+            "x_min_m": -3.221540487207637e-05,
+            "x_max_m": 3.221540487207638e-05,
+            "y_min_m": -3.218774819977786e-05,
+            "y_max_m": 3.2187748199777865e-05
+          }
+        },
+        {
+          "z_m": 0.5660326810523926,
+          "accuracy_passed": true,
+          "intensity_l2": 2.1096317509087807e-05,
+          "field_l2_phase_aligned": 5.104373583321647e-05,
+          "field_l2_raw": 5.1378574966932926e-05,
+          "removed_phase": -5.85619694969003e-06,
+          "power_relative_error": 2.6124544146854944e-06,
+          "reference_window_error": 1.361133428190442e-13,
+          "reference_fwhm_m": 4.826104953207654e-06,
+          "samples_per_fwhm": [
+            153.71896338008025,
+            76.8923637046893
+          ],
+          "mesh_error_pixels": 19.70223812738089,
+          "output_mesh": {
+            "nx": 2048,
+            "ny": 1024,
+            "x_min_m": -3.213343566073416e-05,
+            "x_max_m": 3.2133435660734165e-05,
+            "y_min_m": -3.210400311071778e-05,
+            "y_max_m": 3.210400311071779e-05
+          }
+        },
+        {
+          "z_m": 0.6412121540517004,
+          "accuracy_passed": true,
+          "intensity_l2": 2.343657244231784e-05,
+          "field_l2_phase_aligned": 5.104469567540281e-05,
+          "field_l2_raw": 5.1377344632100635e-05,
+          "removed_phase": -5.837005781542242e-06,
+          "power_relative_error": 3.0309627649938164e-06,
+          "reference_window_error": 4.163336342344337e-14,
+          "reference_fwhm_m": 4.492346407202756e-06,
+          "samples_per_fwhm": [
+            143.45323749692466,
+            71.76143146513502
+          ],
+          "mesh_error_pixels": 22.363343700793035,
+          "output_mesh": {
+            "nx": 2048,
+            "ny": 1024,
+            "x_min_m": -3.205167501270613e-05,
+            "x_max_m": 3.205167501270614e-05,
+            "y_min_m": -3.202047590704373e-05,
+            "y_max_m": 3.2020475907043735e-05
+          }
+        },
+        {
+          "z_m": 0.7163916270510082,
+          "accuracy_passed": true,
+          "intensity_l2": 2.3482508310655574e-05,
+          "field_l2_phase_aligned": 5.104749328394369e-05,
+          "field_l2_raw": 5.137793057859351e-05,
+          "removed_phase": -5.817666323686045e-06,
+          "power_relative_error": 3.629396765014725e-06,
+          "reference_window_error": 6.661338147750939e-16,
+          "reference_fwhm_m": 4.2796154705845655e-06,
+          "samples_per_fwhm": [
+            137.0087477209776,
+            68.54156413581168
+          ],
+          "mesh_error_pixels": 25.03123749092614,
+          "output_mesh": {
+            "nx": 2048,
+            "ny": 1024,
+            "x_min_m": -3.197012239732163e-05,
+            "x_max_m": 3.197012239732164e-05,
+            "y_min_m": -3.1937166021868226e-05,
+            "y_max_m": 3.193716602186825e-05
+          }
+        },
+        {
+          "z_m": 0.791571100050316,
+          "accuracy_passed": true,
+          "intensity_l2": 1.565136337185184e-05,
+          "field_l2_phase_aligned": 5.105014035745992e-05,
+          "field_l2_raw": 5.137862087745e-05,
+          "removed_phase": -5.800510450829298e-06,
+          "power_relative_error": 4.08412573582595e-06,
+          "reference_window_error": 1.141309269314661e-13,
+          "reference_fwhm_m": 4.2063150168114086e-06,
+          "samples_per_fwhm": [
+            135.0055971476852,
+            67.5433291856803
+          ],
+          "mesh_error_pixels": 27.705936813841358,
+          "output_mesh": {
+            "nx": 2048,
+            "ny": 1024,
+            "x_min_m": -3.188877728526023e-05,
+            "x_max_m": 3.1888777285260235e-05,
+            "y_min_m": -3.185407288977872e-05,
+            "y_max_m": 3.185407288977875e-05
+          }
+        },
+        {
+          "z_m": 0.8667505730496237,
+          "accuracy_passed": true,
+          "intensity_l2": 3.2178074483600734e-05,
+          "field_l2_phase_aligned": 5.105261433880855e-05,
+          "field_l2_raw": 5.1378929721333003e-05,
+          "removed_phase": -5.781441271195224e-06,
+          "power_relative_error": 4.466913236522707e-06,
+          "reference_window_error": 7.549516567451064e-15,
+          "reference_fwhm_m": 4.2796154705845655e-06,
+          "samples_per_fwhm": [
+            137.7086307376385,
+            68.89961954428873
+          ],
+          "mesh_error_pixels": 30.387459029789667,
+          "output_mesh": {
+            "nx": 2048,
+            "ny": 1024,
+            "x_min_m": -3.180763914854831e-05,
+            "x_max_m": 3.1807639148548325e-05,
+            "y_min_m": -3.1771195946833735e-05,
+            "y_max_m": 3.177119594683376e-05
+          }
+        },
+        {
+          "z_m": 0.9419300460489315,
+          "accuracy_passed": true,
+          "intensity_l2": 3.3131484820525406e-05,
+          "field_l2_phase_aligned": 5.105001713906068e-05,
+          "field_l2_raw": 5.1374361259754614e-05,
+          "removed_phase": -5.763750968306923e-06,
+          "power_relative_error": 4.829791721894239e-06,
+          "reference_window_error": 1.425526363618701e-13,
+          "reference_fwhm_m": 4.492346407202756e-06,
+          "samples_per_fwhm": [
+            144.9225878067821,
+            72.51314123778964
+          ],
+          "mesh_error_pixels": 33.07582154328658,
+          "output_mesh": {
+            "nx": 2048,
+            "ny": 1024,
+            "x_min_m": -3.172670746055565e-05,
+            "x_max_m": 3.172670746055566e-05,
+            "y_min_m": -3.168853463055902e-05,
+            "y_max_m": 3.168853463055905e-05
+          }
+        },
+        {
+          "z_m": 1.0171095190482393,
+          "accuracy_passed": true,
+          "intensity_l2": 2.7380123915280555e-05,
+          "field_l2_phase_aligned": 5.105582599976426e-05,
+          "field_l2_raw": 5.13779539414625e-05,
+          "removed_phase": -5.744290225607654e-06,
+          "power_relative_error": 5.301122743439635e-06,
+          "reference_window_error": 8.215650382226158e-15,
+          "reference_fwhm_m": 4.8261049532076534e-06,
+          "samples_per_fwhm": [
+            156.08674956143548,
+            78.10370754807427
+          ],
+          "mesh_error_pixels": 35.77104180325059,
+          "output_mesh": {
+            "nx": 2048,
+            "ny": 1024,
+            "x_min_m": -3.1645981695991966e-05,
+            "x_max_m": 3.164598169599198e-05,
+            "y_min_m": -3.160608837994377e-05,
+            "y_max_m": 3.1606088379943794e-05
+          }
+        },
+        {
+          "z_m": 1.0922889920475471,
+          "accuracy_passed": true,
+          "intensity_l2": 3.1077953275759485e-05,
+          "field_l2_phase_aligned": 5.106434795687693e-05,
+          "field_l2_raw": 5.138445542527499e-05,
+          "removed_phase": -5.72666747294841e-06,
+          "power_relative_error": 5.6853765010300705e-06,
+          "reference_window_error": 1.4299672557172016e-13,
+          "reference_fwhm_m": 5.257893771014262e-06,
+          "samples_per_fwhm": [
+            169.61905931537746,
+            84.87021237265945
+          ],
+          "mesh_error_pixels": 33.07582154328636,
+          "output_mesh": {
+            "nx": 2048,
+            "ny": 1024,
+            "x_min_m": -3.1726707460555654e-05,
+            "x_max_m": 3.172670746055567e-05,
+            "y_min_m": -3.168853463055902e-05,
+            "y_max_m": 3.168853463055905e-05
+          }
+        }
+      ],
+      "intensity_l2": 3.3131484820525406e-05,
+      "field_l2_phase_aligned": 5.106434795687693e-05,
+      "power_relative_error": 5.6853765010300705e-06,
+      "median_s": 0.25136714200016286,
+      "q25_s": 0.25000782600000093,
+      "q75_s": 0.25672757899883436,
+      "status": "ok"
+    },
+    {
+      "power": 22,
+      "nx": 2048,
+      "ny": 2048,
+      "points": 4194304,
+      "gpu_proof": {
+        "calls": 44,
+        "errors": 0,
+        "module_sha256": "74a16d8f4b8b698164f20e1b5c6775b1f4106b92c5ffd1e4ba01b7afde5ed328"
+      },
+      "setup_s": 1.7331906220006204,
+      "implementation": {
+        "device": "GPU",
+        "version": "4.2.1",
+        "api": "srwl_opt_setup_CRL + SRWLOptD + srwl.PropagElecField",
+        "lenslets_per_native_object": 1,
+        "lenslet_count": 1,
+        "semi_analytical_phase": true,
+        "scan": "native sequential drifts with field snapshots",
+        "transmission_mesh": {
+          "nx": 2048,
+          "ny": 2048,
+          "range_x_m": 5.500000000000001e-05,
+          "range_y_m": 5.500000000000001e-05
+        },
+        "module": "/home/mamich/miniconda3/envs/srw-gpu/lib/python3.12/site-packages/srwpy/srwlpy.so",
+        "module_sha256": "74a16d8f4b8b698164f20e1b5c6775b1f4106b92c5ffd1e4ba01b7afde5ed328",
+        "allocated_polarizations": [
+          "Ex",
+          "Ey (zero)"
+        ]
+      },
+      "first_call": {
+        "compute_s": 0.42689415399945574,
+        "export_s": 0.09575108699937118,
+        "total_s": 0.5226452409988269
+      },
+      "cold_setup_and_solution_s": 2.2558358629994473,
+      "samples": [
+        {
+          "compute_s": 0.41831546899993555,
+          "export_s": 0.03556451600161381,
+          "total_s": 0.45387998500154936
+        },
+        {
+          "compute_s": 0.4176972260011098,
+          "export_s": 0.03704348199971719,
+          "total_s": 0.454740708000827
+        },
+        {
+          "compute_s": 0.4179873770008271,
+          "export_s": 0.03707116099940322,
+          "total_s": 0.45505853800023033
+        },
+        {
+          "compute_s": 0.4401740339999378,
+          "export_s": 0.09234882199962158,
+          "total_s": 0.5325228559995594
+        },
+        {
+          "compute_s": 0.4171577269989939,
+          "export_s": 0.03515993800101569,
+          "total_s": 0.4523176650000096
+        }
+      ],
+      "dtype": "complex64",
+      "accuracy_passed": true,
+      "planes": [
+        {
+          "z_m": 0.49085320805308486,
+          "accuracy_passed": true,
+          "intensity_l2": 1.517060937816666e-05,
+          "field_l2_phase_aligned": 5.05449018288685e-05,
+          "field_l2_raw": 5.0928483111456036e-05,
+          "removed_phase": 6.238856002446474e-06,
+          "power_relative_error": 1.6911234258509822e-06,
+          "reference_window_error": 9.725553695716371e-14,
+          "reference_fwhm_m": 5.257893771014261e-06,
+          "samples_per_fwhm": [
+            167.04459182537173,
+            167.098079721666
+          ],
+          "mesh_error_pixels": 17.37236170763751,
+          "output_mesh": {
+            "nx": 2048,
+            "ny": 2048,
+            "x_min_m": -3.221567496335872e-05,
+            "x_max_m": 3.221567496335872e-05,
+            "y_min_m": -3.2205362764176934e-05,
+            "y_max_m": 3.220536276417695e-05
+          }
+        },
+        {
+          "z_m": 0.5660326810523926,
+          "accuracy_passed": true,
+          "intensity_l2": 2.0790947584825438e-05,
+          "field_l2_phase_aligned": 5.054801276732167e-05,
+          "field_l2_raw": 5.093307646510159e-05,
+          "removed_phase": 6.2511377625525955e-06,
+          "power_relative_error": 2.042263686941048e-06,
+          "reference_window_error": 1.2323475573339238e-14,
+          "reference_fwhm_m": 4.826104953207654e-06,
+          "samples_per_fwhm": [
+            153.71747447684118,
+            153.77434169486446
+          ],
+          "mesh_error_pixels": 20.07805891544336,
+          "output_mesh": {
+            "nx": 2048,
+            "ny": 2048,
+            "x_min_m": -3.213374690430998e-05,
+            "x_max_m": 3.213374690430998e-05,
+            "y_min_m": -3.212186353825599e-05,
+            "y_max_m": 3.2121863538256e-05
+          }
+        },
+        {
+          "z_m": 0.6412121540517004,
+          "accuracy_passed": true,
+          "intensity_l2": 1.9797408022919488e-05,
+          "field_l2_phase_aligned": 5.055654310486465e-05,
+          "field_l2_raw": 5.0942666869659985e-05,
+          "removed_phase": 6.260296240350461e-06,
+          "power_relative_error": 2.644327097622856e-06,
+          "reference_window_error": 1.7785772854495008e-13,
+          "reference_fwhm_m": 4.492346407202756e-06,
+          "samples_per_fwhm": [
+            143.45166124579157,
+            143.5118670274522
+          ],
+          "mesh_error_pixels": 22.790789451881437,
+          "output_mesh": {
+            "nx": 2048,
+            "ny": 2048,
+            "x_min_m": -3.205202719746454e-05,
+            "x_max_m": 3.2052027197464533e-05,
+            "y_min_m": -3.20385808017682e-05,
+            "y_max_m": 3.203858080176821e-05
+          }
+        },
+        {
+          "z_m": 0.7163916270510082,
+          "accuracy_passed": true,
+          "intensity_l2": 2.3154046476258052e-05,
+          "field_l2_phase_aligned": 5.0564377220337044e-05,
+          "field_l2_raw": 5.095238790780759e-05,
+          "removed_phase": 6.27611762050756e-06,
+          "power_relative_error": 3.1770126793784215e-06,
+          "reference_window_error": 8.548717289613705e-14,
+          "reference_fwhm_m": 4.2796154705845655e-06,
+          "samples_per_fwhm": [
+            137.00706389200525,
+            137.07138101566287
+          ],
+          "mesh_error_pixels": 25.51057159974623,
+          "output_mesh": {
+            "nx": 2048,
+            "ny": 2048,
+            "x_min_m": -3.1970515312959486e-05,
+            "x_max_m": 3.197051531295946e-05,
+            "y_min_m": -3.1955513993418846e-05,
+            "y_max_m": 3.195551399341885e-05
+          }
+        },
+        {
+          "z_m": 0.791571100050316,
+          "accuracy_passed": true,
+          "intensity_l2": 1.537458823666504e-05,
+          "field_l2_phase_aligned": 5.0574647401462626e-05,
+          "field_l2_raw": 5.096456615799951e-05,
+          "removed_phase": 6.292226730185044e-06,
+          "power_relative_error": 3.7003522121992205e-06,
+          "reference_window_error": 5.551115123125783e-14,
+          "reference_fwhm_m": 4.2063150168114086e-06,
+          "samples_per_fwhm": [
+            135.00376215643038,
+            135.0738556120817
+          ],
+          "mesh_error_pixels": 28.237423689355555,
+          "output_mesh": {
+            "nx": 2048,
+            "ny": 2048,
+            "x_min_m": -3.1889210722279394e-05,
+            "x_max_m": 3.1889210722279374e-05,
+            "y_min_m": -3.187266255336848e-05,
+            "y_max_m": 3.187266255336848e-05
+          }
+        },
+        {
+          "z_m": 0.8667505730496237,
+          "accuracy_passed": true,
+          "intensity_l2": 3.1350187779582326e-05,
+          "field_l2_phase_aligned": 5.058389502622495e-05,
+          "field_l2_raw": 5.097488968987304e-05,
+          "removed_phase": 6.301509587897645e-06,
+          "power_relative_error": 4.037168274684255e-06,
+          "reference_window_error": 2.5202062658991053e-14,
+          "reference_fwhm_m": 4.2796154705845655e-06,
+          "samples_per_fwhm": [
+            137.70657970672335,
+            137.78492803751908
+          ],
+          "mesh_error_pixels": 30.971364098682578,
+          "output_mesh": {
+            "nx": 2048,
+            "ny": 2048,
+            "x_min_m": -3.180811289825292e-05,
+            "x_max_m": 3.18081128982529e-05,
+            "y_min_m": -3.1790025923229165e-05,
+            "y_max_m": 3.179002592322916e-05
+          }
+        },
+        {
+          "z_m": 0.9419300460489315,
+          "accuracy_passed": true,
+          "intensity_l2": 3.306365976754924e-05,
+          "field_l2_phase_aligned": 5.0597556098111106e-05,
+          "field_l2_raw": 5.0989790208856834e-05,
+          "removed_phase": 6.31237795294103e-06,
+          "power_relative_error": 4.665206909004738e-06,
+          "reference_window_error": 4.9182879990894435e-14,
+          "reference_fwhm_m": 4.492346407202756e-06,
+          "samples_per_fwhm": [
+            144.92024063864275,
+            145.00990404691356
+          ],
+          "mesh_error_pixels": 33.71241125347233,
+          "output_mesh": {
+            "nx": 2048,
+            "ny": 2048,
+            "x_min_m": -3.1727221315049366e-05,
+            "x_max_m": 3.1727221315049366e-05,
+            "y_min_m": -3.17076035460607e-05,
+            "y_max_m": 3.1707603546060677e-05
+          }
+        },
+        {
+          "z_m": 1.0171095190482393,
+          "accuracy_passed": true,
+          "intensity_l2": 2.72970919404018e-05,
+          "field_l2_phase_aligned": 5.0614938446572784e-05,
+          "field_l2_raw": 5.100828311717239e-05,
+          "removed_phase": 6.3224249027020045e-06,
+          "power_relative_error": 5.200197847443633e-06,
+          "reference_window_error": 7.993605777301127e-14,
+          "reference_fwhm_m": 4.8261049532076534e-06,
+          "samples_per_fwhm": [
+            156.08401835003397,
+            156.18835560724605
+          ],
+          "mesh_error_pixels": 36.46058362736064,
+          "output_mesh": {
+            "nx": 2048,
+            "ny": 2048,
+            "x_min_m": -3.1646535448175295e-05,
+            "x_max_m": 3.1646535448175295e-05,
+            "y_min_m": -3.1625394866366854e-05,
+            "y_max_m": 3.162539486636683e-05
+          }
+        },
+        {
+          "z_m": 1.0922889920475471,
+          "accuracy_passed": true,
+          "intensity_l2": 3.103781977019061e-05,
+          "field_l2_phase_aligned": 5.063211917146121e-05,
+          "field_l2_raw": 5.102593424892187e-05,
+          "removed_phase": 6.327289167096283e-06,
+          "power_relative_error": 5.693228541048256e-06,
+          "reference_window_error": 4.884981308350689e-14,
+          "reference_fwhm_m": 5.257893771014262e-06,
+          "samples_per_fwhm": [
+            169.61631216286057,
+            169.72125524451587
+          ],
+          "mesh_error_pixels": 33.71241125347233,
+          "output_mesh": {
+            "nx": 2048,
+            "ny": 2048,
+            "x_min_m": -3.172722131504936e-05,
+            "x_max_m": 3.172722131504936e-05,
+            "y_min_m": -3.17076035460607e-05,
+            "y_max_m": 3.1707603546060677e-05
+          }
+        }
+      ],
+      "intensity_l2": 3.306365976754924e-05,
+      "field_l2_phase_aligned": 5.063211917146121e-05,
+      "power_relative_error": 5.693228541048256e-06,
+      "median_s": 0.454740708000827,
+      "q25_s": 0.45387998500154936,
+      "q75_s": 0.45505853800023033,
+      "status": "ok"
+    }
+  ],
+  "complete": true,
+  "benchmark_scope": "native single-lens objects and nine near-focus complex fields",
+  "observation_distances_m": [
+    0.49085320805308486,
+    0.5660326810523926,
+    0.6412121540517004,
+    0.7163916270510082,
+    0.791571100050316,
+    0.8667505730496237,
+    0.9419300460489315,
+    1.0171095190482393,
+    1.0922889920475471
+  ],
+  "plane_count": 9,
+  "physical_model": "one centered bi-parabolic lens with entrance and exit half-periods",
+  "output_json": "/home/mamich/pip_test/benchmark_xray/bench_srw_gpu_20261127T164409329025Z.json",
+  "output_log": "/home/mamich/pip_test/benchmark_xray/bench_srw_gpu_20261127T164409329025Z.log",
+  "case_id": "1782fd088bb2fcda",
+  "script_sha256": "3066c32eb06cb31aabeb177bc09fdeeb631e2549e981fff9813b4f2e0cdaa5cc",
+  "finished": true,
+  "benchmark_wall_s": 32.80820574400059,
+  "summary": {
+    "grids_ok": 15,
+    "grids_requested": 15,
+    "saved_measurements": 75,
+    "accuracy_passed": 9,
+    "unsupported_grids": 0
+  }
+}

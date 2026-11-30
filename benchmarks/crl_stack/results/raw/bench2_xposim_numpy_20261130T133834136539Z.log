@@ -1,0 +1,57 @@
+xposim_numpy; output: /home/mamich/pip_test/benchmark_2/bench2_xposim_numpy_20261130T133834136539Z.json
+
+N=10; 4096x4096; focus=93.214788 mm; preparing optics...
+  warmup 1 started
+  completed: 24.083 s
+  measurement 2 started
+  completed: 23.421 s
+  measurement 3 started
+  completed: 23.296 s
+  measurement 4 started
+  completed: 23.415 s
+  OK; median=23.415 s
+
+N=20; 4096x4096; focus=46.051262 mm; preparing optics...
+  warmup 1 started
+  completed: 41.833 s
+  measurement 2 started
+  completed: 41.408 s
+  measurement 3 started
+  completed: 41.331 s
+  measurement 4 started
+  completed: 41.548 s
+  OK; median=41.408 s
+
+N=30; 4096x4096; focus=30.111820 mm; preparing optics...
+  warmup 1 started
+  completed: 59.709 s
+  measurement 2 started
+  completed: 59.064 s
+  measurement 3 started
+  completed: 59.137 s
+  measurement 4 started
+  completed: 59.480 s
+  OK; median=59.137 s
+
+N=40; 4096x4096; focus=21.970681 mm; preparing optics...
+  warmup 1 started
+  completed: 78.284 s
+  measurement 2 started
+  completed: 77.866 s
+  measurement 3 started
+  completed: 77.754 s
+  measurement 4 started
+  completed: 77.990 s
+  OK; median=77.866 s
+
+N=50; 4096x4096; focus=16.942153 mm; preparing optics...
+  warmup 1 started
+  completed: 96.300 s
+  measurement 2 started
+  completed: 95.856 s
+  measurement 3 started
+  completed: 95.907 s
+  measurement 4 started
+  completed: 95.849 s
+  OK; median=95.856 s
+SUCCESS; send: /home/mamich/pip_test/benchmark_2/bench2_xposim_numpy_20261130T133834136539Z.json

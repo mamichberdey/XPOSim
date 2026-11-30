@@ -1,0 +1,58 @@
+srw_gpu; output: /home/mamich/pip_test/benchmark_2/bench2_srw_gpu_20261130T150349339871Z.json
+Checking actual cuFFT execution outside timer...
+
+N=10; 4096x4096; focus=93.214788 mm; preparing optics...
+  warmup 1 started
+  completed: 2.151 s
+  measurement 2 started
+  completed: 1.725 s
+  measurement 3 started
+  completed: 1.671 s
+  measurement 4 started
+  completed: 1.672 s
+  OK; median=1.672 s
+
+N=20; 4096x4096; focus=46.051262 mm; preparing optics...
+  warmup 1 started
+  completed: 2.558 s
+  measurement 2 started
+  completed: 2.624 s
+  measurement 3 started
+  completed: 2.586 s
+  measurement 4 started
+  completed: 2.559 s
+  OK; median=2.586 s
+
+N=30; 4096x4096; focus=30.111820 mm; preparing optics...
+  warmup 1 started
+  completed: 3.405 s
+  measurement 2 started
+  completed: 3.446 s
+  measurement 3 started
+  completed: 3.480 s
+  measurement 4 started
+  completed: 3.564 s
+  OK; median=3.480 s
+
+N=40; 4096x4096; focus=21.970681 mm; preparing optics...
+  warmup 1 started
+  completed: 4.345 s
+  measurement 2 started
+  completed: 4.377 s
+  measurement 3 started
+  completed: 4.442 s
+  measurement 4 started
+  completed: 4.437 s
+  OK; median=4.437 s
+
+N=50; 4096x4096; focus=16.942153 mm; preparing optics...
+  warmup 1 started
+  completed: 5.189 s
+  measurement 2 started
+  completed: 5.253 s
+  measurement 3 started
+  completed: 5.234 s
+  measurement 4 started
+  completed: 5.276 s
+  OK; median=5.253 s
+SUCCESS; send: /home/mamich/pip_test/benchmark_2/bench2_srw_gpu_20261130T150349339871Z.json

@@ -1,0 +1,82 @@
+{
+  "raw_sha256": {
+    "single_lens/results/raw/bench_srw_cpu_20261127T163551147765Z.json": "1ef1686de67d6944bb244cf69d5ac6188ab6547be49a33e0458665ad6e2e75b6",
+    "single_lens/results/raw/bench_srw_gpu_20261127T164409329025Z.json": "8ecac446d2bd012eff586ee607cffc0060cddeb623e334e94d7b3a0d20c397fd",
+    "single_lens/results/raw/bench_wofry_20261127T164537953560Z.json": "5a58ac719f1f35730e28e917cd7349e9289e44031813d6abf7442eca02b50df5",
+    "single_lens/results/raw/bench_xposim_numpy_20261127T164809003654Z.json": "8b2d32a1eaf6c7490b687ad5ed8ea6d69dbc29a4bb9c198cfe3daa39b952b547",
+    "single_lens/results/raw/bench_xposim_torch_20261127T164741732045Z.json": "a7764e6fcc7cb7ab2f1b8c7211dd76efb40236f6ab505865c438f0bd1fc7a972",
+    "crl_stack/results/raw/bench2_srw_cpu_20261130T140047350259Z.json": "314d3d6f5b3087982a6e99a4ea63d9216349e2c5ba792aaf6c6b40706ca4197b",
+    "crl_stack/results/raw/bench2_srw_cpu_20261130T140047350259Z.log": "5e18a718852393197d12dd39bd11d53c2a71f5d1ff2cdcf6436f043914bf1eff",
+    "crl_stack/results/raw/bench2_srw_gpu_20261130T150349339871Z.json": "5241541ca7244aa6149bc34ae9dabe5c388845b3c8b12177789a8cffd83ad5b1",
+    "crl_stack/results/raw/bench2_srw_gpu_20261130T150349339871Z.log": "4607344c9d768687e1970c85e0fe8062a07e072c14a5582919dc416d9e0a6385",
+    "crl_stack/results/raw/bench2_xposim_numpy_20261130T133834136539Z.json": "097726650f1f0b5b5e20c58fb405a594f0583f2473ae8b2129b0ea76669058b9",
+    "crl_stack/results/raw/bench2_xposim_numpy_20261130T133834136539Z.log": "80a8d9fa91326fb8cd2faeaa25e3105926f5d0f3f7a7ce18e9f1532dc8d5295d",
+    "crl_stack/results/raw/bench2_xposim_torch_20261130T133702885784Z.json": "af63f07449e05807921f984808ff18cb982f6b19578979b2990c3b90f61c6c42",
+    "crl_stack/results/raw/bench2_xposim_torch_20261130T133702885784Z.log": "a86a1ed52c467bf2bb2abe1413ab048d3ebe218d1338364b312daa5b9663c077"
+  },
+  "source_provenance": [
+    {
+      "report": "single_lens/results/raw/bench_srw_cpu_20261127T163551147765Z.json",
+      "report_sha256": "1ef1686de67d6944bb244cf69d5ac6188ab6547be49a33e0458665ad6e2e75b6",
+      "script": "single_lens/scripts/bench_srw_cpu.py",
+      "script_sha256": "cc01c37687fe19925aa5c33bfe902034b25a1719f96afe85263fcd19b5ee1217",
+      "matches_recorded_source": true
+    },
+    {
+      "report": "single_lens/results/raw/bench_srw_gpu_20261127T164409329025Z.json",
+      "report_sha256": "8ecac446d2bd012eff586ee607cffc0060cddeb623e334e94d7b3a0d20c397fd",
+      "script": "single_lens/scripts/bench_srw_gpu.py",
+      "script_sha256": "3066c32eb06cb31aabeb177bc09fdeeb631e2549e981fff9813b4f2e0cdaa5cc",
+      "matches_recorded_source": true
+    },
+    {
+      "report": "single_lens/results/raw/bench_wofry_20261127T164537953560Z.json",
+      "report_sha256": "5a58ac719f1f35730e28e917cd7349e9289e44031813d6abf7442eca02b50df5",
+      "script": "single_lens/scripts/bench_wofry.py",
+      "script_sha256": "39163c77c965796b3690a98e8c361d4d8c130cb80df6336b1d0325987a42af13",
+      "matches_recorded_source": true
+    },
+    {
+      "report": "single_lens/results/raw/bench_xposim_numpy_20261127T164809003654Z.json",
+      "report_sha256": "8b2d32a1eaf6c7490b687ad5ed8ea6d69dbc29a4bb9c198cfe3daa39b952b547",
+      "script": "single_lens/scripts/bench_xposim_numpy.py",
+      "script_sha256": "18ff8284fee7dc4a38240f04ebbd7853a06ad77f924ad52a63b38364771b5d13",
+      "matches_recorded_source": true
+    },
+    {
+      "report": "single_lens/results/raw/bench_xposim_torch_20261127T164741732045Z.json",
+      "report_sha256": "a7764e6fcc7cb7ab2f1b8c7211dd76efb40236f6ab505865c438f0bd1fc7a972",
+      "script": "single_lens/scripts/bench_xposim_torch.py",
+      "script_sha256": "26396c9e2467feed6e34936018cb3de18cbe2e27b95de8f936b33a1388d64391",
+      "matches_recorded_source": true
+    },
+    {
+      "report": "crl_stack/results/raw/bench2_srw_cpu_20261130T140047350259Z.json",
+      "report_sha256": "314d3d6f5b3087982a6e99a4ea63d9216349e2c5ba792aaf6c6b40706ca4197b",
+      "script": "crl_stack/scripts/bench_srw_cpu.py",
+      "script_sha256": "de8ddb8c3409d6d436ea1a4c3c95aad0e815cb99039e4aa2a50c2b9108260564",
+      "matches_recorded_source": true
+    },
+    {
+      "report": "crl_stack/results/raw/bench2_srw_gpu_20261130T150349339871Z.json",
+      "report_sha256": "5241541ca7244aa6149bc34ae9dabe5c388845b3c8b12177789a8cffd83ad5b1",
+      "script": "crl_stack/scripts/bench_srw_gpu.py",
+      "script_sha256": "6977fc094acb9eddd5f95d62a95f4e624122162eddad14f136563c96580a6d3c",
+      "matches_recorded_source": true
+    },
+    {
+      "report": "crl_stack/results/raw/bench2_xposim_numpy_20261130T133834136539Z.json",
+      "report_sha256": "097726650f1f0b5b5e20c58fb405a594f0583f2473ae8b2129b0ea76669058b9",
+      "script": "crl_stack/scripts/bench_xposim_numpy.py",
+      "script_sha256": "4c8b7861169c2fa458ff47be76385ebc63e27d9153bb7e0245626dc071231610",
+      "matches_recorded_source": true
+    },
+    {
+      "report": "crl_stack/results/raw/bench2_xposim_torch_20261130T133702885784Z.json",
+      "report_sha256": "af63f07449e05807921f984808ff18cb982f6b19578979b2990c3b90f61c6c42",
+      "script": "crl_stack/scripts/bench_xposim_torch.py",
+      "script_sha256": "94747e3968b77127db5865af2c4d2c81dd96d19d41796acae5f8d697eb4efc2e",
+      "matches_recorded_source": true
+    }
+  ]
+}
